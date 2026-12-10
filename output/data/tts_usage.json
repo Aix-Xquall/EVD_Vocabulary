@@ -41,6 +41,13 @@
           "characters": 27125
         }
       }
+    },
+    "2026-12": {
+      "providers": {
+        "google": {
+          "characters": 12171
+        }
+      }
     }
   }
 }

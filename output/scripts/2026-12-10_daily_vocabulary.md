@@ -7282,33 +7282,7 @@ Switching noise may disturb the Data Acquisition (DAQ) channels.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 281. electrostatic discharge prevention
-
-**Pronunciation:** /ˌɪˌlɛktroʊˈstætɪk ˈdɪsˌʧɑrʤ priˈvɛnʃən/
-
-**Chinese meaning:** 靜電放電預防
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the electrostatic discharge prevention while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估靜電放電預防。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "electrostatic discharge prevention" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「靜電放電預防」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-## 282. dictate
+## 281. dictate
 
 **Pronunciation:** /dɪkˈteɪt/
 
@@ -7334,1489 +7308,7 @@ The specification may dictate the required test method.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.4 Performance Requirements，p. 18
 
-## 283. derived requirement
-
-**Pronunciation:** /dɪˈraɪvd rɪˈkwaɪərmənt/
-
-**Chinese meaning:** 衍生需求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-A derived requirement is created from system analysis and interfaces.
-
-衍生需求是由系統分析與介面關係所產生。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-Each derived requirement is part of the allocated baseline.
-
-每項衍生需求都是分配基準的一部分。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 284. resonance
-
-**Pronunciation:** /ˈrezənəns/
-
-**Chinese meaning:** 共振
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 4
-
-**Example 1**
-
-The bonding path should avoid unwanted resonance.
-
-搭接路徑應避免不必要的共振。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-A long strap may resonate at certain frequencies.
-
-很長的搭接帶可能在特定頻率產生共振。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 285. procurement
-
-**Pronunciation:** /prəˈkjʊrmənt/ | https://youglish.com/pronounce/procurement/english
-
-**Chinese meaning:** 採購
-
-**Category:** Manufacturing / Procurement
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Procurement should confirm copper foil availability before design freeze.
-
-設計凍結前，採購應確認銅箔供應可行性。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 161
-
-**Example 2**
-
-The procurement quantity should include expected cutting loss.
-
-採購數量應包含預期裁切損耗。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
-
-## 286. briefing document
-
-**Pronunciation:** /ˈbriːfɪŋ ˈdɑːkjumənt/
-
-**Chinese meaning:** 簡報文件；說明文件
-
-**Category:** Consultant Communication / Reply
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Please refer to the briefing document for more details.
-
-更多細節請參考簡報文件。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.4 High-power microwave (HPM) sources，p. 87
-
-**Example 2**
-
-The briefing document summarizes the current grounding concept.
-
-該簡報文件彙整了目前的接地概念。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.2.1.1 Specifications, standards, and handbooks，p. 41
-
-## 287. supporting explanation
-
-**Pronunciation:** /səˈpɔːrtɪŋ ˌekspləˈneɪʃən/
-
-**Chinese meaning:** 補充說明；佐證說明
-
-**Category:** Consultant Communication / Reply
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The attached file includes our responses and supporting explanations.
-
-附件包含我們的回覆與補充說明。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，3.22 Space vehicle，p. 15
-
-**Example 2**
-
-A supporting explanation is provided for the proposed bonding method.
-
-針對建議的搭接方法已提供補充說明。
-
-**Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 14
-
-## 288. specific
-
-**Pronunciation:** /spəˈsɪfɪk/
-
-**Chinese meaning:** 特定的；明確的
-
-**Category:** Requirements & Process
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Specific bonding requirements apply to each hardware item.
-
-每項硬體都適用特定的接合要求。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11.3 Mechanical interfaces，p. 145
-
-**Example 2**
-
-Program documents may include requirements for a specific project.
-
-計畫文件可能包含特定專案的要求。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
-
-## 289. disturb
-
-**Pronunciation:** /dɪˈstɝːb/
-
-**Chinese meaning:** 干擾；擾亂
-
-**Category:** System Behavior / Verification
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-High-frequency current can disturb low-level sensor signals.
-
-高頻電流可能干擾低電位感測器訊號。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
-
-**Example 2**
-
-Switching noise may disturb the Data Acquisition (DAQ) channels.
-
-切換雜訊可能干擾 DAQ 通道。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 290. parasitic capacitance
-
-**Pronunciation:** /ˌpærəˈsɪtɪk kəˈpæsɪtəns/ | https://youglish.com/pronounce/parasitic%20capacitance/english
-
-**Chinese meaning:** 寄生電容
-
-**Category:** Electromagnetic Compatibility (EMC) Risk / Coupling Paths
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-Parasitic capacitance can couple actuator noise into a nearby sensor line.
-
-寄生電容可能將致動器雜訊耦合到附近感測器線路。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-A conductive reference surface helps control parasitic capacitance paths.
-
-導電參考面有助於控制寄生電容路徑。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
-
-## 291. contamination
-
-**Pronunciation:** /kənˌtæm.əˈneɪ.ʃən/
-
-**Chinese meaning:** 污染；污染物
-
-**Category:** Environmental Exposure / Contamination
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Surface contamination increases bonding resistance.
-
-表面污染會增加搭接電阻。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
-
-**Example 2**
-
-Inspection should identify contamination before assembly.
-
-檢查應在組裝前找出污染物。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
-
-## 292. precipitation static
-
-**Pronunciation:** /prɪˌsɪpɪˈteɪʃn ˈstætɪk/ | https://youglish.com/pronounce/precipitation%20static/english
-
-**Chinese meaning:** 降水靜電；P-static
-
-**Category:** ESD / Precipitation Static (P-static) / Lightning
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-Precipitation static can accumulate on non-conductive surfaces.
-
-降水靜電可能累積在不導電表面上。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.2 Precipitation static (P-static)，p. 121
-
-**Example 2**
-
-The avionics ring needs a controlled discharge path for precipitation static.
-
-航電環需要為降水靜電提供可控洩放路徑。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8 Electrostatic charge control，p. 115
-
-## 293. practical implementation
-
-**Pronunciation:** /ˈpræk.tɪ.kəl ˌɪm.plə.menˈteɪ.ʃən/
-
-**Chinese meaning:** 實際執行；實作方式
-
-**Category:** Documentation / Lessons Learned
-
-**Difficulty:** 3
-
-**Example 1**
-
-We need practical implementation guidance, not only theoretical Electromagnetic Compatibility (EMC) advice.
-
-我們需要實際執行的指導，而不只是理論上的 EMC 建議。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 82
-
-**Example 2**
-
-The consultant should recommend practical implementation methods for composite structures.
-
-顧問應建議適用於複合材質結構的實作方式。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.2 CORROSION CONTROL，p. 46
-
-## 294. incorporate
-
-**Pronunciation:** /ɪnˈkɔːrpəreɪt/
-
-**Chinese meaning:** 納入；整合；包含
-
-**Category:** Design Integration
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The designer must incorporate mechanical and thermal requirements.
-
-設計師必須納入機械與熱要求。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
-
-**Example 2**
-
-The panel design should incorporate dedicated bonding points.
-
-板件設計應納入專用 搭接 點。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
-
-## 295. particularly
-
-**Pronunciation:** /pərˈtɪkjələrli/
-
-**Chinese meaning:** 特別地；尤其
-
-**Category:** General English
-
-**Difficulty:** Basic
-
-**Example 1**
-
-This is particularly important around fuel and pyrotechnics.
-
-這在燃料與火工品周圍特別重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-Class R bonding is particularly sensitive to strap length.
-
-R 類搭接對 搭接帶 長度特別敏感。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
-
-## 296. proper
-
-**Pronunciation:** /ˈprɑː.pɚ/
-
-**Chinese meaning:** 適當的；正確的
-
-**Category:** Harness / Wiring / Shielding
-
-**Difficulty:** 2
-
-**Example 1**
-
-Proper shield termination is required for high-frequency Electromagnetic Compatibility (EMC) control.
-
-高頻 EMC 控制需要適當的屏蔽端接。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 134
-
-**Example 2**
-
-A proper bonding path should be short and low impedance.
-
-適當的搭接路徑應該短且低阻抗。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.1 Power current return path，p. 142
-
-## 297. intra-system Electromagnetic Compatibility (EMC)
-
-**Pronunciation:** /ˈɪntrə ˈsɪstəm ˌiː em ˈsiː/ | https://youglish.com/pronounce/intra-system%20EMC/english
-
-**Chinese meaning:** 系統內 EMC；系統內部相容性
-
-**Category:** Electromagnetic Compatibility (EMC) / Electromagnetic Environmental Effects (E3) Planning
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-Intra-system Electromagnetic Compatibility (EMC) checks whether one onboard subsystem interferes with another.
-
-系統內 EMC 檢查一個機載子系統是否會干擾另一個子系統。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 59
-
-**Example 2**
-
-JetVane operation is a key intra-system Electromagnetic Compatibility (EMC) case for Data Acquisition (DAQ) monitoring.
-
-JetVane 動作是 DAQ 監測的重要系統內 EMC 情境。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，5.2 Intra-system electromagnetic compatibility (EMC)，p. 18
-
-## 298. regarding
-
-**Pronunciation:** /rɪˈɡɑːr.dɪŋ/
-
-**Chinese meaning:** 關於；有關
-
-**Category:** Documentation / Lessons Learned
-
-**Difficulty:** 2
-
-**Example 1**
-
-We would like to consult with you regarding the grounding architecture.
-
-我們想就接地架構向您請教。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 125
-
-**Example 2**
-
-The attached file includes discussion topics regarding MIL-STD-464 compliance.
-
-附件包含有關 MIL-STD-464 合規性的討論議題。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 53
-
-## 299. concise
-
-**Pronunciation:** /kənˈsaɪs/
-
-**Chinese meaning:** 簡潔的；扼要的
-
-**Category:** Documentation / Lessons Learned
-
-**Difficulty:** 2
-
-**Example 1**
-
-Please keep the briefing document concise and focused.
-
-請讓簡報文件保持簡潔且聚焦。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-A concise summary helps the consultant understand the main issue quickly.
-
-簡潔的摘要有助於顧問快速了解主要問題。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 300. challenge
-
-**Pronunciation:** /ˈtʃæl.ɪndʒ/
-
-**Chinese meaning:** 挑戰
-
-**Category:** Troubleshooting
-
-**Difficulty:** 2
-
-**Example 1**
-
-The key challenge is the non-conductive composite structure.
-
-主要挑戰是不導電的複合材質結構。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9 Faying Surfaces, Joints, and Seams，p. 29
-
-**Example 2**
-
-Cable shield termination is a major challenge in this design.
-
-線纜屏蔽端接是此設計中的主要挑戰。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9 Faying Surfaces, Joints, and Seams，p. 30
-
-## 301. arranged at
-
-**Pronunciation:** /əˈreɪndʒd æt/
-
-**Chinese meaning:** 以……角度／位置排列
-
-**Category:** Grounding / Bonding
-
-**Difficulty:** 3
-
-**Example 1**
-
-The three composite panels are arranged at 120 degrees.
-
-三片複合板以 120 度排列。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 85
-
-**Example 2**
-
-The bonding points should be arranged at regular intervals around the ring.
-
-搭接點應沿航電環以固定間距排列。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 85
-
-## 302. Mercedes-star
-
-**Pronunciation:** /mɚˈseɪ.diːz stɑːr/
-
-**Chinese meaning:** 賓士星形結構；三叉星形配置
-
-**Category:** Overview / Scope
-
-**Difficulty:** 3
-
-**Example 1**
-
-The A1 mounting panels are arranged in a Mercedes-star configuration.
-
-A1 安裝板以賓士星形配置排列。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-The Mercedes-star layout provides three vertical mounting surfaces inside the ring.
-
-賓士星形配置在航電環內提供三個垂直安裝面。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 303. experience
-
-**Pronunciation:** /ɪkˈspɪr.i.əns/
-
-**Chinese meaning:** 經驗
-
-**Category:** Documentation / Lessons Learned
-
-**Difficulty:** 2
-
-**Example 1**
-
-We would appreciate your experience in rocket integration testing.
-
-我們很希望了解您在火箭整合測試方面的經驗。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 108
-
-**Example 2**
-
-Practical experience is important for grounding and shielding implementation.
-
-實務經驗對接地與屏蔽實作非常重要。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 103
-
-## 304. diagram
-
-**Pronunciation:** /ˈdaɪ.ə.ɡræm/
-
-**Chinese meaning:** 示意圖；圖解
-
-**Category:** Documentation / Lessons Learned
-
-**Difficulty:** 2
-
-**Example 1**
-
-The diagram shows the bonding connection between the panels and the avionics ring.
-
-示意圖顯示複合板與航電環之間的搭接連接。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，A.3.10 Multilayer Insulation，p. 6
-
-**Example 2**
-
-A clear diagram will help the consultant understand the installation concept.
-
-清楚的示意圖有助於顧問理解安裝概念。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.11 Verification，p. 46
-
-## 305. purposed
-
-**Pronunciation:** /ˈpɝː.pəst/
-
-**Chinese meaning:** 有目的的；被設計為某用途的（較少用；名詞建議用 purpose）
-
-**Category:** Documentation / Lessons Learned
-
-**Difficulty:** 3
-
-**Example 1**
-
-The proposed bonding network is purposed to provide a low-impedance reference path.
-
-所提出的搭接網路旨在提供低阻抗參考路徑。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-In most technical writing, use 'intended' or 'designed' instead of 'purposed'.
-
-在多數技術寫作中，建議用 intended 或 designed 取代 purposed。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 306. proposed
-
-**Pronunciation:** /prəˈpoʊzd/
-
-**Chinese meaning:** 建議的；提出的
-
-**Category:** Documentation / Lessons Learned
-
-**Difficulty:** 2
-
-**Example 1**
-
-The proposed topics are intended for the consultant's presentation.
-
-這些建議議題是提供給顧問簡報使用的。
-
-**Source:** 改寫自｜Report_June 26.docx，Topics discussed in the meeting，p. 7
-
-**Example 2**
-
-We need to review the proposed grounding concept before implementation.
-
-在實作前，我們需要審查建議的接地概念。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，6.5 International standardization agreement implementation，p. 38
-
-## 307. constraint
-
-**Pronunciation:** /kənˈstreɪnt/
-
-**Chinese meaning:** 限制條件
-
-**Category:** Launch Operations
-
-**Difficulty:** 3
-
-**Example 1**
-
-Countdown constraints may prevent certain RF transmitters from operating.
-
-倒數限制可能禁止某些 RF 發射機運作。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 164
-
-**Example 2**
-
-Each constraint should be linked to a safety or Electromagnetic Compatibility (EMC) requirement.
-
-每項限制條件都應連結到安全或 EMC 需求。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
-
-## 308. concern
-
-**Pronunciation:** /kənˈsɝːn/
-
-**Chinese meaning:** 疑慮；關切；擔心
-
-**Category:** Troubleshooting
-
-**Difficulty:** 2
-
-**Example 1**
-
-Our main concern is the lack of a conductive reference structure.
-
-我們主要的疑慮是缺少導電參考結構。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 85
-
-**Example 2**
-
-The consultant should understand our system-level Electromagnetic Compatibility (EMC) concerns.
-
-顧問應了解我們的系統級 EMC 疑慮。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 110
-
-## 309. ineffective
-
-**Pronunciation:** /ˌɪn.əˈfek.tɪv/
-
-**Chinese meaning:** 無效的；效果不佳的
-
-**Category:** Troubleshooting
-
-**Difficulty:** 3
-
-**Example 1**
-
-A long pigtail may make the cable shield ineffective at high frequency.
-
-過長的豬尾線可能使線纜屏蔽在高頻下失效。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
-
-**Example 2**
-
-Shielding can be ineffective without a proper termination reference.
-
-若沒有適當的端接參考，屏蔽可能無效。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7.1 Non-developmental items (NDI) and commercial items，p. 112
-
-## 310. react to
-
-**Pronunciation:** /riˈækt tuː/
-
-**Chinese meaning:** 對……反應；回應（注意：不是「導致」，導致可用 lead to / result in）
-
-**Category:** RF Compatibility
-
-**Difficulty:** 3
-
-**Example 1**
-
-We need to understand how the system will react to external Radio Frequency (RF) fields.
-
-我們需要了解系統會如何對外部 RF 場反應。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-The Data Acquisition (DAQ) system may react to conducted noise on the power line.
-
-DAQ 系統可能會對電源線上的傳導雜訊產生反應。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 311. effectiveness
-
-**Pronunciation:** /ɪˈfek.tɪv.nəs/
-
-**Chinese meaning:** 有效性；效果
-
-**Category:** RF Compatibility
-
-**Difficulty:** 3
-
-**Example 1**
-
-Shielding effectiveness depends on continuity and proper termination.
-
-屏蔽有效性取決於連續性與適當的端接。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 135
-
-**Example 2**
-
-We need to verify the effectiveness of the bonding network.
-
-我們需要驗證搭接網路的有效性。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
-
-## 312. although
-
-**Pronunciation:** /ɔːlˈðoʊ/
-
-**Chinese meaning:** 雖然；儘管
-
-**Category:** Overview / Scope
-
-**Difficulty:** 2
-
-**Example 1**
-
-Although each subsystem passed Military Standard 461 (MIL-STD-461), system-level integration still needs to be verified.
-
-雖然每個子系統都通過 MIL-STD-461，系統級整合仍然需要驗證。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
-
-**Example 2**
-
-Although the ring is lightweight, it does not provide a natural conductive reference.
-
-雖然航電環很輕，但它不會提供天然的導電參考。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
-
-## 313. approximately
-
-**Pronunciation:** /əˈprɑːk.sə.mət.li/
-
-**Chinese meaning:** 大約；約略
-
-**Category:** Overview / Scope
-
-**Difficulty:** 2
-
-**Example 1**
-
-The A1 avionics ring is approximately 110 cm in diameter.
-
-A1 航電環直徑約 110 公分。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2.4 Induced levels at antenna ports of antenna-connected receivers，p. 75
-
-**Example 2**
-
-Each composite panel is approximately 50 cm by 40 cm.
-
-每片複合板尺寸約為 50 公分乘 40 公分。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2.4 Induced levels at antenna ports of antenna-connected receivers，p. 75
-
-## 314. sufficient
-
-**Pronunciation:** /səˈfɪʃ.ənt/
-
-**Chinese meaning:** 足夠的；充足的
-
-**Category:** Requirements / Standards
-
-**Difficulty:** 2
-
-**Example 1**
-
-The structure may not provide a sufficient Radio Frequency (RF) reference.
-
-此結構可能無法提供足夠的 RF 參考。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-We need sufficient bonding points around the avionics ring.
-
-我們需要在航電環周圍提供足夠的搭接點。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 315. wire segregation
-
-**Pronunciation:** /waɪr ˌseɡ.rəˈɡeɪ.ʃən/
-
-**Chinese meaning:** 線路隔離、線種分離
-
-**Category:** Harness / Wiring / Shielding
-
-**Difficulty:** 5
-
-**Example 1**
-
-Wire segregation prevents noisy cables from coupling into sensitive signals.
-
-線路隔離可避免噪聲線纜耦合到敏感訊號。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 109
-
-**Example 2**
-
-Power, RF, and low-level analog wires need proper wire segregation.
-
-電源、RF 與低位準類比線路需要適當線路隔離。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11.1 Power current return path，p. 142
-
-## 316. susceptibility
-
-**Pronunciation:** /səˌsep.təˈbɪl.ə.ti/
-
-**Chinese meaning:** 電磁易感性；易受干擾性
-
-**Category:** Electromagnetic Compatibility (EMC) / Electromagnetic Environmental Effects (E3) Core Terms
-
-**Difficulty:** 4
-
-**Example 1**
-
-Susceptibility tests evaluate how equipment reacts to external fields.
-
-敏感度測試評估設備對外部場的反應。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
-
-**Example 2**
-
-Poor shielding increases system susceptibility.
-
-屏蔽不良會增加系統敏感度。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 105
-
-## 317. edge lifting
-
-**Pronunciation:** /edʒ ˈlɪftɪŋ/ | https://youglish.com/pronounce/edge%20lifting/english
-
-**Chinese meaning:** 邊緣翹起
-
-**Category:** Reliability / Failure Modes
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Edge lifting of copper foil should be avoided during installation.
-
-施工時應避免銅箔邊緣翹起。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-Edge lifting can create unreliable electrical contact.
-
-邊緣翹起可能造成不可靠的電氣接觸。
-
-**Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
-
-## 318. surface treatment
-
-**Pronunciation:** /ˈsɜːrfɪs ˈtriːtmənt/ | https://youglish.com/pronounce/surface%20treatment/english
-
-**Chinese meaning:** 表面處理
-
-**Category:** Manufacturing / Procurement
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Surface treatment must not insulate the bonding contact area.
-
-表面處理不可使搭接接觸面變成絕緣。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 25
-
-**Example 2**
-
-Copper, aluminum, and stainless steel may require different surface treatments.
-
-銅、鋁與不鏽鋼可能需要不同的表面處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 27
-
-## 319. adhesive
-
-**Pronunciation:** /ədˈhiːsɪv/ | https://youglish.com/pronounce/adhesive/english
-
-**Chinese meaning:** 黏著劑；膠
-
-**Category:** Manufacturing / Procurement
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Adhesive weight is outside the current estimate boundary.
-
-黏著劑重量不在目前估算邊界內。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.2 Precipitation static (P-static)，p. 121
-
-**Example 2**
-
-The adhesive process must prevent copper foil edges from lifting.
-
-黏著製程必須避免銅箔邊緣翹起。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
-
-## 320. weight estimate
-
-**Pronunciation:** /weɪt ˈestɪmət/ | https://youglish.com/pronounce/weight%20estimate/english
-
-**Chinese meaning:** 重量估算
-
-**Category:** Material Properties / Estimation
-
-**Difficulty:** Basic
-
-**Example 1**
-
-The weight estimate includes copper foil, busbars, screws, washers, and braided straps.
-
-重量估算包含銅箔、銅排、螺絲、墊片與編織帶。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-This weight estimate does not include adhesive or installation loss.
-
-此重量估算不包含黏著劑或施工耗損。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-## 321. circumference
-
-**Pronunciation:** /sərˈkʌmfərəns/ | https://youglish.com/pronounce/circumference/english
-
-**Chinese meaning:** 圓周長
-
-**Category:** Structure / Geometry
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The upper ring busbar length is based on the ring circumference.
-
-上方環形銅排長度依據環體圓周長計算。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-The circumference is calculated from the ring diameter.
-
-圓周長由環體直徑計算。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 322. flight article
-
-**Pronunciation:** /flaɪt ˈɑːrtɪkəl/ | https://youglish.com/pronounce/flight%20article/english
-
-**Chinese meaning:** 飛行件；實際飛行硬體
-
-**Category:** Scope / Baseline
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The final flight article should use the 100 micrometer copper foil baseline.
-
-最終飛行件應以 100 微米銅箔為基準。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-Prototype weights may differ from the flight article weight.
-
-原型件重量可能與飛行件重量不同。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-## 323. subject to final confirmation
-
-**Pronunciation:** /ˈsʌbdʒekt tuː ˈfaɪnəl ˌkɑːnfərˈmeɪʃən/
-
-**Chinese meaning:** 待最終確認；需最終確認
-
-**Category:** Engineering Documentation / Assumptions
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-The values are preliminary assumptions and subject to final confirmation.
-
-這些數值為初步假設，仍待最終確認。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-The bonding method is subject to final confirmation by the structural team.
-
-搭接方法仍需由結構團隊做最終確認。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
-
-## 324. functional degradation
-
-**Pronunciation:** /ˈfʌŋkʃənl ˌdeɡrəˈdeɪʃn/ | https://youglish.com/pronounce/functional%20degradation/english
-
-**Chinese meaning:** 功能劣化；功能下降
-
-**Category:** System Test / Failure Criteria
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-The acceptance criteria should define allowable functional degradation.
-
-驗收標準應定義允許的功能劣化程度。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
-
-**Example 2**
-
-Mission-critical functions should have no functional degradation during Electromagnetic Compatibility (EMC) testing.
-
-任務關鍵功能在 EMC 測試期間不應有功能劣化。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
-
-## 325. stitching
-
-**Pronunciation:** /ˈstɪtʃɪŋ/ | https://youglish.com/pronounce/stitching/english
-
-**Chinese meaning:** 多點縫合式連接；密集搭接點
-
-**Category:** Assembly / Ground Reference
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-More stitching points reduce the high-frequency impedance of the panel edge.
-
-更多 縫合搭接 點可降低板邊高頻阻抗。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-RF-sensitive areas should use a shorter stitching interval.
-
-RF 敏感區應使用較短的 縫合搭接 間距。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 326. preliminary assumption
-
-**Pronunciation:** /prɪˈlɪməneri əˈsʌmpʃən/
-
-**Chinese meaning:** 初步假設
-
-**Category:** Engineering Documentation / Assumptions
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The values shown in this table are preliminary assumptions.
-
-此表中的數值為初步假設。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 78
-
-**Example 2**
-
-This grounding layout is based on a preliminary assumption.
-
-此接地配置是基於初步假設。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 125
-
-## 327. preliminarily
-
-**Pronunciation:** /prɪˌlɪməˈnerəli/
-
-**Chinese meaning:** 初步地；暫時地
-
-**Category:** Engineering Documentation / Assumptions
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The structural department has preliminarily agreed to this approach.
-
-結構部門已初步同意此作法。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-The acceptance values were preliminarily defined for discussion.
-
-驗收值是為了討論而初步定義的。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 328. self-compatibility
-
-**Pronunciation:** /self kəmˌpæt̬.əˈbɪl.ə.t̬i/
-
-**Chinese meaning:** 自相容性
-
-**Category:** RF Compatibility
-
-**Difficulty:** 5
-
-**Example 1**
-
-Self-compatibility testing checks interference within the vehicle.
-
-自相容性測試會檢查載具內部干擾。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
-
-**Example 2**
-
-Self-compatibility problems often appear when multiple radios operate together.
-
-多個無線電同時運作時常會出現自相容性問題。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 329. tinned copper
-
-**Pronunciation:** /tɪnd ˈkɑːpər/ | https://youglish.com/pronounce/tinned%20copper/english
-
-**Chinese meaning:** 鍍錫銅
-
-**Category:** Conductive Materials / Electromagnetic Compatibility (EMC) Hardware
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The braided strap is modeled as tinned copper in the weight estimate.
-
-重量估算中將編織帶視為鍍錫銅。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-Tinned copper can improve corrosion resistance compared with bare copper.
-
-相較於裸銅，鍍錫銅可提升耐腐蝕性。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 330. inspection
-
-**Pronunciation:** /ɪnˈspek.ʃən/
-
-**Chinese meaning:** 檢查
-
-**Category:** Verification / Testing
-
-**Difficulty:** 2
-
-**Example 1**
-
-Bonding inspection should be performed after installation.
-
-安裝後應執行搭接檢查。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
-
-**Example 2**
-
-Visual inspection alone is not sufficient for bonding verification.
-
-僅靠目視檢查不足以驗證搭接。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 135
-
-## 331. acceptance criteria
-
-**Pronunciation:** /əkˈsep.təns kraɪˈtɪr.i.ə/
-
-**Chinese meaning:** 驗收標準
-
-**Category:** Verification / Testing
-
-**Difficulty:** 4
-
-**Example 1**
-
-The consultant should help define acceptance criteria.
-
-顧問應協助定義驗收標準。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
-
-**Example 2**
-
-Bonding resistance limits should be part of the acceptance criteria.
-
-搭接電阻限制應納入驗收標準。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
-
-## 332. coax shield
-
-**Pronunciation:** /ˈkoʊ.æks ʃiːld/
-
-**Chinese meaning:** 同軸線屏蔽層
-
-**Category:** Harness / Connector / Cable Shielding
-
-**Difficulty:** 4
-
-**Example 1**
-
-The coax shield should be bonded at the antenna interface.
-
-同軸線屏蔽層應在天線介面搭接。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
-
-**Example 2**
-
-Poor coax shield bonding may cause RF leakage.
-
-同軸屏蔽搭接不良可能造成 RF 洩漏。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
-
-## 333. conductive chassis
-
-**Pronunciation:** /kənˈdʌk.tɪv ˈʃæs.i/
-
-**Chinese meaning:** 導電機殼；導電底盤
-
-**Category:** Composite Structure / Conductive Hardware
-
-**Difficulty:** 4
-
-**Example 1**
-
-The avionics ring does not have a conductive chassis.
-
-航電環沒有導電機殼。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
-
-**Example 2**
-
-Without a conductive chassis, shield termination becomes more difficult.
-
-沒有導電機殼時，屏蔽端接會變得更困難。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 136
-
-## 334. enclosure
-
-**Pronunciation:** /ɪnˈkloʊ.ʒɚ/
-
-**Chinese meaning:** 外殼；機箱
-
-**Category:** Avionics Ring / Enclosure
-
-**Difficulty:** 3
-
-**Example 1**
-
-Each subsystem enclosure should be bonded to the reference network.
-
-每個子系統外殼都應搭接到參考網路。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.3 Mechanical interfaces，p. 146
-
-**Example 2**
-
-A floating enclosure may increase radiated emissions.
-
-浮接外殼可能增加輻射發射。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.4 Shock, fault, and ignitable vapor protection，p. 148
-
-## 335. umbilical transient
-
-**Pronunciation:** /ʌmˈbɪl.ɪ.kəl ˈtræn.zi.ənt/
-
-**Chinese meaning:** 臍帶纜線暫態
-
-**Category:** Launch Operations
-
-**Difficulty:** 5
-
-**Example 1**
-
-Umbilical transients may occur during disconnect.
-
-臍帶纜線在斷開時可能產生暫態。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
-
-**Example 2**
-
-The avionics power input must tolerate umbilical transients.
-
-航電電源輸入必須能承受臍帶纜線暫態。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 336. applicable standards
-
-**Pronunciation:** /ˈæp.lɪ.kə.bəl ˈstæn.dɚdz/
-
-**Chinese meaning:** 適用標準
-
-**Category:** Overview / Scope
-
-**Difficulty:** 3
-
-**Example 1**
-
-Military Standard 461 (MIL-STD-461) and MIL-STD-464 are applicable standards.
-
-MIL-STD-461 與 MIL-STD-464 是適用標準。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 109
-
-**Example 2**
-
-Applicable standards should be listed before test planning begins.
-
-在測試規劃開始前應列出適用標準。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 109
-
-## 337. compliance
-
-**Pronunciation:** /kəmˈplaɪ.əns/
-
-**Chinese meaning:** 符合性；合規
-
-**Category:** Electromagnetic Compatibility (EMC) / Electromagnetic Environmental Effects (E3) Core Terms
-
-**Difficulty:** 3
-
-**Example 1**
-
-Our goal is to support MIL-STD-464 compliance.
-
-我們的目標是支撐 MIL-STD-464 合規。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.1 Margins，p. 56
-
-**Example 2**
-
-Box-level compliance does not guarantee system-level compliance.
-
-單機合規不代表系統級一定合規。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 108
-
-## 338. geometry
-
-**Pronunciation:** /dʒiˈɑːmətri/ | https://youglish.com/pronounce/geometry/english
-
-**Chinese meaning:** 幾何尺寸；幾何形狀
-
-**Category:** Structure / Geometry
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The weight model is based on the ring geometry and copper coverage.
-
-重量模型以環體幾何尺寸與銅箔覆蓋率為基礎。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
-
-**Example 2**
-
-Incorrect geometry will lead to an incorrect weight estimate.
-
-幾何尺寸錯誤會導致重量估算錯誤。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
-
-## 339. dictate
-
-**Pronunciation:** /dɪkˈteɪt/
-
-**Chinese meaning:** 規定；命令；指定
-
-**Category:** Requirements & Process
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The designer does not need to dictate how manufacturing performs the bonding task.
-
-設計師不需要規定製造單位如何執行 搭接 作業。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The specification may dictate the required test method.
-
-規範可能會指定所需的測試方法。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.4 Performance Requirements，p. 18
-
-## 340. entail
+## 282. entail
 
 **Pronunciation:** /ɪnˈteɪl/
 
@@ -8842,7 +7334,7 @@ This design change may entail additional verification.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
 
-## 341. preferred method
+## 283. preferred method
 
 **Pronunciation:** /prɪˈfɜːrd ˈmeθəd/
 
@@ -8868,7 +7360,7 @@ The preferred method is noted on the design when one option is better.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
 
-## 342. mechanical designer
+## 284. mechanical designer
 
 **Pronunciation:** /məˈkænɪkəl dɪˈzaɪnər/
 
@@ -8894,7 +7386,7 @@ The design team reviews "mechanical designer" before the bonding requirement is 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
 
-## 343. electrical bonding requirement
+## 285. electrical bonding requirement
 
 **Pronunciation:** /ɪˈlɛktrɪkəl ˈbɑndɪŋ rɪkˈwaɪrmənt/
 
@@ -8920,7 +7412,7 @@ The design team reviews "electrical bonding requirement" before the bonding requ
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
 
-## 344. space vehicle
+## 286. space vehicle
 
 **Pronunciation:** /speɪs ˈviɪkəl/
 
@@ -8946,7 +7438,7 @@ The design team reviews "space vehicle" before the bonding requirement is releas
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
 
-## 345. manufacturing organization
+## 287. manufacturing organization
 
 **Pronunciation:** /ˌmænjəˈfækʧərɪŋ ˌɔrgənəˈzeɪʃən/
 
@@ -8972,7 +7464,7 @@ The design team reviews "manufacturing organization" before the bonding requirem
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
 
-## 346. design preference
+## 288. design preference
 
 **Pronunciation:** /dɪˈzaɪn ˈprɛfərəns/
 
@@ -8998,7 +7490,7 @@ The design team reviews "design preference" before the bonding requirement is re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
 
-## 347. design option
+## 289. design option
 
 **Pronunciation:** /dɪˈzaɪn ˈɔpʃən/
 
@@ -9024,7 +7516,7 @@ The design team reviews "design option" before the bonding requirement is releas
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
 
-## 348. applicable requirement
+## 290. applicable requirement
 
 **Pronunciation:** /ˈæpləkəbəl rɪkˈwaɪrmənt/
 
@@ -9050,7 +7542,7 @@ The design team reviews "applicable requirement" before the bonding requirement 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
 
-## 349. bonding road map
+## 291. bonding road map
 
 **Pronunciation:** /ˈbɑndɪŋ roʊd mæp/
 
@@ -9076,7 +7568,7 @@ The design team reviews "bonding road map" before the bonding requirement is rel
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
 
-## 350. mechanical design
+## 292. mechanical design
 
 **Pronunciation:** /məˈkænɪkəl dɪˈzaɪn/
 
@@ -9102,7 +7594,7 @@ The design team reviews "mechanical design" before the bonding requirement is re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
 
-## 351. assumption
+## 293. assumption
 
 **Pronunciation:** /əˈsʌmpʃən/
 
@@ -9128,7 +7620,7 @@ Every design assumption should be reviewed with the consultant.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 125
 
-## 352. requirements flowdown
+## 294. requirements flowdown
 
 **Pronunciation:** /rɪˈkwaɪərmənts ˈfloʊdaʊn/
 
@@ -9154,7 +7646,7 @@ Clear requirements flowdown is important for every design team.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
 
-## 353. iterative process
+## 295. iterative process
 
 **Pronunciation:** /ˈɪtərˌeɪtɪv ˈprɔˌsɛs/
 
@@ -9180,7 +7672,7 @@ The design team reviews "iterative process" before the bonding requirement is re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
 
-## 354. requirement validation
+## 296. requirement validation
 
 **Pronunciation:** /rɪkˈwaɪrmənt ˌvæləˈdeɪʃən/
 
@@ -9206,7 +7698,7 @@ The design team reviews "requirement validation" before the bonding requirement 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
 
-## 355. requirements analysis
+## 297. requirements analysis
 
 **Pronunciation:** /rɪkˈwaɪrmənts æˈnælɪsɪs/
 
@@ -9232,7 +7724,7 @@ The design team reviews "requirements analysis" before the bonding requirement i
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
 
-## 356. requirement adjustment
+## 298. requirement adjustment
 
 **Pronunciation:** /rɪkˈwaɪrmənt əˈʤəstmənt/
 
@@ -9258,7 +7750,7 @@ The design team reviews "requirement adjustment" before the bonding requirement 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
 
-## 357. design progress
+## 299. design progress
 
 **Pronunciation:** /dɪˈzaɪn ˈprɑˌgrɛs/
 
@@ -9284,7 +7776,7 @@ The design team reviews "design progress" before the bonding requirement is rele
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
 
-## 358. mission requirement
+## 300. mission requirement
 
 **Pronunciation:** /ˈmɪʃən rɪˈkwaɪərmənt/
 
@@ -9310,7 +7802,7 @@ The mission requirement drives the system-level Electromagnetic Compatibility (E
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 163
 
-## 359. mission objective
+## 301. mission objective
 
 **Pronunciation:** /ˈmɪʃən əˈbʤɛktɪv/
 
@@ -9336,7 +7828,7 @@ The design team reviews "mission objective" before the bonding requirement is re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.1 MISSION REQUIREMENTS，p. 7
 
-## 360. system requirement
+## 302. system requirement
 
 **Pronunciation:** /ˈsɪstəm rɪˈkwaɪərmənt/
 
@@ -9362,7 +7854,7 @@ A clear system requirement prevents different teams from using different assumpt
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 54
 
-## 361. system requirements review
+## 303. system requirements review
 
 **Pronunciation:** /ˈsɪstəm rɪkˈwaɪrmənts ˌrivˈju/
 
@@ -9388,7 +7880,7 @@ The design team reviews "system requirements review" before the bonding requirem
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
 
-## 362. requirements baseline
+## 304. requirements baseline
 
 **Pronunciation:** /rɪkˈwaɪrmənts ˈbeɪsˌlaɪn/
 
@@ -9414,7 +7906,7 @@ The design team reviews "requirements baseline" before the bonding requirement i
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
 
-## 363. derived requirement
+## 305. derived requirement
 
 **Pronunciation:** /dɪˈraɪvd rɪˈkwaɪərmənt/
 
@@ -9440,7 +7932,7 @@ Each derived requirement is part of the allocated baseline.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 364. producibility
+## 306. producibility
 
 **Pronunciation:** /prəˌduːsəˈbɪləti/
 
@@ -9466,7 +7958,7 @@ Producibility is included when the allocated baseline is developed.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 365. reliability
+## 307. reliability
 
 **Pronunciation:** /rɪˌlaɪəˈbɪləti/
 
@@ -9492,7 +7984,7 @@ Reliability is considered with other derived requirements.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 366. supportability
+## 308. supportability
 
 **Pronunciation:** /səˌpɔːrtəˈbɪləti/
 
@@ -9518,7 +8010,7 @@ Supportability is part of the allocated design baseline.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 367. physical hierarchy
+## 309. physical hierarchy
 
 **Pronunciation:** /ˈfɪzɪkəl ˈhaɪərɑːrki/
 
@@ -9544,7 +8036,7 @@ The lowest level of the physical hierarchy is assigned to a design team.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 368. design-to requirement
+## 310. design-to requirement
 
 **Pronunciation:** /dɪˈzaɪn tuː rɪˈkwaɪərmənt/
 
@@ -9570,7 +8062,7 @@ Each design-to requirement is defined in the allocated baseline.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 369. requirement allocation
+## 311. requirement allocation
 
 **Pronunciation:** /rɪˈkwaɪərmənt ˌæləˈkeɪʃən/
 
@@ -9596,7 +8088,7 @@ Clear requirement allocation is necessary before detailed design begins.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 370. design responsibility
+## 312. design responsibility
 
 **Pronunciation:** /dɪˈzaɪn rɪˌspɑːnsəˈbɪləti/
 
@@ -9622,7 +8114,7 @@ Each design responsibility is defined at the bottom of the physical hierarchy.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 371. allocated baseline
+## 313. allocated baseline
 
 **Pronunciation:** /ˈæləkeɪtɪd ˈbeɪslaɪn/
 
@@ -9648,7 +8140,7 @@ Each subsystem should follow the allocated baseline.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 4
 
-## 372. functional analysis
+## 314. functional analysis
 
 **Pronunciation:** /ˈfʌŋkʃənəl əˈnæləsɪs/
 
@@ -9674,7 +8166,7 @@ The team used functional analysis to define bonding interfaces.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
 
-## 373. interface constraint
+## 315. interface constraint
 
 **Pronunciation:** /ˈɪntərfeɪs kənˈstreɪnt/
 
@@ -9700,7 +8192,7 @@ Bonding points should be included as interface constraints.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
 
-## 374. traceable
+## 316. traceable
 
 **Pronunciation:** /ˈtreɪsəbəl/
 
@@ -9726,7 +8218,7 @@ Requirements should be traceable from system level to design drawings.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
 
-## 375. system technical requirement
+## 317. system technical requirement
 
 **Pronunciation:** /ˈsɪstəm ˈtɛknɪkəl rɪkˈwaɪrmənt/
 
@@ -9752,7 +8244,7 @@ The design team reviews "system technical requirement" before the bonding requir
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 376. functional architecture
+## 318. functional architecture
 
 **Pronunciation:** /ˈfəŋkʃənəl ˈɑrkəˌtɛkʧər/
 
@@ -9778,7 +8270,7 @@ The design team reviews "functional architecture" before the bonding requirement
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 377. product technical requirement
+## 319. product technical requirement
 
 **Pronunciation:** /ˈprɑdəkt ˈtɛknɪkəl rɪkˈwaɪrmənt/
 
@@ -9804,7 +8296,7 @@ The design team reviews "product technical requirement" before the bonding requi
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 378. technical constraint
+## 320. technical constraint
 
 **Pronunciation:** /ˈtɛknɪkəl kənˈstreɪnt/
 
@@ -9830,7 +8322,7 @@ The design team reviews "technical constraint" before the bonding requirement is
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 379. design team
+## 321. design team
 
 **Pronunciation:** /dɪˈzaɪn tim/
 
@@ -9856,7 +8348,7 @@ The design team reviews "design team" before the bonding requirement is released
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 380. subcontractor
+## 322. subcontractor
 
 **Pronunciation:** /səbˈkɑnˌtræktər/
 
@@ -9882,7 +8374,7 @@ The design team reviews "subcontractor" before the bonding requirement is releas
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 381. component development
+## 323. component development
 
 **Pronunciation:** /kəmˈpoʊnənt dɪˈvɛləpmənt/
 
@@ -9908,7 +8400,7 @@ The design team reviews "component development" before the bonding requirement i
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 382. allocation process
+## 324. allocation process
 
 **Pronunciation:** /ˌæləˈkeɪʃən ˈprɔˌsɛs/
 
@@ -9934,7 +8426,7 @@ The design team reviews "allocation process" before the bonding requirement is r
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 383. system element
+## 325. system element
 
 **Pronunciation:** /ˈsɪstəm ˈɛləmənt/
 
@@ -9960,7 +8452,7 @@ The design team reviews "system element" before the bonding requirement is relea
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
 
-## 384. electromagnetic environment
+## 326. electromagnetic environment
 
 **Pronunciation:** /ɪˌlektroʊmæɡˈnetɪk ɪnˈvaɪrənmənt/
 
@@ -9986,7 +8478,7 @@ The electromagnetic environment includes onboard and external sources.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 62
 
-## 385. onboard
+## 327. onboard
 
 **Pronunciation:** /ˈɑːnbɔːrd/
 
@@ -10012,7 +8504,7 @@ The onboard power system must not disturb sensitive receivers.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
 
-## 386. external source
+## 328. external source
 
 **Pronunciation:** /ɪkˈstɜːrnəl sɔːrs/
 
@@ -10038,7 +8530,7 @@ Pad RF transmitters are one possible external source.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 76
 
-## 387. essential
+## 329. essential
 
 **Pronunciation:** /ɪˈsenʃəl/
 
@@ -10064,7 +8556,7 @@ A low-impedance path is essential for RF bonding.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
 
-## 388. equipotential
+## 330. equipotential
 
 **Pronunciation:** /ˌiːkwɪpəˈtenʃəl/
 
@@ -10090,7 +8582,7 @@ An equipotential reference reduces unwanted voltage differences.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
 
-## 389. inadvertently
+## 331. inadvertently
 
 **Pronunciation:** /ˌɪnədˈvɜːrtəntli/
 
@@ -10116,7 +8608,7 @@ Do not place the strap where it can be inadvertently damaged.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.4 Electrical and electronic subsystems，p. 123
 
-## 390. interference
+## 332. interference
 
 **Pronunciation:** /ˌɪntərˈfɪrəns/
 
@@ -10142,7 +8634,7 @@ Shielding reduces interference coupled into sensitive equipment.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
 
-## 391. subassembly
+## 333. subassembly
 
 **Pronunciation:** /ˌsʌbəˈsembli/
 
@@ -10168,7 +8660,7 @@ The avionics panel is treated as a subassembly of the ring.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
 
-## 392. plumbing
+## 334. plumbing
 
 **Pronunciation:** /ˈplʌmɪŋ/
 
@@ -10194,7 +8686,7 @@ The fuel plumbing must be reviewed for bonding continuity.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
 
-## 393. program requirement
+## 335. program requirement
 
 **Pronunciation:** /ˈproʊˌgræm rɪkˈwaɪrmənt/
 
@@ -10220,7 +8712,7 @@ The design team reviews "program requirement" before the bonding requirement is 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
 
-## 394. project requirement
+## 336. project requirement
 
 **Pronunciation:** /ˈprɑʤɛkt rɪkˈwaɪrmənt/
 
@@ -10246,7 +8738,7 @@ The design team reviews "project requirement" before the bonding requirement is 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
 
-## 395. generic requirement
+## 337. generic requirement
 
 **Pronunciation:** /ʤəˈnɛrɪk rɪkˈwaɪrmənt/
 
@@ -10272,7 +8764,7 @@ The design team reviews "generic requirement" before the bonding requirement is 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
 
-## 396. specific
+## 338. specific
 
 **Pronunciation:** /spəˈsɪfɪk/
 
@@ -10298,7 +8790,7 @@ Program documents may include requirements for a specific project.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
 
-## 397. incorporate
+## 339. incorporate
 
 **Pronunciation:** /ɪnˈkɔːrpəreɪt/
 
@@ -10324,7 +8816,7 @@ The panel design should incorporate dedicated bonding points.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
 
-## 398. electrical bond
+## 340. electrical bond
 
 **Pronunciation:** /ɪˈlektrɪkəl bɑːnd/
 
@@ -10350,7 +8842,7 @@ A reliable electrical bond is necessary for current return and protection.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
 
-## 399. bond classification
+## 341. bond classification
 
 **Pronunciation:** /bɑːnd ˌklæsɪfɪˈkeɪʃən/
 
@@ -10376,7 +8868,7 @@ Each bond classification is associated with different electrical characteristics
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
 
-## 400. characteristics
+## 342. characteristics
 
 **Pronunciation:** /ˌkærəktəˈrɪstɪks/
 
@@ -10402,7 +8894,7 @@ Material characteristics affect bonding performance.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，5.1 Margins，p. 18
 
-## 401. shock hazard
+## 343. shock hazard
 
 **Pronunciation:** /ʃɑːk ˈhæzərd/
 
@@ -10428,7 +8920,7 @@ H 類搭接 可降低故障時的電擊危害。
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 12
 
-## 402. current return path
+## 344. current return path
 
 **Pronunciation:** /ˈkɜːrənt rɪˈtɜːrn pæθ/
 
@@ -10454,7 +8946,7 @@ Do not rely on the composite panel as the current return path.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
 
-## 403. dedicated
+## 345. dedicated
 
 **Pronunciation:** /ˈdedɪkeɪtɪd/
 
@@ -10480,7 +8972,7 @@ A dedicated bonding pad simplifies inspection.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
 
-## 404. coordination
+## 346. coordination
 
 **Pronunciation:** /koʊˌɔːrdɪˈneɪʃən/
 
@@ -10506,7 +8998,7 @@ EMC 與結構團隊良好協調可減少重工。
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 163
 
-## 405. especially
+## 347. especially
 
 **Pronunciation:** /ɪˈspeʃəli/
 
@@ -10532,7 +9024,7 @@ This is especially important near fuel systems.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
 
-## 406. voltage drop
+## 348. voltage drop
 
 **Pronunciation:** /ˈvoʊltɪdʒ drɑːp/
 
@@ -10558,7 +9050,7 @@ Excessive voltage drop may reduce equipment margin.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
 
-## 407. rely on
+## 349. rely on
 
 **Pronunciation:** /rɪˈlaɪ ɑːn/
 
@@ -10584,7 +9076,7 @@ Bonding jumpers should not rely on adjacent parts for their connection.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.1.2 Bond Straps，p. 25
 
-## 408. power current return
+## 350. power current return
 
 **Pronunciation:** /paʊər ˈkɑrənt rɪˈtərn/
 
@@ -10610,7 +9102,7 @@ The designer reviews "power current return" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
 
-## 409. intentional current
+## 351. intentional current
 
 **Pronunciation:** /ˌɪnˈtɛnʃənəl ˈkɑrənt/
 
@@ -10636,7 +9128,7 @@ The designer reviews "intentional current" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
 
-## 410. dedicated power return
+## 352. dedicated power return
 
 **Pronunciation:** /ˈdɛdəkeɪtəd paʊər rɪˈtərn/
 
@@ -10662,7 +9154,7 @@ The designer reviews "dedicated power return" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
 
-## 411. vapor
+## 353. vapor
 
 **Pronunciation:** /ˈveɪpər/
 
@@ -10688,7 +9180,7 @@ Joints near vapors require special attention.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 138
 
-## 412. DC bond resistance
+## 354. DC bond resistance
 
 **Pronunciation:** /ˌdiː ˈsiː bɑːnd rɪˈzɪstəns/
 
@@ -10714,7 +9206,7 @@ The allowed DC bond resistance is different for each bond class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，TABLE I SUMMARY OF ELECTRICAL BONDING CLASSES，p. 12
 
-## 413. power return bond
+## 355. power return bond
 
 **Pronunciation:** /ˈpaʊər rɪˈtɜːrn bɑːnd/
 
@@ -10740,7 +9232,7 @@ A power return bond is sized for current and voltage-drop limits.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATHS (CLASS C) BONDING，p. 13
 
-## 414. achieve
+## 356. achieve
 
 **Pronunciation:** /əˈtʃiːv/
 
@@ -10766,7 +9258,7 @@ To achieve low resistance, remove nonconductive coatings from the faying surface
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
 
-## 415. intent of
+## 357. intent of
 
 **Pronunciation:** /ɪnˈtent əv/
 
@@ -10792,7 +9284,7 @@ Understand the intent of the requirement before selecting a method.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.1 Margins，p. 56
 
-## 416. fault current
+## 358. fault current
 
 **Pronunciation:** /fɔːlt ˈkɜːrənt/
 
@@ -10818,7 +9310,7 @@ A small contact area may overheat under fault current.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
 
-## 417. shock-hazard bond
+## 359. shock-hazard bond
 
 **Pronunciation:** /ˈʃɑːk ˌhæzərd bɑːnd/
 
@@ -10844,7 +9336,7 @@ A shock-hazard bond is required to carry fault current safely.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
 
-## 418. chassis
+## 360. chassis
 
 **Pronunciation:** /ˈʃæsi/
 
@@ -10870,7 +9362,7 @@ A powered chassis must have a safe fault-current path.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
 
-## 419. accidental
+## 361. accidental
 
 **Pronunciation:** /ˌæksɪˈdentəl/
 
@@ -10896,7 +9388,7 @@ Proper bonding provides a safe path for accidental current.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.3 Hazards of electromagnetic radiation to ordnance (HERO)，p. 129
 
-## 420. protective device
+## 362. protective device
 
 **Pronunciation:** /prəˈtɛktɪv dɪˈvaɪs/
 
@@ -10922,7 +9414,7 @@ The designer reviews "protective device" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
 
-## 421. upstream protective device
+## 363. upstream protective device
 
 **Pronunciation:** /ˈəpˈstrim prəˈtɛktɪv dɪˈvaɪs/
 
@@ -10948,7 +9440,7 @@ The designer reviews "upstream protective device" before selecting a bonding cla
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
 
-## 422. exposed case
+## 364. exposed case
 
 **Pronunciation:** /ɪkˈspoʊzd keɪs/
 
@@ -10974,7 +9466,7 @@ The designer reviews "exposed case" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
 
-## 423. fire hazard
+## 365. fire hazard
 
 **Pronunciation:** /faɪər ˈhæzərd/
 
@@ -11000,7 +9492,7 @@ The designer reviews "fire hazard" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
 
-## 424. shock protection
+## 366. shock protection
 
 **Pronunciation:** /ʃɑk prəˈtɛkʃən/
 
@@ -11026,7 +9518,7 @@ The designer reviews "shock protection" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
 
-## 425. RF impedance
+## 367. RF impedance
 
 **Pronunciation:** /ˌɑːr ˈef ɪmˈpiːdəns/
 
@@ -11052,7 +9544,7 @@ The reference ring should minimize RF impedance.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 426. radio-frequency bond
+## 368. radio-frequency bond
 
 **Pronunciation:** /ˈreɪdioʊ ˈfriːkwənsi bɑːnd/
 
@@ -11078,7 +9570,7 @@ A radio-frequency bond is important for shields and filters.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 427. low-inductance path
+## 369. low-inductance path
 
 **Pronunciation:** /loʊ ɪnˈdʌktəns pæθ/
 
@@ -11104,7 +9596,7 @@ A short and wide bond is a low-inductance path at high frequency.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 428. nonconductive coating
+## 370. nonconductive coating
 
 **Pronunciation:** /ˌnɑːnkənˈdʌktɪv ˈkoʊtɪŋ/
 
@@ -11130,7 +9622,7 @@ A thin nonconductive coating can make a good joint electrically poor.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 429. foreign matter
+## 371. foreign matter
 
 **Pronunciation:** /ˈfɔːrən ˈmætər/
 
@@ -11156,7 +9648,7 @@ Remove all chips, dust, and foreign matter before assembly.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 25
 
-## 430. micro-ohmmeter
+## 372. micro-ohmmeter
 
 **Pronunciation:** /ˈmaɪkroʊ ˈoʊmˌmiːtər/
 
@@ -11182,7 +9674,7 @@ Use a four-wire method with the micro-ohmmeter.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 431. historically
+## 373. historically
 
 **Pronunciation:** /hɪˈstɔːrɪkəli/
 
@@ -11208,7 +9700,7 @@ Historically, DC resistance was used as a workmanship indicator.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 432. associated
+## 374. associated
 
 **Pronunciation:** /əˈsoʊʃieɪtɪd/
 
@@ -11234,7 +9726,7 @@ The risk is associated with high current and fast rise time.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 95
 
-## 433. unfortunately
+## 375. unfortunately
 
 **Pronunciation:** /ʌnˈfɔːrtʃənətli/
 
@@ -11260,7 +9752,7 @@ Unfortunately, long straps can behave poorly at high frequency.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 434. relatively easy with
+## 376. relatively easy with
 
 **Pronunciation:** /ˈrelətɪvli ˈiːzi wɪð/
 
@@ -11286,7 +9778,7 @@ Bond inspection is relatively easy with clear drawing notes.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 435. realistically
+## 377. realistically
 
 **Pronunciation:** /ˌriːəˈlɪstɪkli/
 
@@ -11312,7 +9804,7 @@ Choose a method that can be realistically manufactured and inspected.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
 
-## 436. radio frequency current
+## 378. radio frequency current
 
 **Pronunciation:** /ˈreɪdiˌoʊ ˈfrikwənsi ˈkɑrənt/
 
@@ -11338,7 +9830,7 @@ The designer reviews "radio frequency current" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
 
-## 437. shielding effectiveness
+## 379. shielding effectiveness
 
 **Pronunciation:** /ˈʃildɪŋ ˈifɛktɪvnəs/
 
@@ -11364,7 +9856,7 @@ The designer reviews "shielding effectiveness" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
 
-## 438. frequency of interest
+## 380. frequency of interest
 
 **Pronunciation:** /ˈfrikwənsi əv ˈɪntəˌrɛst/
 
@@ -11390,7 +9882,7 @@ The designer reviews "frequency of interest" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
 
-## 439. strike
+## 381. strike
 
 **Pronunciation:** /straɪk/
 
@@ -11416,7 +9908,7 @@ A strike path should stay outside the vehicle.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 13
 
-## 440. extremity
+## 382. extremity
 
 **Pronunciation:** /ɪkˈstreməti/
 
@@ -11442,7 +9934,7 @@ Bonding should provide a current path from one extremity to another.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.5 Lightning Protection (Class L)，p. 42
 
-## 441. lightning current
+## 383. lightning current
 
 **Pronunciation:** /ˈlaɪtnɪŋ ˈkɑrənt/
 
@@ -11468,7 +9960,7 @@ The designer reviews "lightning current" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 13
 
-## 442. margin
+## 384. margin
 
 **Pronunciation:** /ˈmɑːrdʒɪn/
 
@@ -11494,7 +9986,7 @@ A poor bonding path can reduce Electromagnetic Compatibility (EMC) margin.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
 
-## 443. soldered terminals
+## 385. soldered terminals
 
 **Pronunciation:** /ˈsɑːdərd ˈtɜːrmɪnəlz/
 
@@ -11520,7 +10012,7 @@ Soldered terminals may fail under high-current transients.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 444. ignition
+## 386. ignition
 
 **Pronunciation:** /ɪɡˈnɪʃən/
 
@@ -11546,7 +10038,7 @@ A bond must carry lightning current without heating enough to become an ignition
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 445. around fuel
+## 387. around fuel
 
 **Pronunciation:** /əˈraʊnd ˈfjuːəl/
 
@@ -11572,7 +10064,7 @@ Avoid sparks around fuel during fault or lightning conditions.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 446. flammable liquids
+## 388. flammable liquids
 
 **Pronunciation:** /ˈflæməbəl ˈlɪkwɪdz/
 
@@ -11598,7 +10090,7 @@ Bonding near flammable liquids must be reviewed carefully.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 447. perforation
+## 389. perforation
 
 **Pronunciation:** /ˌpɜːrfəˈreɪʃən/
 
@@ -11624,7 +10116,7 @@ Inspect the panel for perforation after a high-current event.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 448. lightning bond
+## 390. lightning bond
 
 **Pronunciation:** /ˈlaɪtnɪŋ bɑːnd/
 
@@ -11650,7 +10142,7 @@ A lightning bond is kept short to reduce series inductance.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 449. crimped
+## 391. crimped
 
 **Pronunciation:** /krɪmpt/
 
@@ -11676,7 +10168,7 @@ Use a qualified crimped terminal for the strap.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION (MLI)，p. 39
 
-## 450. pyrotechnics
+## 392. pyrotechnics
 
 **Pronunciation:** /ˌpaɪroʊˈteknɪks/
 
@@ -11702,7 +10194,7 @@ Wires to pyrotechnics should be carefully shielded and terminated.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 451. satisfactory
+## 393. satisfactory
 
 **Pronunciation:** /ˌsætɪsˈfæktəri/
 
@@ -11728,7 +10220,7 @@ A low resistance reading is a satisfactory workmanship indicator.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 40
 
-## 452. adequate
+## 394. adequate
 
 **Pronunciation:** /ˈædɪkwət/
 
@@ -11754,7 +10246,7 @@ The contact area must be adequate for the expected current.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
 
-## 453. particularly
+## 395. particularly
 
 **Pronunciation:** /pərˈtɪkjələrli/
 
@@ -11780,7 +10272,7 @@ R 類搭接對 搭接帶 長度特別敏感。
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
 
-## 454. against
+## 396. against
 
 **Pronunciation:** /əˈɡenst/
 
@@ -11806,7 +10298,7 @@ The bonding path should protect against arcing at joints.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.5 Lightning Protection (Class L)，p. 42
 
-## 455. aperture
+## 397. aperture
 
 **Pronunciation:** /ˈæpərtʃər/
 
@@ -11832,7 +10324,7 @@ Reducing aperture size improves enclosure performance.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
 
-## 456. spark
+## 398. spark
 
 **Pronunciation:** /spɑːrk/
 
@@ -11858,7 +10350,7 @@ Sparks must not jump between metallic structures near fuel.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.2 Hazards of electromagnetic radiation to fuel (HERF)，p. 126
 
-## 457. fast rise time
+## 399. fast rise time
 
 **Pronunciation:** /fæst raɪz taɪm/
 
@@ -11884,7 +10376,7 @@ The designer reviews "fast rise time" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
 
-## 458. magnetic force
+## 400. magnetic force
 
 **Pronunciation:** /mægˈnɛtɪk fɔrs/
 
@@ -11910,7 +10402,7 @@ The designer reviews "magnetic force" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
 
-## 459. vehicle skin
+## 401. vehicle skin
 
 **Pronunciation:** /ˈviɪkəl skɪn/
 
@@ -11936,7 +10428,7 @@ The designer reviews "vehicle skin" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
 
-## 460. conductive material
+## 402. conductive material
 
 **Pronunciation:** /kənˈdəktɪv məˈtɪriəl/
 
@@ -11962,7 +10454,7 @@ The designer reviews "conductive material" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
 
-## 461. ignition hazard
+## 403. ignition hazard
 
 **Pronunciation:** /ˌɪgˈnɪʃən ˈhæzərd/
 
@@ -11988,7 +10480,7 @@ The designer reviews "ignition hazard" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
 
-## 462. series inductance
+## 404. series inductance
 
 **Pronunciation:** /ˈsɪriz ˌɪnˈdəktəns/
 
@@ -12014,7 +10506,7 @@ The designer reviews "series inductance" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
 
-## 463. bond discontinuity
+## 405. bond discontinuity
 
 **Pronunciation:** /bɑnd dɪˌskɑntɪˈnuɪti/
 
@@ -12040,7 +10532,7 @@ The designer reviews "bond discontinuity" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
 
-## 464. large-current capacity
+## 406. large-current capacity
 
 **Pronunciation:** /lɑrʤ ˈkɑrənt kəˈpæsɪti/
 
@@ -12066,7 +10558,7 @@ The designer reviews "large-current capacity" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
 
-## 465. electrostatic discharge prevention
+## 407. electrostatic discharge prevention
 
 **Pronunciation:** /ˌɪˌlɛktroʊˈstætɪk ˈdɪsˌʧɑrʤ priˈvɛnʃən/
 
@@ -12092,7 +10584,7 @@ The designer reviews "electrostatic discharge prevention" before selecting a bon
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
 
-## 466. charge imbalance
+## 408. charge imbalance
 
 **Pronunciation:** /ʧɑrʤ ɪmˈbæləns/
 
@@ -12118,7 +10610,7 @@ The designer reviews "charge imbalance" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
 
-## 467. potential difference
+## 409. potential difference
 
 **Pronunciation:** /pəˈtɛnʃəl ˈdɪfərəns/
 
@@ -12144,7 +10636,7 @@ The designer reviews "potential difference" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
 
-## 468. dielectric breakdown
+## 410. dielectric breakdown
 
 **Pronunciation:** /ˌdaɪəˈlɛktrɪk ˈbreɪkˌdaʊn/
 
@@ -12170,7 +10662,7 @@ The designer reviews "dielectric breakdown" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
 
-## 469. static charge buildup
+## 411. static charge buildup
 
 **Pronunciation:** /ˈstætɪk ʧɑrʤ ˈbɪlˌdəp/
 
@@ -12196,7 +10688,7 @@ The designer reviews "static charge buildup" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
 
-## 470. electrostatic-charge bond
+## 412. electrostatic-charge bond
 
 **Pronunciation:** /ɪˌlektroʊˈstætɪk tʃɑːrdʒ bɑːnd/
 
@@ -12222,7 +10714,7 @@ An electrostatic-charge bond is applied to items subject to charging.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
 
-## 471. stored energy
+## 413. stored energy
 
 **Pronunciation:** /stɔːrd ˈenərdʒi/
 
@@ -12248,7 +10740,7 @@ The allowed bond resistance is dependent on the stored energy of the item.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
 
-## 472. conductive item
+## 414. conductive item
 
 **Pronunciation:** /kənˈdəktɪv ˈaɪtəm/
 
@@ -12274,7 +10766,7 @@ The designer reviews "conductive item" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
 
-## 473. active antenna element
+## 415. active antenna element
 
 **Pronunciation:** /ˈæktɪv ænˈtɛnə ˈɛləmənt/
 
@@ -12300,7 +10792,7 @@ The designer reviews "active antenna element" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
 
-## 474. performance analysis
+## 416. performance analysis
 
 **Pronunciation:** /pərˈfɔrməns æˈnælɪsɪs/
 
@@ -12326,7 +10818,7 @@ The designer reviews "performance analysis" before selecting a bonding class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
 
-## 475. permanent joint
+## 417. permanent joint
 
 **Pronunciation:** /ˈpɜːrmənənt dʒɔɪnt/
 
@@ -12352,7 +10844,7 @@ A welded or brazed joint is considered a permanent joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
 
-## 476. semi-permanent joint
+## 418. semi-permanent joint
 
 **Pronunciation:** /ˌsemi ˈpɜːrmənənt dʒɔɪnt/
 
@@ -12378,7 +10870,7 @@ A bolted or riveted assembly is considered a semi-permanent joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
 
-## 477. brazed joint
+## 419. brazed joint
 
 **Pronunciation:** /breɪzd dʒɔɪnt/
 
@@ -12404,7 +10896,7 @@ A properly brazed joint is considered inherently bonded.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
 
-## 478. metal-to-metal contact
+## 420. metal-to-metal contact
 
 **Pronunciation:** /ˈmetəl tə ˈmetəl ˈkɑːntækt/
 
@@ -12430,7 +10922,7 @@ A gasket may be needed when metal-to-metal contact is not reliable.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 139
 
-## 479. surface area
+## 421. surface area
 
 **Pronunciation:** /ˈsɜːrfɪs ˈeriə/
 
@@ -12456,7 +10948,7 @@ The design should maximize surface area at RF joints.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
 
-## 480. direct bonding
+## 422. direct bonding
 
 **Pronunciation:** /dəˈrekt ˈbɑːndɪŋ/
 
@@ -12482,7 +10974,7 @@ Direct bonding is preferred when the mating surfaces are accessible.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
 
-## 481. threaded fastener
+## 423. threaded fastener
 
 **Pronunciation:** /ˈθredɪd ˈfæsənər/
 
@@ -12508,7 +11000,7 @@ The threaded fastener mainly provides mechanical preload.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.2 Fasteners，p. 30
 
-## 482. preload
+## 424. preload
 
 **Pronunciation:** /ˈpriːloʊd/
 
@@ -12534,7 +11026,7 @@ Loss of preload may increase contact resistance.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 483. contact pressure
+## 425. contact pressure
 
 **Pronunciation:** /ˈkɑːntækt ˈpreʃər/
 
@@ -12560,7 +11052,7 @@ Adequate contact pressure is maintained by fasteners on the faying surfaces.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 484. multiple fasteners
+## 426. multiple fasteners
 
 **Pronunciation:** /ˈmʌltəpəl ˈfæsənərz/
 
@@ -12586,7 +11078,7 @@ The use of multiple fasteners is analyzed as part of the bond path.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 485. high-strength steel bolt
+## 427. high-strength steel bolt
 
 **Pronunciation:** /haɪ strɛŋθ stil boʊlt/
 
@@ -12612,7 +11104,7 @@ The installer reviews "high-strength steel bolt" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 486. alloying material
+## 428. alloying material
 
 **Pronunciation:** /əˈlɔɪɪŋ məˈtɪriəl/
 
@@ -12638,7 +11130,7 @@ The installer reviews "alloying material" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 487. mating flange
+## 429. mating flange
 
 **Pronunciation:** /ˈmeɪtɪŋ flænʤ/
 
@@ -12664,7 +11156,7 @@ The installer reviews "mating flange" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 488. spring nut
+## 430. spring nut
 
 **Pronunciation:** /spərɪŋ nət/
 
@@ -12690,7 +11182,7 @@ The installer reviews "spring nut" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 489. self-tapping screw
+## 431. self-tapping screw
 
 **Pronunciation:** /sɛlf ˈtæpɪŋ skru/
 
@@ -12716,7 +11208,7 @@ The installer reviews "self-tapping screw" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 490. locking feature
+## 432. locking feature
 
 **Pronunciation:** /ˈlɑkɪŋ ˈfiʧər/
 
@@ -12742,7 +11234,7 @@ The installer reviews "locking feature" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 491. preload-critical joint
+## 433. preload-critical joint
 
 **Pronunciation:** /ˈpriːloʊd ˈkrɪtɪkəl ʤɔɪnt/
 
@@ -12768,7 +11260,7 @@ The installer reviews "preload-critical joint" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 492. dynamic environment
+## 434. dynamic environment
 
 **Pronunciation:** /daɪˈnæmɪk ɪnˈvaɪrənmənt/
 
@@ -12794,7 +11286,7 @@ Vibration and shock are part of the dynamic environment.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
 
-## 493. flat washer
+## 435. flat washer
 
 **Pronunciation:** /flæt ˈwɑʃər/
 
@@ -12820,7 +11312,7 @@ The installer reviews "flat washer" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
 
-## 494. conical washer
+## 436. conical washer
 
 **Pronunciation:** /ˈkɑnɪkəl ˈwɑʃər/
 
@@ -12846,7 +11338,7 @@ The installer reviews "conical washer" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
 
-## 495. helical-spring washer
+## 437. helical-spring washer
 
 **Pronunciation:** /ˈhɛlɪkəl spərɪŋ ˈwɑʃər/
 
@@ -12872,7 +11364,7 @@ The installer reviews "helical-spring washer" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
 
-## 496. lock washer
+## 438. lock washer
 
 **Pronunciation:** /lɑk ˈwɑʃər/
 
@@ -12898,7 +11390,7 @@ The installer reviews "lock washer" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
 
-## 497. foreign object debris
+## 439. foreign object debris
 
 **Pronunciation:** /ˈfɔrən ˈɑbʤɛkt dəˈbri/
 
@@ -12924,7 +11416,7 @@ The installer reviews "foreign object debris" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
 
-## 498. rivet
+## 440. rivet
 
 **Pronunciation:** /ˈrɪvɪt/
 
@@ -12950,7 +11442,7 @@ At least three rivets are often recommended for one junction.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
 
-## 499. match-drilled hole
+## 441. match-drilled hole
 
 **Pronunciation:** /mæʧ drɪld hoʊl/
 
@@ -12976,7 +11468,7 @@ The installer reviews "match-drilled hole" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
 
-## 500. countersinking
+## 442. countersinking
 
 **Pronunciation:** /ˈkaʊntərˌsɪŋkɪŋ/
 
@@ -13002,7 +11494,7 @@ The installer reviews "countersinking" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
 
-## 501. dimpling
+## 443. dimpling
 
 **Pronunciation:** /ˈdɪmplɪŋ/
 
@@ -13028,7 +11520,7 @@ The installer reviews "dimpling" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
 
-## 502. blind structural rivet
+## 444. blind structural rivet
 
 **Pronunciation:** /blaɪnd ˈstrəkʧərəl ˈrɪvət/
 
@@ -13054,7 +11546,7 @@ The installer reviews "blind structural rivet" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
 
-## 503. blind nonstructural rivet
+## 445. blind nonstructural rivet
 
 **Pronunciation:** /blaɪnd ˌnɑːnˈstrʌktʃərəl ˈrɪvət/
 
@@ -13080,7 +11572,7 @@ The installer reviews "blind nonstructural rivet" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
 
-## 504. cleanliness
+## 446. cleanliness
 
 **Pronunciation:** /ˈkliːnlinəs/
 
@@ -13106,7 +11598,7 @@ Poor cleanliness can cause unstable measurement results.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 Surface cleanliness，p. 21
 
-## 505. strap
+## 447. strap
 
 **Pronunciation:** /stræp/
 
@@ -13132,7 +11624,7 @@ Keep the strap as short as possible.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
 
-## 506. length-to-width ratio
+## 448. length-to-width ratio
 
 **Pronunciation:** /leŋθ tə wɪdθ ˈreɪʃiˌoʊ/
 
@@ -13158,7 +11650,7 @@ A high length-to-width ratio increases inductance.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.1.2 Bond Straps，p. 25
 
-## 507. arc discharge
+## 449. arc discharge
 
 **Pronunciation:** /ɑːrk ˈdɪstʃɑːrdʒ/
 
@@ -13184,7 +11676,7 @@ Arc discharge near fuel or pyrotechnics is dangerous.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.6 Electrostatic Discharge (Class S)，p. 43
 
-## 508. electric-field interference
+## 450. electric-field interference
 
 **Pronunciation:** /ɪˈlɛktrɪk fild ˌɪnərˈfɪrəns/
 
@@ -13210,7 +11702,7 @@ The designer reviews "electric-field interference" before selecting a bonding cl
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 509. jumper
+## 451. jumper
 
 **Pronunciation:** /ˈdʒʌmpər/
 
@@ -13236,7 +11728,7 @@ The jumper should be short, wide, and easy to inspect.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
 
-## 510. indirect bonding
+## 452. indirect bonding
 
 **Pronunciation:** /ˌɪndəˈrekt ˈbɑːndɪŋ/
 
@@ -13262,7 +11754,7 @@ Indirect bonding is used when direct metal contact is impractical.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 511. cross-sectional area
+## 453. cross-sectional area
 
 **Pronunciation:** /ˌkrɔːs ˈsekʃənəl ˈeriə/
 
@@ -13288,7 +11780,7 @@ Adequate cross-sectional area is necessary for lightning bonding straps.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 512. fabrication tolerance
+## 454. fabrication tolerance
 
 **Pronunciation:** /ˌfæbrɪˈkeɪʃən ˈtɑlərəns/
 
@@ -13314,7 +11806,7 @@ The installer reviews "fabrication tolerance" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 513. installation tolerance
+## 455. installation tolerance
 
 **Pronunciation:** /ˌɪnstəˈleɪʃən ˈtɑlərəns/
 
@@ -13340,7 +11832,7 @@ The installer reviews "installation tolerance" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 514. resonant frequency
+## 456. resonant frequency
 
 **Pronunciation:** /ˈrɛzənənt ˈfrikwənsi/
 
@@ -13366,7 +11858,7 @@ The installer reviews "resonant frequency" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 515. adjacent part
+## 457. adjacent part
 
 **Pronunciation:** /əˈʤeɪsənt pɑrt/
 
@@ -13392,7 +11884,7 @@ The installer reviews "adjacent part" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 516. secure attachment
+## 458. secure attachment
 
 **Pronunciation:** /sɪˈkjʊr əˈtæʧmənt/
 
@@ -13418,7 +11910,7 @@ The installer reviews "secure attachment" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 517. flexible connection
+## 459. flexible connection
 
 **Pronunciation:** /ˈflɛksəbəl kəˈnɛkʃən/
 
@@ -13444,7 +11936,7 @@ The installer reviews "flexible connection" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 518. intermittent
+## 460. intermittent
 
 **Pronunciation:** /ˌɪntərˈmɪtənt/
 
@@ -13470,7 +11962,7 @@ An intermittent bond may cause arcing during vibration.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
 
-## 519. round strap
+## 461. round strap
 
 **Pronunciation:** /raʊnd stræp/
 
@@ -13496,7 +11988,7 @@ The installer reviews "round strap" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
 
-## 520. flat strap
+## 462. flat strap
 
 **Pronunciation:** /flæt stræp/
 
@@ -13522,7 +12014,7 @@ The installer reviews "flat strap" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
 
-## 521. bond strap terminal
+## 463. bond strap terminal
 
 **Pronunciation:** /bɑnd stræp ˈtərmənəl/
 
@@ -13548,7 +12040,7 @@ The installer reviews "bond strap terminal" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
 
-## 522. terminal stack
+## 464. terminal stack
 
 **Pronunciation:** /ˈtərmənəl stæk/
 
@@ -13574,7 +12066,7 @@ The installer reviews "terminal stack" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
 
-## 523. Belleville washer
+## 465. Belleville washer
 
 **Pronunciation:** /bəlˈvɪl ˈwɑʃər/
 
@@ -13600,7 +12092,7 @@ The installer reviews "Belleville washer" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
 
-## 524. vibration
+## 466. vibration
 
 **Pronunciation:** /vaɪˈbreɪʃən/
 
@@ -13626,7 +12118,7 @@ The strap must survive vibration without cracking.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
 
-## 525. bond strap installation
+## 467. bond strap installation
 
 **Pronunciation:** /bɑːnd stræp ˌɪnstəˈleɪʃən/
 
@@ -13652,7 +12144,7 @@ Proper bond strap installation is important under vibration and motion.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
 
-## 526. strain relief
+## 468. strain relief
 
 **Pronunciation:** /streɪn rɪˈliːf/
 
@@ -13678,7 +12170,7 @@ Adequate strain relief is important when a strap moves during service.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
 
-## 527. galvanic compatibility
+## 469. galvanic compatibility
 
 **Pronunciation:** /gælˈvænɪk kəmˌpætəˈbɪləˌti/
 
@@ -13704,7 +12196,7 @@ The installer reviews "galvanic compatibility" before completing the joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 20
 
-## 528. interference frequency spectrum
+## 470. interference frequency spectrum
 
 **Pronunciation:** /ˌɪntərˈfɪrəns ˈfriːkwənsi ˈspektrəm/
 
@@ -13730,7 +12222,7 @@ A broad interference frequency spectrum is important for radio-frequency bonding
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
 
-## 529. contact surface area
+## 471. contact surface area
 
 **Pronunciation:** /ˈkɑːntækt ˈsɜːrfɪs ˈeriə/
 
@@ -13756,7 +12248,7 @@ A larger contact surface area is helpful for reducing joint impedance.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.3 SURFACE AREA，p. 21
 
-## 530. surface condition
+## 472. surface condition
 
 **Pronunciation:** /ˈsɜːrfɪs kənˈdɪʃən/
 
@@ -13782,7 +12274,7 @@ Roughness and hardness are part of surface condition.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS 15，p. 4
 
-## 531. surface roughness
+## 473. surface roughness
 
 **Pronunciation:** /ˈsərfəs ˈrəfnəs/
 
@@ -13808,7 +12300,7 @@ The team reviews "surface roughness" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
 
-## 532. real contact area
+## 474. real contact area
 
 **Pronunciation:** /ril ˈkɑnˌtækt ˈɛriə/
 
@@ -13834,7 +12326,7 @@ The team reviews "real contact area" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
 
-## 533. apparent contact area
+## 475. apparent contact area
 
 **Pronunciation:** /əˈpɛrənt ˈkɑnˌtækt ˈɛriə/
 
@@ -13860,7 +12352,7 @@ The team reviews "apparent contact area" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
 
-## 534. microscopic peak
+## 476. microscopic peak
 
 **Pronunciation:** /ˌmaɪkrəˈskɑpɪk pik/
 
@@ -13886,7 +12378,7 @@ The team reviews "microscopic peak" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
 
-## 535. elastic deformation
+## 477. elastic deformation
 
 **Pronunciation:** /ɪˈlæstɪk ˌdifɔrˈmeɪʃən/
 
@@ -13912,7 +12404,7 @@ The team reviews "elastic deformation" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
 
-## 536. plastic deformation
+## 478. plastic deformation
 
 **Pronunciation:** /ˈplæstɪk ˌdifɔrˈmeɪʃən/
 
@@ -13938,7 +12430,7 @@ The team reviews "plastic deformation" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
 
-## 537. surface hardness
+## 479. surface hardness
 
 **Pronunciation:** /ˈsərfəs ˈhɑrdnəs/
 
@@ -13964,7 +12456,7 @@ The team reviews "surface hardness" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.2 SURFACE HARDNESS，p. 22
 
-## 538. mating surface
+## 480. mating surface
 
 **Pronunciation:** /ˈmeɪtɪŋ ˈsɜːrfɪs/
 
@@ -13990,7 +12482,7 @@ The connector flange and panel mating surface require preparation.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
 
-## 539. finishing process
+## 481. finishing process
 
 **Pronunciation:** /ˈfɪnɪʃɪŋ ˈprɔˌsɛs/
 
@@ -14016,7 +12508,7 @@ The team reviews "finishing process" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
 
-## 540. contaminant removal
+## 482. contaminant removal
 
 **Pronunciation:** /kənˈtæmənənt rɪˈmuvəl/
 
@@ -14042,7 +12534,7 @@ The team reviews "contaminant removal" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
 
-## 541. dust removal
+## 483. dust removal
 
 **Pronunciation:** /dəst rɪˈmuvəl/
 
@@ -14068,7 +12560,7 @@ The team reviews "dust removal" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
 
-## 542. grease removal
+## 484. grease removal
 
 **Pronunciation:** /gris rɪˈmuvəl/
 
@@ -14094,7 +12586,7 @@ The team reviews "grease removal" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
 
-## 543. oil removal
+## 485. oil removal
 
 **Pronunciation:** /ɔɪl rɪˈmuvəl/
 
@@ -14120,7 +12612,7 @@ The team reviews "oil removal" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
 
-## 544. corrosion product
+## 486. corrosion product
 
 **Pronunciation:** /kərˈoʊʒən ˈprɑdəkt/
 
@@ -14146,7 +12638,7 @@ The team reviews "corrosion product" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
 
-## 545. alkaline solution
+## 487. alkaline solution
 
 **Pronunciation:** /ˈælkəˌlaɪn səˈluʃən/
 
@@ -14172,7 +12664,7 @@ The team reviews "alkaline solution" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
 
-## 546. acidic material
+## 488. acidic material
 
 **Pronunciation:** /əˈsɪdɪk məˈtɪriəl/
 
@@ -14198,7 +12690,7 @@ The team reviews "acidic material" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
 
-## 547. oxidizing acid
+## 489. oxidizing acid
 
 **Pronunciation:** /ˈɑksəˌdaɪzɪŋ ˈæsəd/
 
@@ -14224,7 +12716,7 @@ The team reviews "oxidizing acid" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
 
-## 548. acid fluoride
+## 490. acid fluoride
 
 **Pronunciation:** /ˈæsəd ˈflʊˌraɪd/
 
@@ -14250,7 +12742,7 @@ The team reviews "acid fluoride" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
 
-## 549. solvent
+## 491. solvent
 
 **Pronunciation:** /ˈsɑːlvənt/
 
@@ -14276,7 +12768,7 @@ The solvent must be compatible with the hardware.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
 
-## 550. chlorinated solvent
+## 492. chlorinated solvent
 
 **Pronunciation:** /ˈklɔrəˌneɪtəd ˈsɑlvənt/
 
@@ -14302,7 +12794,7 @@ The team reviews "chlorinated solvent" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
 
-## 551. corrosion prevention and control plan
+## 493. corrosion prevention and control plan
 
 **Pronunciation:** /kərˈoʊʒən priˈvɛnʃən ənd kənˈtroʊl plæn/
 
@@ -14328,7 +12820,7 @@ The team reviews "corrosion prevention and control plan" before sealing the bond
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
 
-## 552. cleaning fluid
+## 494. cleaning fluid
 
 **Pronunciation:** /ˈklinɪŋ fluɪd/
 
@@ -14354,7 +12846,7 @@ The team reviews "cleaning fluid" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.2 CHEMICAL CLEANERS AND SOLVENTS，p. 23
 
-## 553. metallic wool
+## 495. metallic wool
 
 **Pronunciation:** /məˈtælɪk wʊl/
 
@@ -14380,7 +12872,7 @@ The team reviews "metallic wool" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.4 METALLIC WOOL，p. 23
 
-## 554. wire brush
+## 496. wire brush
 
 **Pronunciation:** /waɪər brəʃ/
 
@@ -14406,7 +12898,7 @@ The team reviews "wire brush" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.5 WIRE BRUSHES，p. 23
 
-## 555. fiber wool
+## 497. fiber wool
 
 **Pronunciation:** /ˈfaɪbər wʊl/
 
@@ -14432,7 +12924,7 @@ The team reviews "fiber wool" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
 
-## 556. aluminum oxide abrasive
+## 498. aluminum oxide abrasive
 
 **Pronunciation:** /əˈlumənəm ˈɑkˌsaɪd əˈbreɪsɪv/
 
@@ -14458,7 +12950,7 @@ The team reviews "aluminum oxide abrasive" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
 
-## 557. surface cleanliness
+## 499. surface cleanliness
 
 **Pronunciation:** /ˈsɜːrfɪs ˈklenlinəs/
 
@@ -14484,7 +12976,7 @@ Good surface cleanliness is maintained before bond assembly.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 24
 
-## 558. mitigation
+## 500. mitigation
 
 **Pronunciation:** /ˌmɪtɪˈɡeɪʃən/
 
@@ -14510,7 +13002,7 @@ The copper reference ring is one mitigation for RF coupling.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.5.1 Standard Metal Finishes，p. 25
 
-## 559. compromise
+## 501. compromise
 
 **Pronunciation:** /ˈkɑːmprəmaɪz/
 
@@ -14536,7 +13028,7 @@ Avoid a compromise that weakens the fault-current path.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 560. dissimilar metal
+## 502. dissimilar metal
 
 **Pronunciation:** /dɪˈsɪmələr ˈmetəl/
 
@@ -14562,7 +13054,7 @@ Use plating or sealing when dissimilar metal contact is unavoidable.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
 
-## 561. aqueous environment
+## 503. aqueous environment
 
 **Pronunciation:** /ˈeɪkwiəs ɪnˈvaɪrənmənt/
 
@@ -14588,7 +13080,7 @@ An aqueous environment is considered when fasteners are sealed against corrosion
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 562. corrosion-resistant steel
+## 504. corrosion-resistant steel
 
 **Pronunciation:** /kəˈroʊʒən rɪˈzɪstənt stiːl/
 
@@ -14614,7 +13106,7 @@ Corrosion-resistant steel is compared with other metals in the galvanic series.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 563. galvanic couple
+## 505. galvanic couple
 
 **Pronunciation:** /ɡælˈvænɪk ˈkʌpəl/
 
@@ -14640,7 +13132,7 @@ A galvanic couple is more active when an electrolyte is present.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 564. plating
+## 506. plating
 
 **Pronunciation:** /ˈpleɪtɪŋ/
 
@@ -14666,7 +13158,7 @@ The plating material must be selected for galvanic compatibility.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
 
-## 565. corrosion control
+## 507. corrosion control
 
 **Pronunciation:** /kəˈroʊʒən kənˈtroʊl/
 
@@ -14692,7 +13184,7 @@ Poor corrosion control will degrade the joint over time.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12.1 Aircraft grounding jacks，p. 153
 
-## 566. galvanic series
+## 508. galvanic series
 
 **Pronunciation:** /ɡælˈvænɪk ˈsɪriːz/
 
@@ -14718,7 +13210,7 @@ Materials far apart in the galvanic series need special protection.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.3 Galvanic Corrosion of Dissimilar Materials，p. 27
 
-## 567. cathode
+## 509. cathode
 
 **Pronunciation:** /ˈkæθoʊd/
 
@@ -14744,7 +13236,7 @@ The cathode is usually the more noble material.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
 
-## 568. electrolyte
+## 510. electrolyte
 
 **Pronunciation:** /ɪˈlektroʊlaɪt/
 
@@ -14770,7 +13262,7 @@ Preventing electrolyte intrusion helps prevent corrosion.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
 
-## 569. tin plating
+## 511. tin plating
 
 **Pronunciation:** /tɪn ˈpleɪtɪŋ/
 
@@ -14796,7 +13288,7 @@ Tin plating may require special control to prevent whisker growth.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
 
-## 570. chemical conversion coating
+## 512. chemical conversion coating
 
 **Pronunciation:** /ˈkemɪkəl kənˈvɜːrʒən ˈkoʊtɪŋ/
 
@@ -14822,7 +13314,7 @@ The drawing may call out a Class 3 chemical conversion coating.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 Aluminum to Aluminum Faying Surfaces，p. 47
 
-## 571. passivation
+## 513. passivation
 
 **Pronunciation:** /ˌpæsɪˈveɪʃən/
 
@@ -14848,7 +13340,7 @@ Passivation is not primarily an electrical bonding requirement.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
 
-## 572. tin whisker
+## 514. tin whisker
 
 **Pronunciation:** /tɪn ˈwɪskər/
 
@@ -14874,7 +13366,7 @@ Lead-alloyed tin may be used to reduce tin whisker risk.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
 
-## 573. effective chromium
+## 515. effective chromium
 
 **Pronunciation:** /ˈifɛktɪv ˈkroʊmiəm/
 
@@ -14900,7 +13392,7 @@ The team reviews "effective chromium" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
 
-## 574. hexavalent chromium
+## 516. hexavalent chromium
 
 **Pronunciation:** /ˌhɛksəˈveɪlənt ˈkroʊmiəm/
 
@@ -14926,7 +13418,7 @@ The team reviews "hexavalent chromium" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
 
-## 575. trivalent chromium
+## 517. trivalent chromium
 
 **Pronunciation:** /traɪˈveɪlənt ˈkroʊmiəm/
 
@@ -14952,7 +13444,7 @@ The team reviews "trivalent chromium" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
 
-## 576. wet faying surface sealing
+## 518. wet faying surface sealing
 
 **Pronunciation:** /wɛt ˈfeɪɪŋ ˈsərfəs ˈsilɪŋ/
 
@@ -14978,7 +13470,7 @@ The team reviews "wet faying surface sealing" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 28
 
-## 577. sealant
+## 519. sealant
 
 **Pronunciation:** /ˈsiːlənt/
 
@@ -15004,7 +13496,7 @@ The sealant must not block the electrical contact area.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
 
-## 578. anode
+## 520. anode
 
 **Pronunciation:** /ˈænoʊd/
 
@@ -15030,7 +13522,7 @@ Protect the anode when dissimilar metals cannot be avoided.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
 
-## 579. corrosion preventive compound
+## 521. corrosion preventive compound
 
 **Pronunciation:** /kərˈoʊʒən prɪˈvɛnɪv ˈkɑmpaʊnd/
 
@@ -15056,7 +13548,7 @@ The team reviews "corrosion preventive compound" before sealing the bond joint.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 29
 
-## 580. nickel plating
+## 522. nickel plating
 
 **Pronunciation:** /ˈnɪkəl ˈpleɪtɪŋ/
 
@@ -15082,7 +13574,7 @@ Aluminum may be nickel-plated before mating with stainless steel.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
 
-## 581. conductive finish
+## 523. conductive finish
 
 **Pronunciation:** /kənˈdʌktɪv ˈfɪnɪʃ/
 
@@ -15108,7 +13600,7 @@ A conductive finish is cleaned rather than removed before assembly.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
 
-## 582. nonconductive film
+## 524. nonconductive film
 
 **Pronunciation:** /ˌnɑːnkənˈdʌktɪv fɪlm/
 
@@ -15134,7 +13626,7 @@ A nonconductive film is removed by the least invasive practical method.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
 
-## 583. abrasive material
+## 525. abrasive material
 
 **Pronunciation:** /əˈbreɪsɪv məˈtɪriəl/
 
@@ -15160,7 +13652,7 @@ The abrasive material should be compatible with the surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 Removal of Nonconductive Films or Finishes，p. 31
 
-## 584. protective finish
+## 526. protective finish
 
 **Pronunciation:** /prəˈtektɪv ˈfɪnɪʃ/
 
@@ -15186,7 +13678,7 @@ The original protective finish is restored after bonding work is complete.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
 
-## 585. refinishing
+## 527. refinishing
 
 **Pronunciation:** /ˌriːˈfɪnɪʃɪŋ/
 
@@ -15212,7 +13704,7 @@ Refinishing is completed soon after the original coating is removed.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
 
-## 586. thin paint
+## 528. thin paint
 
 **Pronunciation:** /θɪn peɪnt/
 
@@ -15238,7 +13730,7 @@ The engineering team reviews "thin paint" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
 
-## 587. treated like
+## 529. treated like
 
 **Pronunciation:** /ˈtriːtɪd laɪk/
 
@@ -15264,7 +13756,7 @@ Graphite-based composites should be treated like dissimilar metal couples.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
 
-## 588. enclosure shielding integrity
+## 530. enclosure shielding integrity
 
 **Pronunciation:** /ɪnˈkloʊʒər ˈʃiːldɪŋ ɪnˈteɡrəti/
 
@@ -15290,7 +13782,7 @@ Good enclosure shielding integrity is dependent on low-impedance joints.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
 
-## 589. enclosure seam
+## 531. enclosure seam
 
 **Pronunciation:** /ɪnˈkloʊʒər sim/
 
@@ -15316,7 +13808,7 @@ The integration team checks the enclosure seam during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
 
-## 590. moisture
+## 532. moisture
 
 **Pronunciation:** /ˈmɔɪstʃər/
 
@@ -15342,7 +13834,7 @@ Seal the joint to keep moisture out.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 591. gasket
+## 533. gasket
 
 **Pronunciation:** /ˈɡæskɪt/
 
@@ -15368,7 +13860,7 @@ The gasket must be compressed within the specified range.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 592. compression set
+## 534. compression set
 
 **Pronunciation:** /kəmˈpreʃən set/
 
@@ -15394,7 +13886,7 @@ Low compression set is important for removable covers.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 593. conductive gasket
+## 535. conductive gasket
 
 **Pronunciation:** /kənˈdʌktɪv ˈɡæskɪt/
 
@@ -15420,7 +13912,7 @@ A conductive gasket is selected for compression and shielding effectiveness.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 594. resilient conductive gasket
+## 536. resilient conductive gasket
 
 **Pronunciation:** /rɪˈzɪljənt kənˈdəktɪv ˈgæskət/
 
@@ -15446,7 +13938,7 @@ The integration team checks the resilient conductive gasket during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 595. threat frequency
+## 537. threat frequency
 
 **Pronunciation:** /θrɛt ˈfrikwənsi/
 
@@ -15472,7 +13964,7 @@ The integration team checks the threat frequency during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 596. emission frequency
+## 538. emission frequency
 
 **Pronunciation:** /ɪˈmɪʃən ˈfrikwənsi/
 
@@ -15498,7 +13990,7 @@ The integration team checks the emission frequency during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 597. environmental seal
+## 539. environmental seal
 
 **Pronunciation:** /ɪnˌvaɪrənˈmɛnəl sil/
 
@@ -15524,7 +14016,7 @@ The integration team checks the environmental seal during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 598. compression-deflection capability
+## 540. compression-deflection capability
 
 **Pronunciation:** /kəmˈprɛʃən dɪˈflɛkʃən ˌkeɪpəˈbɪləti/
 
@@ -15550,7 +14042,7 @@ The integration team checks the compression-deflection capability during assembl
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 599. knitted wire mesh gasket
+## 541. knitted wire mesh gasket
 
 **Pronunciation:** /ˈnɪtɪd waɪər mɛʃ ˈgæskət/
 
@@ -15576,7 +14068,7 @@ The integration team checks the knitted wire mesh gasket during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 600. elastomeric gasket
+## 542. elastomeric gasket
 
 **Pronunciation:** /ɪˌlæstəˈmɛrɪk ˈgæskət/
 
@@ -15602,7 +14094,7 @@ The integration team checks the elastomeric gasket during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 601. removable cover plate
+## 543. removable cover plate
 
 **Pronunciation:** /rɪˈmuvəbəl ˈkəvər pleɪt/
 
@@ -15628,7 +14120,7 @@ The integration team checks the removable cover plate during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
 
-## 602. mounting surface
+## 544. mounting surface
 
 **Pronunciation:** /ˈmaʊntɪŋ ˈsɜːrfɪs/
 
@@ -15654,7 +14146,7 @@ A painted mounting surface may isolate the chassis.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
 
-## 603. connector shell
+## 545. connector shell
 
 **Pronunciation:** /kəˈnɛktər ʃɛl/
 
@@ -15680,7 +14172,7 @@ The integration team checks the connector shell during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
 
-## 604. connector backshell
+## 546. connector backshell
 
 **Pronunciation:** /kəˈnektər ˈbækʃel/
 
@@ -15706,7 +14198,7 @@ The connector backshell is important for a complete cable-shield termination.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
 
-## 605. cable shield termination
+## 547. cable shield termination
 
 **Pronunciation:** /ˈkeɪbəl ʃiːld ˌtɜːrmɪˈneɪʃən/
 
@@ -15732,7 +14224,7 @@ A complete cable shield termination is necessary for effective shielding.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
 
-## 606. connector flange
+## 548. connector flange
 
 **Pronunciation:** /kəˈnɛktər flænʤ/
 
@@ -15758,7 +14250,7 @@ The integration team checks the connector flange during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
 
-## 607. fluid flow
+## 549. fluid flow
 
 **Pronunciation:** /fluɪd floʊ/
 
@@ -15784,7 +14276,7 @@ The integration team checks the fluid flow during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
 
-## 608. nonconductive fluid
+## 550. nonconductive fluid
 
 **Pronunciation:** /ˌnɑːnkənˈdʌktɪv fluɪd/
 
@@ -15810,7 +14302,7 @@ The integration team checks the nonconductive fluid during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
 
-## 609. conductive pipe
+## 551. conductive pipe
 
 **Pronunciation:** /kənˈdəktɪv paɪp/
 
@@ -15836,7 +14328,7 @@ The integration team checks the conductive pipe during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
 
-## 610. volume resistivity
+## 552. volume resistivity
 
 **Pronunciation:** /ˈvɑːljuːm rɪˌzɪstɪˈvɪti/
 
@@ -15862,7 +14354,7 @@ Nonmetallic tubing may need a volume resistivity limit.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 34
 
-## 611. nonmetallic tubing
+## 553. nonmetallic tubing
 
 **Pronunciation:** /ˌnɑːnməˈtælɪk ˈtubɪŋ/
 
@@ -15888,7 +14380,7 @@ The integration team checks the nonmetallic tubing during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 34
 
-## 612. bonding clamp
+## 554. bonding clamp
 
 **Pronunciation:** /ˈbɑːndɪŋ klæmp/
 
@@ -15914,7 +14406,7 @@ A bonding clamp is attached to a clean metal contact area.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 34
 
-## 613. plain bonding clamp
+## 555. plain bonding clamp
 
 **Pronunciation:** /pleɪn ˈbɑndɪŋ klæmp/
 
@@ -15940,7 +14432,7 @@ The integration team checks the plain bonding clamp during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
 
-## 614. cushion clamp
+## 556. cushion clamp
 
 **Pronunciation:** /ˈkʊʃən klæmp/
 
@@ -15966,7 +14458,7 @@ The integration team checks the cushion clamp during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
 
-## 615. rotating joint
+## 557. rotating joint
 
 **Pronunciation:** /ˈroʊteɪtɪŋ dʒɔɪnt/
 
@@ -15992,7 +14484,7 @@ A rotating joint is commonly bonded with a slip ring and brush assembly.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
 
-## 616. slip ring
+## 558. slip ring
 
 **Pronunciation:** /ˈslɪp rɪŋ/
 
@@ -16018,7 +14510,7 @@ A slip ring is paired with a brush to provide a bonding path.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
 
-## 617. phosphor-bronze finger
+## 559. phosphor-bronze finger
 
 **Pronunciation:** /ˈfɑsˌfɔr brɑnz ˈfɪŋgər/
 
@@ -16044,7 +14536,7 @@ The integration team checks the phosphor-bronze finger during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
 
-## 618. shock mount
+## 560. shock mount
 
 **Pronunciation:** /ˈʃɑːk maʊnt/
 
@@ -16070,7 +14562,7 @@ A shock mount is bridged by flexible bonding straps when bonding is required.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.6 SHOCK MOUNTS，p. 35
 
-## 619. piano hinge
+## 561. piano hinge
 
 **Pronunciation:** /piˈænoʊ hɪndʒ/
 
@@ -16096,7 +14588,7 @@ A flexible strap across a piano hinge is an alternate electrical path.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 36
 
-## 620. electrical
+## 562. electrical
 
 **Pronunciation:** /ɪˈlektrɪkəl/
 
@@ -16122,7 +14614,7 @@ The electrical path should not depend on paint or adhesive.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.2 Precipitation static (P-static)，p. 121
 
-## 621. alternate electrical path
+## 563. alternate electrical path
 
 **Pronunciation:** /ˈɔltərˌneɪt ɪˈlɛktrɪkəl pæθ/
 
@@ -16148,7 +14640,7 @@ The integration team checks the alternate electrical path during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 37
 
-## 622. tray-to-tray bond
+## 564. tray-to-tray bond
 
 **Pronunciation:** /treɪ tɪ treɪ bɑnd/
 
@@ -16174,7 +14666,7 @@ The integration team checks the tray-to-tray bond during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
 
-## 623. continuous path
+## 565. continuous path
 
 **Pronunciation:** /kənˈtɪnjuəs pæθ/
 
@@ -16200,7 +14692,7 @@ The integration team checks the continuous path during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
 
-## 624. graphite epoxy
+## 566. graphite epoxy
 
 **Pronunciation:** /ˈgræˌfaɪt ɪˈpɑksi/
 
@@ -16226,7 +14718,7 @@ The integration team checks the graphite epoxy during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
 
-## 625. graphite filament reinforced plastic
+## 567. graphite filament reinforced plastic
 
 **Pronunciation:** /ˈgræˌfaɪt ˈfɪləmənt ˌriɪnˈfɔrst ˈplæstɪk/
 
@@ -16252,7 +14744,7 @@ The integration team checks the graphite filament reinforced plastic during asse
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
 
-## 626. short circuit
+## 568. short circuit
 
 **Pronunciation:** /ˌʃɔːrt ˈsɜːrkɪt/
 
@@ -16278,7 +14770,7 @@ The design should prevent a short circuit from entering the composite structure.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
 
-## 627. conductivity
+## 569. conductivity
 
 **Pronunciation:** /ˌkɑːndʌkˈtɪvəti/
 
@@ -16304,7 +14796,7 @@ Additional metal paths can improve overall conductivity.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.2 Bond Implementation，p. 38
 
-## 628. conductive adhesive
+## 570. conductive adhesive
 
 **Pronunciation:** /kənˈdəktɪv əˈdhisɪv/
 
@@ -16330,7 +14822,7 @@ The integration team checks the conductive adhesive during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.2 BOND IMPLEMENTATION，p. 38
 
-## 629. weakens
+## 571. weakens
 
 **Pronunciation:** /ˈwiːkənz/
 
@@ -16356,7 +14848,7 @@ Corrosion weakens the bond and increases electrical resistance.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.3 Galvanic Corrosion of Dissimilar Materials，p. 27
 
-## 630. lightning strike zone
+## 572. lightning strike zone
 
 **Pronunciation:** /ˈlaɪtnɪŋ straɪk zoʊn/
 
@@ -16382,7 +14874,7 @@ The integration team checks the lightning strike zone during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
 
-## 631. metallic pathway
+## 573. metallic pathway
 
 **Pronunciation:** /məˈtælɪk ˈpæθˌweɪ/
 
@@ -16408,7 +14900,7 @@ The integration team checks the metallic pathway during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
 
-## 632. delamination
+## 574. delamination
 
 **Pronunciation:** /diːˌlæməˈneɪʃən/
 
@@ -16434,7 +14926,7 @@ Composite delamination is a serious structural concern.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.3 Lightning and Fault Currents，p. 38
 
-## 633. conductive metal strip
+## 575. conductive metal strip
 
 **Pronunciation:** /kənˈdəktɪv ˈmɛtəl strɪp/
 
@@ -16460,7 +14952,7 @@ The integration team checks the conductive metal strip during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 39
 
-## 634. multilayer insulation
+## 576. multilayer insulation
 
 **Pronunciation:** /ˌmʌltiˈleɪər ˌɪnsəˈleɪʃən/
 
@@ -16486,7 +14978,7 @@ Conductive multilayer insulation is bonded to prevent static-charge buildup.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 40
 
-## 635. honeycomb panel
+## 577. honeycomb panel
 
 **Pronunciation:** /ˈhəniˌkoʊm ˈpænəl/
 
@@ -16512,7 +15004,7 @@ The integration team checks the honeycomb panel during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.11 METAL HONEYCOMB PANELS，p. 40
 
-## 636. equipment rack
+## 578. equipment rack
 
 **Pronunciation:** /ɪˈkwɪpmənt ræk/
 
@@ -16538,7 +15030,7 @@ An equipment rack should provide defined mounting and bonding points.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
 
-## 637. mounting bracket
+## 579. mounting bracket
 
 **Pronunciation:** /ˈmaʊntɪŋ ˈbrækɪt/
 
@@ -16564,7 +15056,7 @@ Do not rely on a painted mounting bracket for RF return.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
 
-## 638. facility ground
+## 580. facility ground
 
 **Pronunciation:** /fəˈsɪlɪti graʊnd/
 
@@ -16590,7 +15082,7 @@ The integration team checks the facility ground during assembly.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 42
 
-## 639. quality record
+## 581. quality record
 
 **Pronunciation:** /ˈkwɑːləti ˈrekərd/
 
@@ -16616,7 +15108,7 @@ The quality record supports final acceptance.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
 
-## 640. verification matrix
+## 582. verification matrix
 
 **Pronunciation:** /ˌverɪfɪˈkeɪʃən ˈmeɪtrɪks/
 
@@ -16642,7 +15134,7 @@ The avionics ring should have its own verification matrix.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
 
-## 641. bond verification
+## 583. bond verification
 
 **Pronunciation:** /bɑːnd ˌverɪfɪˈkeɪʃən/
 
@@ -16668,7 +15160,7 @@ Bond verification is performed by inspection or resistance measurement.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
 
-## 642. milliohm meter
+## 584. milliohm meter
 
 **Pronunciation:** /ˈmɪliˌoʊm ˈmiːtər/
 
@@ -16694,7 +15186,7 @@ A milliohm meter is connected with separate current and voltage leads.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
 
-## 643. four-wire method
+## 585. four-wire method
 
 **Pronunciation:** /ˈfɔːr waɪər ˈmeθəd/
 
@@ -16720,7 +15212,7 @@ The four-wire method is suitable for low-resistance bond measurements.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
 
-## 644. verification requirement
+## 586. verification requirement
 
 **Pronunciation:** /ˌverɪfɪˈkeɪʃən rɪˈkwaɪərmənt/
 
@@ -16746,7 +15238,7 @@ Each verification requirement is linked to the applicable bond class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
 
-## 645. test data sheet
+## 587. test data sheet
 
 **Pronunciation:** /test ˈdeɪtə ʃiːt/
 
@@ -16772,7 +15264,7 @@ The test data sheet is retained as objective evidence of verification.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
 
-## 646. workmanship
+## 588. workmanship
 
 **Pronunciation:** /ˈwɜːrkmənʃɪp/
 
@@ -16798,7 +15290,7 @@ Poor workmanship may create an intermittent connection.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
 
-## 647. workmanship resistance measurement
+## 589. workmanship resistance measurement
 
 **Pronunciation:** /ˈwərkmənˌʃɪp rɪˈzɪstəns ˈmɛʒərmənt/
 
@@ -16824,7 +15316,7 @@ The engineering team reviews "workmanship resistance measurement" before releasi
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
 
-## 648. mounted equipment
+## 590. mounted equipment
 
 **Pronunciation:** /ˈmaʊnɪd ɪkˈwɪpmənt/
 
@@ -16850,7 +15342,7 @@ The engineering team reviews "mounted equipment" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
 
-## 649. structural joint
+## 591. structural joint
 
 **Pronunciation:** /ˈstrəkʧərəl ʤɔɪnt/
 
@@ -16876,7 +15368,7 @@ The engineering team reviews "structural joint" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
 
-## 650. ground strap measurement
+## 592. ground strap measurement
 
 **Pronunciation:** /graʊnd stræp ˈmɛʒərmənt/
 
@@ -16902,7 +15394,7 @@ The engineering team reviews "ground strap measurement" before releasing the dra
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
 
-## 651. MLI attach point
+## 593. MLI attach point
 
 **Pronunciation:** /em el aɪ əˈtæʧ pɔɪnt/
 
@@ -16928,7 +15420,7 @@ The engineering team reviews "MLI attach point" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
 
-## 652. connector body
+## 594. connector body
 
 **Pronunciation:** /kəˈnɛktər ˈbɑdi/
 
@@ -16954,7 +15446,7 @@ The engineering team reviews "connector body" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
 
-## 653. adjacent metal part
+## 595. adjacent metal part
 
 **Pronunciation:** /əˈʤeɪsənt ˈmɛtəl pɑrt/
 
@@ -16980,7 +15472,7 @@ The engineering team reviews "adjacent metal part" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
 
-## 654. implementation
+## 596. implementation
 
 **Pronunciation:** /ˌɪmplɪmenˈteɪʃən/
 
@@ -17006,7 +15498,7 @@ Good implementation makes the design easier to verify.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
 
-## 655. surface preparation
+## 597. surface preparation
 
 **Pronunciation:** /ˈsɜːrfɪs ˌprepəˈreɪʃən/
 
@@ -17032,7 +15524,7 @@ The drawing should specify the required surface preparation.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
 
-## 656. engineering drawing
+## 598. engineering drawing
 
 **Pronunciation:** /ˌendʒɪˈnɪrɪŋ ˈdrɔːɪŋ/
 
@@ -17058,7 +15550,7 @@ Manufacturing follows the notes on the engineering drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 657. fabrication drawing
+## 599. fabrication drawing
 
 **Pronunciation:** /ˌfæbrɪˈkeɪʃən ˈdrɔːɪŋ/
 
@@ -17084,7 +15576,7 @@ A fabrication drawing is prepared with the required materials and finishes.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 658. assembly drawing
+## 600. assembly drawing
 
 **Pronunciation:** /əˈsembli ˈdrɔːɪŋ/
 
@@ -17110,7 +15602,7 @@ An assembly drawing is prepared with local or flag notes where necessary.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 659. bonding symbol
+## 601. bonding symbol
 
 **Pronunciation:** /ˈbɑːndɪŋ ˈsɪmbəl/
 
@@ -17136,7 +15628,7 @@ A bonding symbol is placed near the applicable drawing note.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 660. production inspection
+## 602. production inspection
 
 **Pronunciation:** /prəˈdʌkʃən ɪnˈspekʃən/
 
@@ -17162,7 +15654,7 @@ A clear drawing note is important for repeatable production inspection.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 661. area to be bonded
+## 603. area to be bonded
 
 **Pronunciation:** /ˈɛriə tɪ bi ˈbɑndɪd/
 
@@ -17188,7 +15680,7 @@ The engineering team reviews "area to be bonded" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 662. class of bond
+## 604. class of bond
 
 **Pronunciation:** /klæs əv bɑnd/
 
@@ -17214,7 +15706,7 @@ The engineering team reviews "class of bond" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 663. strap dimension
+## 605. strap dimension
 
 **Pronunciation:** /stræp dɪˈmɛnʃən/
 
@@ -17240,7 +15732,7 @@ The engineering team reviews "strap dimension" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 664. strap location
+## 606. strap location
 
 **Pronunciation:** /stræp loʊˈkeɪʃən/
 
@@ -17266,7 +15758,7 @@ The engineering team reviews "strap location" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 665. fastener torque
+## 607. fastener torque
 
 **Pronunciation:** /ˈfæsənər tɔrk/
 
@@ -17292,7 +15784,7 @@ The engineering team reviews "fastener torque" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 666. critical bond path
+## 608. critical bond path
 
 **Pronunciation:** /ˈkrɪtɪkəl bɑnd pæθ/
 
@@ -17318,7 +15810,7 @@ The engineering team reviews "critical bond path" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 667. drawing release
+## 609. drawing release
 
 **Pronunciation:** /drɔɪŋ riˈlis/
 
@@ -17344,7 +15836,7 @@ The engineering team reviews "drawing release" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
 
-## 668. bonding note
+## 610. bonding note
 
 **Pronunciation:** /ˈbɑːndɪŋ noʊt/
 
@@ -17370,7 +15862,7 @@ A bonding note is placed where manufacturing personnel can apply it correctly.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 44
 
-## 669. title block
+## 611. title block
 
 **Pronunciation:** /ˈtaɪtəl blɑk/
 
@@ -17396,7 +15888,7 @@ The engineering team reviews "title block" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
 
-## 670. drawing leader
+## 612. drawing leader
 
 **Pronunciation:** /drɔɪŋ ˈlidər/
 
@@ -17422,7 +15914,7 @@ The engineering team reviews "drawing leader" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
 
-## 671. surface finish callout
+## 613. surface finish callout
 
 **Pronunciation:** /ˈsərfəs ˈfɪnɪʃ ˈkɔːlaʊt/
 
@@ -17448,7 +15940,7 @@ The engineering team reviews "surface finish callout" before releasing the drawi
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
 
-## 672. drawing note
+## 614. drawing note
 
 **Pronunciation:** /ˈdrɔːɪŋ noʊt/
 
@@ -17474,7 +15966,7 @@ Use a local drawing note for a special bonding location.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.2 LOCAL AND FLAG NOTES，p. 45
 
-## 673. general note
+## 615. general note
 
 **Pronunciation:** /ˈdʒenrəl noʊt/
 
@@ -17500,7 +15992,7 @@ The general note can define the default cleaning requirement.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
 
-## 674. flag note
+## 616. flag note
 
 **Pronunciation:** /flæɡ noʊt/
 
@@ -17526,7 +16018,7 @@ The flag note identifies surfaces that require preparation.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
 
-## 675. faying surface
+## 617. faying surface
 
 **Pronunciation:** /ˈfeɪɪŋ ˈsɜːrfɪs/
 
@@ -17552,7 +16044,7 @@ Paint on the faying surface will degrade the electrical connection.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 Aluminum to Aluminum Faying Surfaces，p. 47
 
-## 676. anodize
+## 618. anodize
 
 **Pronunciation:** /ˈænədaɪz/
 
@@ -17578,7 +16070,7 @@ The drawing should mask the contact area before anodize.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
 
-## 677. work instruction
+## 619. work instruction
 
 **Pronunciation:** /wɜːrk ɪnˈstrʌkʃən/
 
@@ -17604,7 +16096,7 @@ Do not leave critical bonding steps only in the presentation.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，7 Mobile ship/ground defense 1000，p. 92
 
-## 678. local note
+## 620. local note
 
 **Pronunciation:** /ˈloʊkəl noʊt/
 
@@ -17630,7 +16122,7 @@ Use a local note when one joint has a different resistance limit.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
 
-## 679. electrically conductive surface
+## 621. electrically conductive surface
 
 **Pronunciation:** /ɪˈlɛktrɪkəli kənˈdəktɪv ˈsərfəs/
 
@@ -17656,7 +16148,7 @@ The engineering team reviews "electrically conductive surface" before releasing 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
 
-## 680. masking requirement
+## 622. masking requirement
 
 **Pronunciation:** /ˈmæskɪŋ rɪkˈwaɪrmənt/
 
@@ -17682,7 +16174,7 @@ The engineering team reviews "masking requirement" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
 
-## 681. chemical film treatment
+## 623. chemical film treatment
 
 **Pronunciation:** /ˈkɛmɪkəl fɪlm ˈtritmənt/
 
@@ -17708,7 +16200,7 @@ The engineering team reviews "chemical film treatment" before releasing the draw
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
 
-## 682. electroless nickel plate
+## 624. electroless nickel plate
 
 **Pronunciation:** /ɪˈlɛktrələs ˈnɪkəl pleɪt/
 
@@ -17734,7 +16226,7 @@ The engineering team reviews "electroless nickel plate" before releasing the dra
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.2 ALUMINUM TO STAINLESS STEEL TITANIUM OR INCONEL，p. 48
 
-## 683. free iron contamination
+## 625. free iron contamination
 
 **Pronunciation:** /fri aɪərn kənˌtæməˈneɪʃən/
 
@@ -17760,7 +16252,7 @@ The engineering team reviews "free iron contamination" before releasing the draw
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.3 STAINLESS STEEL INTERFACES，p. 48
 
-## 684. corrosion inhibiting compound
+## 626. corrosion inhibiting compound
 
 **Pronunciation:** /kərˈoʊʒən ˌɪnˈhɪbətɪŋ ˈkɑmpaʊnd/
 
@@ -17786,7 +16278,7 @@ The engineering team reviews "corrosion inhibiting compound" before releasing th
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
 
-## 685. strippable plastic coating
+## 627. strippable plastic coating
 
 **Pronunciation:** /ˈstrɪpəbəl ˈplæstɪk ˈkoʊtɪŋ/
 
@@ -17812,7 +16304,7 @@ The engineering team reviews "strippable plastic coating" before releasing the d
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
 
-## 686. exposed surface
+## 628. exposed surface
 
 **Pronunciation:** /ɪkˈspoʊzd ˈsərfəs/
 
@@ -17838,7 +16330,7 @@ The engineering team reviews "exposed surface" before releasing the drawing.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
 
-## 687. oxidation prevention
+## 629. oxidation prevention
 
 **Pronunciation:** /ˌɑksəˈdeɪʃən priˈvɛnʃən/
 
@@ -17864,7 +16356,7 @@ The engineering team reviews "oxidation prevention" before releasing the drawing
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
 
-## 688. connector panel drawing
+## 630. connector panel drawing
 
 **Pronunciation:** /kəˈnɛktər ˈpænəl drɔɪŋ/
 
@@ -17890,7 +16382,7 @@ The engineering team reviews "connector panel drawing" before releasing the draw
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
 
-## 689. equipment installation drawing
+## 631. equipment installation drawing
 
 **Pronunciation:** /ɪkˈwɪpmənt ˌɪnstəˈleɪʃən drɔɪŋ/
 
@@ -17916,7 +16408,7 @@ The engineering team reviews "equipment installation drawing" before releasing t
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
 
-## 690. bonding checklist
+## 632. bonding checklist
 
 **Pronunciation:** /ˈbɑːndɪŋ ˈtʃeklɪst/
 
@@ -17942,7 +16434,7 @@ The bonding checklist is organized by design and verification topics.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 691. inspection access
+## 633. inspection access
 
 **Pronunciation:** /ɪnˈspekʃən ˈækses/
 
@@ -17968,7 +16460,7 @@ Adequate inspection access is considered during mechanical layout.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 692. installation sequence
+## 634. installation sequence
 
 **Pronunciation:** /ˌɪnstəˈleɪʃən ˈsiːkwəns/
 
@@ -17994,7 +16486,7 @@ The installation sequence is included in the work instructions when needed.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 693. environmental exposure
+## 635. environmental exposure
 
 **Pronunciation:** /ɪnˌvaɪrənˈmentəl ɪkˈspoʊʒər/
 
@@ -18020,7 +16512,7 @@ Expected environmental exposure is reviewed for each bonding location.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 694. checklist item
+## 636. checklist item
 
 **Pronunciation:** /ˈtʃeklɪst ˈaɪtəm/
 
@@ -18046,7 +16538,7 @@ Each checklist item is closed before the bonding design is released.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 695. designated bond area
+## 637. designated bond area
 
 **Pronunciation:** /ˈdɛzɪgˌneɪtɪd bɑnd ˈɛriə/
 
@@ -18072,7 +16564,7 @@ The reviewer records the result for "designated bond area" during the checklist 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 696. clean mating surface
+## 638. clean mating surface
 
 **Pronunciation:** /klin ˈmeɪtɪŋ ˈsərfəs/
 
@@ -18098,7 +16590,7 @@ The reviewer records the result for "clean mating surface" during the checklist 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 697. oil-free surface
+## 639. oil-free surface
 
 **Pronunciation:** /ɔɪl fri ˈsərfəs/
 
@@ -18124,7 +16616,7 @@ The reviewer records the result for "oil-free surface" during the checklist revi
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 698. oxide-free surface
+## 640. oxide-free surface
 
 **Pronunciation:** /ˈɑkˌsaɪd fri ˈsərfəs/
 
@@ -18150,7 +16642,7 @@ The reviewer records the result for "oxide-free surface" during the checklist re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 699. corrosive agent
+## 641. corrosive agent
 
 **Pronunciation:** /kərˈoʊsɪv ˈeɪʤənt/
 
@@ -18176,7 +16668,7 @@ The reviewer records the result for "corrosive agent" during the checklist revie
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 700. electrolytic path
+## 642. electrolytic path
 
 **Pronunciation:** /ˌɪˌlɛktrəˈlɪtɪk pæθ/
 
@@ -18202,7 +16694,7 @@ The reviewer records the result for "electrolytic path" during the checklist rev
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 701. solid contaminant
+## 643. solid contaminant
 
 **Pronunciation:** /ˈsɑləd kənˈtæmənənt/
 
@@ -18228,7 +16720,7 @@ The reviewer records the result for "solid contaminant" during the checklist rev
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 702. low-resistance interface
+## 644. low-resistance interface
 
 **Pronunciation:** /loʊ rɪˈzɪstəns ˈɪnərˌfeɪs/
 
@@ -18254,7 +16746,7 @@ The reviewer records the result for "low-resistance interface" during the checkl
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 703. finish restoration
+## 645. finish restoration
 
 **Pronunciation:** /ˈfɪnɪʃ ˌrɛstərˈeɪʃən/
 
@@ -18280,7 +16772,7 @@ The reviewer records the result for "finish restoration" during the checklist re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 704. compatible material
+## 646. compatible material
 
 **Pronunciation:** /kəmˈpætəbəl məˈtɪriəl/
 
@@ -18306,7 +16798,7 @@ The reviewer records the result for "compatible material" during the checklist r
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 705. high-current capability
+## 647. high-current capability
 
 **Pronunciation:** /haɪ ˈkɑrənt ˌkeɪpəˈbɪləti/
 
@@ -18332,7 +16824,7 @@ The reviewer records the result for "high-current capability" during the checkli
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 706. hostile environment
+## 648. hostile environment
 
 **Pronunciation:** /ˈhɑstəl ɪnˈvaɪrənmənt/
 
@@ -18358,7 +16850,7 @@ The reviewer records the result for "hostile environment" during the checklist r
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 707. accessible location
+## 649. accessible location
 
 **Pronunciation:** /ækˈsɛsəbəl loʊˈkeɪʃən/
 
@@ -18384,7 +16876,7 @@ The reviewer records the result for "accessible location" during the checklist r
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 708. replacement access
+## 650. replacement access
 
 **Pronunciation:** /rɪˈpleɪsmənt ˈækˌsɛs/
 
@@ -18410,7 +16902,7 @@ The reviewer records the result for "replacement access" during the checklist re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 709. direct joining
+## 651. direct joining
 
 **Pronunciation:** /dɪˈrɛkt ˈʤɔɪnɪŋ/
 
@@ -18436,7 +16928,7 @@ The reviewer records the result for "direct joining" during the checklist review
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 710. adjacent finish
+## 652. adjacent finish
 
 **Pronunciation:** /əˈʤeɪsənt ˈfɪnɪʃ/
 
@@ -18462,7 +16954,7 @@ The reviewer records the result for "adjacent finish" during the checklist revie
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 711. drawing designation
+## 653. drawing designation
 
 **Pronunciation:** /drɔɪŋ ˌdɛzɪgˈneɪʃən/
 
@@ -18488,7 +16980,7 @@ The reviewer records the result for "drawing designation" during the checklist r
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 712. inspection criterion
+## 654. inspection criterion
 
 **Pronunciation:** /ˌɪnˈspɛkʃən kraɪˈtɪriən/
 
@@ -18514,7 +17006,7 @@ The reviewer records the result for "inspection criterion" during the checklist 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 713. acceptance criterion
+## 655. acceptance criterion
 
 **Pronunciation:** /əkˈsɛptəns kraɪˈtɪriən/
 
@@ -18540,7 +17032,7 @@ The reviewer records the result for "acceptance criterion" during the checklist 
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 714. nonconformance
+## 656. nonconformance
 
 **Pronunciation:** /ˌnɑːnkənˈfɔːrməns/
 
@@ -18566,7 +17058,7 @@ The reviewer records the result for "nonconformance" during the checklist review
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 715. inspection finding
+## 657. inspection finding
 
 **Pronunciation:** /ˌɪnˈspɛkʃən ˈfaɪndɪŋ/
 
@@ -18592,7 +17084,7 @@ The reviewer records the result for "inspection finding" during the checklist re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 716. process control
+## 658. process control
 
 **Pronunciation:** /ˈprɔˌsɛs kənˈtroʊl/
 
@@ -18618,7 +17110,7 @@ The reviewer records the result for "process control" during the checklist revie
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 717. bond integrity
+## 659. bond integrity
 
 **Pronunciation:** /bɑnd ˌɪnˈtɛgrəti/
 
@@ -18644,7 +17136,7 @@ The reviewer records the result for "bond integrity" during the checklist review
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
 
-## 718. measurement point
+## 660. measurement point
 
 **Pronunciation:** /ˈmeʒərmənt pɔɪnt/
 
@@ -18670,7 +17162,7 @@ Each measurement point is accessible to the verification technician.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 719. test lead
+## 661. test lead
 
 **Pronunciation:** /test liːd/
 
@@ -18696,7 +17188,7 @@ A short test lead is useful for reducing measurement error.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 720. bond resistance limit
+## 662. bond resistance limit
 
 **Pronunciation:** /bɑːnd rɪˈzɪstəns ˈlɪmɪt/
 
@@ -18722,7 +17214,7 @@ The bond resistance limit is selected for the applicable bond class.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 721. compliance evidence
+## 663. compliance evidence
 
 **Pronunciation:** /kəmˈplaɪəns ˈevɪdəns/
 
@@ -18748,7 +17240,7 @@ Recorded test data is retained as compliance evidence.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 722. corrective action
+## 664. corrective action
 
 **Pronunciation:** /kəˈrektɪv ˈækʃən/
 
@@ -18774,7 +17266,7 @@ A corrective action is recorded when inspection finds an unacceptable bond.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 723. strap sizing
+## 665. strap sizing
 
 **Pronunciation:** /stræp ˈsaɪzɪŋ/
 
@@ -18800,7 +17292,7 @@ The reviewer records the result for "strap sizing" during the checklist review.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 724. conductive clamp
+## 666. conductive clamp
 
 **Pronunciation:** /kənˈdəktɪv klæmp/
 
@@ -18826,7 +17318,7 @@ The reviewer records the result for "conductive clamp" during the checklist revi
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 725. clamp tang
+## 667. clamp tang
 
 **Pronunciation:** /klæmp tɑŋ/
 
@@ -18852,7 +17344,7 @@ The reviewer records the result for "clamp tang" during the checklist review.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 726. movement allowance
+## 668. movement allowance
 
 **Pronunciation:** /ˈmuvmənt əˈlaʊəns/
 
@@ -18878,7 +17370,7 @@ The reviewer records the result for "movement allowance" during the checklist re
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 727. checklist closure
+## 669. checklist closure
 
 **Pronunciation:** /ˈʧɛˌklɪst ˈkloʊʒər/
 
@@ -18904,7 +17396,7 @@ The reviewer records the result for "checklist closure" during the checklist rev
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
 
-## 728. capacitive reactance
+## 670. capacitive reactance
 
 **Pronunciation:** /kəˈpæsətɪv riˈæktəns/
 
@@ -18930,7 +17422,7 @@ Capacitive reactance is dependent on frequency and capacitance.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
 
-## 729. inductive reactance
+## 671. inductive reactance
 
 **Pronunciation:** /ɪnˈdʌktɪv riˈæktəns/
 
@@ -18956,7 +17448,7 @@ Inductive reactance is greater when frequency or inductance increases.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
 
-## 730. conductance
+## 672. conductance
 
 **Pronunciation:** /kənˈdʌktəns/
 
@@ -18982,7 +17474,7 @@ Conductance is expressed in siemens.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
 
-## 731. phase angle
+## 673. phase angle
 
 **Pronunciation:** /feɪz ˈæŋgəl/
 
@@ -19008,7 +17500,7 @@ The engineer records the phase angle with the impedance measurement.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
 
-## 732. complex quantity
+## 674. complex quantity
 
 **Pronunciation:** /ˈkɑmplɛks kˈwɑntəti/
 
@@ -19034,7 +17526,7 @@ The engineer records the complex quantity in the test report.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
 
-## 733. imaginary part
+## 675. imaginary part
 
 **Pronunciation:** /ˌɪˈmæʤəˌnɛri pɑrt/
 
@@ -19060,7 +17552,7 @@ The engineer plots the imaginary part beside the real part.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
 
-## 734. surface resistance
+## 676. surface resistance
 
 **Pronunciation:** /ˈsɜːrfɪs rɪˈzɪstəns/
 
@@ -19086,7 +17578,7 @@ Surface resistance is important when evaluating static-charge dissipation.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
 
-## 735. bulk resistivity
+## 677. bulk resistivity
 
 **Pronunciation:** /bʌlk ˌriːzɪˈstɪvəti/
 
@@ -19112,7 +17604,7 @@ Bulk resistivity is used to compare conductive and insulating materials.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
 
-## 736. electrostatic charge
+## 678. electrostatic charge
 
 **Pronunciation:** /ɪˌlektroʊˈstætɪk tʃɑːrdʒ/
 
@@ -19138,7 +17630,7 @@ Electrostatic charge is dissipated through a suitable bonding path.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
 
-## 737. reference plane
+## 679. reference plane
 
 **Pronunciation:** /ˈrefərəns pleɪn/
 
@@ -19164,7 +17656,7 @@ All critical shields should return to the reference plane.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
 
-## 738. zero reference potential
+## 680. zero reference potential
 
 **Pronunciation:** /ˈziroʊ ˈrɛfərəns pəˈtɛnʃəl/
 
@@ -19190,7 +17682,7 @@ The engineer measures voltage relative to the zero reference potential.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
 
-## 739. primary structure
+## 681. primary structure
 
 **Pronunciation:** /ˈpraɪˌmɛri ˈstrəkʧər/
 
@@ -19216,7 +17708,7 @@ The bonding path connects the equipment to the primary structure.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
 
-## 740. secondary structure
+## 682. secondary structure
 
 **Pronunciation:** /ˈsɛkənˌdɛri ˈstrəkʧər/
 
@@ -19242,7 +17734,7 @@ The engineer checks the bond to the secondary structure.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
 
-## 741. tertiary structure
+## 683. tertiary structure
 
 **Pronunciation:** /ˈtərʃəri ˈstrəkʧər/
 
@@ -19268,7 +17760,7 @@ The drawing identifies the bond to the tertiary structure.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
 
-## 742. to fay
+## 684. to fay
 
 **Pronunciation:** /tɪ feɪ/
 
@@ -19294,7 +17786,7 @@ The installer prepares the mating surfaces to fay without a visible gap.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
 
-## 743. degreasing
+## 685. degreasing
 
 **Pronunciation:** /diːˈɡriːsɪŋ/
 
@@ -19320,7 +17812,7 @@ Degreasing is completed before a bonding surface is prepared.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 744. solvent cleaning
+## 686. solvent cleaning
 
 **Pronunciation:** /ˈsɑːlvənt ˈkliːnɪŋ/
 
@@ -19346,7 +17838,7 @@ Solvent cleaning is completed with a material compatible with the base metal.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 745. alkaline cleaning
+## 687. alkaline cleaning
 
 **Pronunciation:** /ˈælkəˌlaɪn ˈklinɪŋ/
 
@@ -19372,7 +17864,7 @@ The technician reviews "alkaline cleaning" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 746. electrolytic cleaning
+## 688. electrolytic cleaning
 
 **Pronunciation:** /ˌɪˌlɛktrəˈlɪtɪk ˈklinɪŋ/
 
@@ -19398,7 +17890,7 @@ The technician reviews "electrolytic cleaning" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 747. anodic cleaning
+## 689. anodic cleaning
 
 **Pronunciation:** /əˈnɑːdɪk ˈklinɪŋ/
 
@@ -19424,7 +17916,7 @@ The technician reviews "anodic cleaning" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 748. cathodic cleaning
+## 690. cathodic cleaning
 
 **Pronunciation:** /kəˈθɑːdɪk ˈklinɪŋ/
 
@@ -19450,7 +17942,7 @@ The technician reviews "cathodic cleaning" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 749. emulsion cleaning
+## 691. emulsion cleaning
 
 **Pronunciation:** /ɪˈməlʃən ˈklinɪŋ/
 
@@ -19476,7 +17968,7 @@ The technician reviews "emulsion cleaning" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 750. hydrocarbon solvent
+## 692. hydrocarbon solvent
 
 **Pronunciation:** /ˌhaɪdroʊˈkɑrbən ˈsɑlvənt/
 
@@ -19502,7 +17994,7 @@ The technician reviews "hydrocarbon solvent" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 751. vapor degreasing
+## 693. vapor degreasing
 
 **Pronunciation:** /ˈveɪpər diːˈɡriːsɪŋ/
 
@@ -19528,7 +18020,7 @@ The technician reviews "vapor degreasing" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 752. acid cleaning
+## 694. acid cleaning
 
 **Pronunciation:** /ˈæsəd ˈklinɪŋ/
 
@@ -19554,7 +18046,7 @@ The technician reviews "acid cleaning" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
 
-## 753. oxide film
+## 695. oxide film
 
 **Pronunciation:** /ˈɑːksaɪd fɪlm/
 
@@ -19580,7 +18072,7 @@ An excessive oxide film is removed before an electrical bond is assembled.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 754. mineral acid
+## 696. mineral acid
 
 **Pronunciation:** /ˈmɪnərəl ˈæsəd/
 
@@ -19606,7 +18098,7 @@ The technician reviews "mineral acid" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 755. organic acid
+## 697. organic acid
 
 **Pronunciation:** /ɔrˈgænɪk ˈæsəd/
 
@@ -19632,7 +18124,7 @@ The technician reviews "organic acid" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 756. pickling
+## 698. pickling
 
 **Pronunciation:** /ˈpɪklɪŋ/
 
@@ -19658,7 +18150,7 @@ The technician reviews "pickling" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 757. scale removal
+## 699. scale removal
 
 **Pronunciation:** /skeɪl rɪˈmuvəl/
 
@@ -19684,7 +18176,7 @@ The technician reviews "scale removal" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 758. abrasive medium
+## 700. abrasive medium
 
 **Pronunciation:** /əˈbreɪsɪv ˈmidiəm/
 
@@ -19710,7 +18202,7 @@ The technician reviews "abrasive medium" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 759. hydrogen embrittlement
+## 701. hydrogen embrittlement
 
 **Pronunciation:** /ˈhaɪdrəʤən ɪmˈbrɪtəlmənt/
 
@@ -19736,7 +18228,7 @@ The technician reviews "hydrogen embrittlement" when preparing a bonding surface
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 760. molten salt bath cleaning
+## 702. molten salt bath cleaning
 
 **Pronunciation:** /ˈmoʊltən sɔlt bæθ ˈklinɪŋ/
 
@@ -19762,7 +18254,7 @@ The technician reviews "molten salt bath cleaning" when preparing a bonding surf
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 761. saponification
+## 703. saponification
 
 **Pronunciation:** /səˌpɑnəfəˈkeɪʃən/
 
@@ -19788,7 +18280,7 @@ The technician reviews "saponification" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 762. base-induced hydrolysis
+## 704. base-induced hydrolysis
 
 **Pronunciation:** /beɪs ˌɪnˈdust haɪˈdrɑləsəs/
 
@@ -19814,7 +18306,7 @@ The technician reviews "base-induced hydrolysis" when preparing a bonding surfac
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 763. ultrasonic cleaning
+## 705. ultrasonic cleaning
 
 **Pronunciation:** /ˌəltrəˈsɑnɪk ˈklinɪŋ/
 
@@ -19840,7 +18332,7 @@ The technician reviews "ultrasonic cleaning" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
 
-## 764. abrasive blasting
+## 706. abrasive blasting
 
 **Pronunciation:** /əˈbreɪsɪv ˈblæstɪŋ/
 
@@ -19866,7 +18358,7 @@ Abrasive blasting is controlled to avoid excessive material removal.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
 
-## 765. hand cleaning
+## 707. hand cleaning
 
 **Pronunciation:** /hænd ˈklinɪŋ/
 
@@ -19892,7 +18384,7 @@ The technician reviews "hand cleaning" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
 
-## 766. lint-free cloth
+## 708. lint-free cloth
 
 **Pronunciation:** /lɪnt fri klɔθ/
 
@@ -19918,7 +18410,7 @@ The technician reviews "lint-free cloth" when preparing a bonding surface.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
 
-## 767. circumferential
+## 709. circumferential
 
 **Pronunciation:** /sərˌkʌmfəˈrenʃəl/
 
@@ -19944,7 +18436,7 @@ The circumferential path reduces the return loop area.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 21
 
-## 768. structural element
+## 710. structural element
 
 **Pronunciation:** /ˈstrʌktʃərəl ˈelɪmənt/
 
@@ -19970,7 +18462,7 @@ An isolated structural element may become a noise source.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 40
 
-## 769. continuous
+## 711. continuous
 
 **Pronunciation:** /kənˈtɪnjuəs/
 
@@ -19996,7 +18488,7 @@ A continuous path is better than several isolated metal strips.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
 
-## 770. uniform
+## 712. uniform
 
 **Pronunciation:** /ˈjuːnɪfɔːrm/
 
@@ -20022,7 +18514,7 @@ A uniform reference helps reduce unexpected current paths.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 19
 
-## 771. open-ended
+## 713. open-ended
 
 **Pronunciation:** /ˌoʊpən ˈendɪd/
 
@@ -20048,7 +18540,7 @@ An open-ended structure cannot be treated as a fully enclosed shield.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 772. low-impedance
+## 714. low-impedance
 
 **Pronunciation:** /loʊ ɪmˈpiːdəns/
 
@@ -20074,7 +18566,7 @@ A low-impedance connection is essential for RF return current.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
 
-## 773. low-inductance
+## 715. low-inductance
 
 **Pronunciation:** /loʊ ɪnˈdʌktəns/
 
@@ -20100,7 +18592,7 @@ A low-inductance path is more important than DC resistance at high frequency.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 774. resonance
+## 716. resonance
 
 **Pronunciation:** /ˈrezənəns/
 
@@ -20126,7 +18618,7 @@ A long strap may resonate at certain frequencies.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 775. joint
+## 717. joint
 
 **Pronunciation:** /dʒɔɪnt/
 
@@ -20152,7 +18644,7 @@ A loose joint can increase resistance and noise.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 776. vehicle structure
+## 718. vehicle structure
 
 **Pronunciation:** /ˈviːəkəl ˈstrʌktʃər/
 
@@ -20178,7 +18670,7 @@ In a non-conductive ring, the vehicle structure must be defined carefully.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 139
 
-## 777. interconnected
+## 719. interconnected
 
 **Pronunciation:** /ˌɪntərkəˈnektɪd/
 
@@ -20204,7 +18696,7 @@ Interconnected metal paths reduce potential differences.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
 
-## 778. dedicated return
+## 720. dedicated return
 
 **Pronunciation:** /ˈdedɪkeɪtɪd rɪˈtɜːrn/
 
@@ -20230,7 +18722,7 @@ A dedicated return keeps load current out of the reference ring.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
 
-## 779. backbone
+## 721. backbone
 
 **Pronunciation:** /ˈbækboʊn/
 
@@ -20256,7 +18748,7 @@ The backbone should follow the main cable route.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 780. parallel path
+## 722. parallel path
 
 **Pronunciation:** /ˈpærəlel pæθ/
 
@@ -20282,7 +18774,7 @@ A single path is less robust than several parallel paths.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 781. controlled interconnection
+## 723. controlled interconnection
 
 **Pronunciation:** /kənˈtroʊld ˌɪntərkəˈnekʃən/
 
@@ -20308,7 +18800,7 @@ Controlled interconnection prevents accidental current paths.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 13
 
-## 782. radial bus
+## 724. radial bus
 
 **Pronunciation:** /ˈreɪdiəl bʌs/
 
@@ -20334,7 +18826,7 @@ Three radial buses can match the 120-degree panel layout.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 783. chassis reference
+## 725. chassis reference
 
 **Pronunciation:** /ˈʃæsi ˈrefərəns/
 
@@ -20360,7 +18852,7 @@ A stable chassis reference improves Electromagnetic Interference (EMI) repeatabi
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
 
-## 784. cable tray
+## 726. cable tray
 
 **Pronunciation:** /ˈkeɪbəl treɪ/
 
@@ -20386,7 +18878,7 @@ The cable tray should be connected to both reference rings.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
 
-## 785. conduit
+## 727. conduit
 
 **Pronunciation:** /ˈkɑːnduɪt/
 
@@ -20412,7 +18904,7 @@ The conduit must be electrically connected at both ends.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
 
-## 786. local chassis
+## 728. local chassis
 
 **Pronunciation:** /ˈloʊkəl ˈʃæsi/
 
@@ -20438,7 +18930,7 @@ Local chassis bonding reduces cable shield current loops.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 12
 
-## 787. fault protection
+## 729. fault protection
 
 **Pronunciation:** /fɔːlt prəˈtekʃən/
 
@@ -20464,7 +18956,7 @@ Bonding for fault protection is different from RF bonding.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN 11，p. 4
 
-## 788. overload current
+## 730. overload current
 
 **Pronunciation:** /ˈoʊvərloʊd ˈkɜːrənt/
 
@@ -20490,7 +18982,7 @@ Overload current may heat a narrow conductor quickly.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
 
-## 789. current-carrying capability
+## 731. current-carrying capability
 
 **Pronunciation:** /ˈkɜːrənt ˈkæriɪŋ ˌkeɪpəˈbɪləti/
 
@@ -20516,7 +19008,7 @@ A wide conductor has better current-carrying capability.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 8
 
-## 790. return loop
+## 732. return loop
 
 **Pronunciation:** /rɪˈtɜːrn luːp/
 
@@ -20542,7 +19034,7 @@ A large return loop can radiate more noise.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 137
 
-## 791. loop area
+## 733. loop area
 
 **Pronunciation:** /luːp ˈeriə/
 
@@ -20568,7 +19060,7 @@ Keep the bonding path close to the harness to minimize loop area.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 792. termination strategy
+## 734. termination strategy
 
 **Pronunciation:** /ˌtɜːrmɪˈneɪʃən ˈstrætədʒi/
 
@@ -20594,7 +19086,7 @@ A clear termination strategy is required before harness design.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 793. DC resistance
+## 735. DC resistance
 
 **Pronunciation:** /ˌdiː ˈsiː rɪˈzɪstəns/
 
@@ -20620,7 +19112,7 @@ Use a four-wire meter for low DC resistance measurements.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
 
-## 794. end-to-end resistance
+## 736. end-to-end resistance
 
 **Pronunciation:** /end tuː end rɪˈzɪstəns/
 
@@ -20646,7 +19138,7 @@ End-to-end resistance is different from single-joint resistance.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
 
-## 795. surface conductivity
+## 737. surface conductivity
 
 **Pronunciation:** /ˈsɜːrfɪs ˌkɑːndʌkˈtɪvəti/
 
@@ -20672,7 +19164,7 @@ Poor surface conductivity can create local charge buildup.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic Discharge (Class S)，p. 22
 
-## 796. conductive coating
+## 738. conductive coating
 
 **Pronunciation:** /kənˈdʌktɪv ˈkoʊtɪŋ/
 
@@ -20698,7 +19190,7 @@ Conductive coating can help control static charge on a composite surface.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8 Electrostatic charge control，p. 116
 
-## 797. floating conductor
+## 739. floating conductor
 
 **Pronunciation:** /ˈfloʊtɪŋ kənˈdʌktər/
 
@@ -20724,7 +19216,7 @@ Copper pieces on the panel should not become floating conductors.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 798. re-radiator
+## 740. re-radiator
 
 **Pronunciation:** /ˌriːˈreɪdieɪtər/
 
@@ -20750,7 +19242,7 @@ Bonding the panel reduces the chance of re-radiation.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 799. metallized layer
+## 741. metallized layer
 
 **Pronunciation:** /ˈmetəlaɪzd ˈleɪər/
 
@@ -20776,7 +19268,7 @@ A metallized layer can improve shielding if it is properly terminated.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 800. lightning indirect effect
+## 742. lightning indirect effect
 
 **Pronunciation:** /ˈlaɪtnɪŋ ˌɪndəˈrekt ɪˈfekt/
 
@@ -20801,6 +19293,1514 @@ Reference rings help control some lightning indirect effects, but they are not e
 參考環有助於控制部分雷擊間接效應，但單靠它們並不足夠。
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.1 Margins，p. 59
+
+## 743. electrostatic discharge prevention
+
+**Pronunciation:** /ˌɪˌlɛktroʊˈstætɪk ˈdɪsˌʧɑrʤ priˈvɛnʃən/
+
+**Chinese meaning:** 靜電放電預防
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the electrostatic discharge prevention while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估靜電放電預防。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "electrostatic discharge prevention" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「靜電放電預防」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+## 744. dictate
+
+**Pronunciation:** /dɪkˈteɪt/
+
+**Chinese meaning:** 規定；命令；指定
+
+**Category:** Requirements & Process
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The designer does not need to dictate how manufacturing performs the bonding task.
+
+設計師不需要規定製造單位如何執行 搭接 作業。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The specification may dictate the required test method.
+
+規範可能會指定所需的測試方法。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.4 Performance Requirements，p. 18
+
+## 745. derived requirement
+
+**Pronunciation:** /dɪˈraɪvd rɪˈkwaɪərmənt/
+
+**Chinese meaning:** 衍生需求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+A derived requirement is created from system analysis and interfaces.
+
+衍生需求是由系統分析與介面關係所產生。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+Each derived requirement is part of the allocated baseline.
+
+每項衍生需求都是分配基準的一部分。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 746. resonance
+
+**Pronunciation:** /ˈrezənəns/
+
+**Chinese meaning:** 共振
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 4
+
+**Example 1**
+
+The bonding path should avoid unwanted resonance.
+
+搭接路徑應避免不必要的共振。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+A long strap may resonate at certain frequencies.
+
+很長的搭接帶可能在特定頻率產生共振。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 747. procurement
+
+**Pronunciation:** /prəˈkjʊrmənt/ | https://youglish.com/pronounce/procurement/english
+
+**Chinese meaning:** 採購
+
+**Category:** Manufacturing / Procurement
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Procurement should confirm copper foil availability before design freeze.
+
+設計凍結前，採購應確認銅箔供應可行性。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 161
+
+**Example 2**
+
+The procurement quantity should include expected cutting loss.
+
+採購數量應包含預期裁切損耗。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
+
+## 748. briefing document
+
+**Pronunciation:** /ˈbriːfɪŋ ˈdɑːkjumənt/
+
+**Chinese meaning:** 簡報文件；說明文件
+
+**Category:** Consultant Communication / Reply
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Please refer to the briefing document for more details.
+
+更多細節請參考簡報文件。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.4 High-power microwave (HPM) sources，p. 87
+
+**Example 2**
+
+The briefing document summarizes the current grounding concept.
+
+該簡報文件彙整了目前的接地概念。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.2.1.1 Specifications, standards, and handbooks，p. 41
+
+## 749. supporting explanation
+
+**Pronunciation:** /səˈpɔːrtɪŋ ˌekspləˈneɪʃən/
+
+**Chinese meaning:** 補充說明；佐證說明
+
+**Category:** Consultant Communication / Reply
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The attached file includes our responses and supporting explanations.
+
+附件包含我們的回覆與補充說明。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，3.22 Space vehicle，p. 15
+
+**Example 2**
+
+A supporting explanation is provided for the proposed bonding method.
+
+針對建議的搭接方法已提供補充說明。
+
+**Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 14
+
+## 750. specific
+
+**Pronunciation:** /spəˈsɪfɪk/
+
+**Chinese meaning:** 特定的；明確的
+
+**Category:** Requirements & Process
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Specific bonding requirements apply to each hardware item.
+
+每項硬體都適用特定的接合要求。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11.3 Mechanical interfaces，p. 145
+
+**Example 2**
+
+Program documents may include requirements for a specific project.
+
+計畫文件可能包含特定專案的要求。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
+
+## 751. disturb
+
+**Pronunciation:** /dɪˈstɝːb/
+
+**Chinese meaning:** 干擾；擾亂
+
+**Category:** System Behavior / Verification
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+High-frequency current can disturb low-level sensor signals.
+
+高頻電流可能干擾低電位感測器訊號。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
+
+**Example 2**
+
+Switching noise may disturb the Data Acquisition (DAQ) channels.
+
+切換雜訊可能干擾 DAQ 通道。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 752. parasitic capacitance
+
+**Pronunciation:** /ˌpærəˈsɪtɪk kəˈpæsɪtəns/ | https://youglish.com/pronounce/parasitic%20capacitance/english
+
+**Chinese meaning:** 寄生電容
+
+**Category:** Electromagnetic Compatibility (EMC) Risk / Coupling Paths
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+Parasitic capacitance can couple actuator noise into a nearby sensor line.
+
+寄生電容可能將致動器雜訊耦合到附近感測器線路。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+A conductive reference surface helps control parasitic capacitance paths.
+
+導電參考面有助於控制寄生電容路徑。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
+
+## 753. contamination
+
+**Pronunciation:** /kənˌtæm.əˈneɪ.ʃən/
+
+**Chinese meaning:** 污染；污染物
+
+**Category:** Environmental Exposure / Contamination
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Surface contamination increases bonding resistance.
+
+表面污染會增加搭接電阻。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
+
+**Example 2**
+
+Inspection should identify contamination before assembly.
+
+檢查應在組裝前找出污染物。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
+
+## 754. precipitation static
+
+**Pronunciation:** /prɪˌsɪpɪˈteɪʃn ˈstætɪk/ | https://youglish.com/pronounce/precipitation%20static/english
+
+**Chinese meaning:** 降水靜電；P-static
+
+**Category:** ESD / Precipitation Static (P-static) / Lightning
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+Precipitation static can accumulate on non-conductive surfaces.
+
+降水靜電可能累積在不導電表面上。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.2 Precipitation static (P-static)，p. 121
+
+**Example 2**
+
+The avionics ring needs a controlled discharge path for precipitation static.
+
+航電環需要為降水靜電提供可控洩放路徑。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8 Electrostatic charge control，p. 115
+
+## 755. practical implementation
+
+**Pronunciation:** /ˈpræk.tɪ.kəl ˌɪm.plə.menˈteɪ.ʃən/
+
+**Chinese meaning:** 實際執行；實作方式
+
+**Category:** Documentation / Lessons Learned
+
+**Difficulty:** 3
+
+**Example 1**
+
+We need practical implementation guidance, not only theoretical Electromagnetic Compatibility (EMC) advice.
+
+我們需要實際執行的指導，而不只是理論上的 EMC 建議。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 82
+
+**Example 2**
+
+The consultant should recommend practical implementation methods for composite structures.
+
+顧問應建議適用於複合材質結構的實作方式。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.2 CORROSION CONTROL，p. 46
+
+## 756. incorporate
+
+**Pronunciation:** /ɪnˈkɔːrpəreɪt/
+
+**Chinese meaning:** 納入；整合；包含
+
+**Category:** Design Integration
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The designer must incorporate mechanical and thermal requirements.
+
+設計師必須納入機械與熱要求。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
+
+**Example 2**
+
+The panel design should incorporate dedicated bonding points.
+
+板件設計應納入專用 搭接 點。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
+
+## 757. particularly
+
+**Pronunciation:** /pərˈtɪkjələrli/
+
+**Chinese meaning:** 特別地；尤其
+
+**Category:** General English
+
+**Difficulty:** Basic
+
+**Example 1**
+
+This is particularly important around fuel and pyrotechnics.
+
+這在燃料與火工品周圍特別重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+Class R bonding is particularly sensitive to strap length.
+
+R 類搭接對 搭接帶 長度特別敏感。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
+
+## 758. proper
+
+**Pronunciation:** /ˈprɑː.pɚ/
+
+**Chinese meaning:** 適當的；正確的
+
+**Category:** Harness / Wiring / Shielding
+
+**Difficulty:** 2
+
+**Example 1**
+
+Proper shield termination is required for high-frequency Electromagnetic Compatibility (EMC) control.
+
+高頻 EMC 控制需要適當的屏蔽端接。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 134
+
+**Example 2**
+
+A proper bonding path should be short and low impedance.
+
+適當的搭接路徑應該短且低阻抗。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.1 Power current return path，p. 142
+
+## 759. intra-system Electromagnetic Compatibility (EMC)
+
+**Pronunciation:** /ˈɪntrə ˈsɪstəm ˌiː em ˈsiː/ | https://youglish.com/pronounce/intra-system%20EMC/english
+
+**Chinese meaning:** 系統內 EMC；系統內部相容性
+
+**Category:** Electromagnetic Compatibility (EMC) / Electromagnetic Environmental Effects (E3) Planning
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+Intra-system Electromagnetic Compatibility (EMC) checks whether one onboard subsystem interferes with another.
+
+系統內 EMC 檢查一個機載子系統是否會干擾另一個子系統。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 59
+
+**Example 2**
+
+JetVane operation is a key intra-system Electromagnetic Compatibility (EMC) case for Data Acquisition (DAQ) monitoring.
+
+JetVane 動作是 DAQ 監測的重要系統內 EMC 情境。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，5.2 Intra-system electromagnetic compatibility (EMC)，p. 18
+
+## 760. regarding
+
+**Pronunciation:** /rɪˈɡɑːr.dɪŋ/
+
+**Chinese meaning:** 關於；有關
+
+**Category:** Documentation / Lessons Learned
+
+**Difficulty:** 2
+
+**Example 1**
+
+We would like to consult with you regarding the grounding architecture.
+
+我們想就接地架構向您請教。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 125
+
+**Example 2**
+
+The attached file includes discussion topics regarding MIL-STD-464 compliance.
+
+附件包含有關 MIL-STD-464 合規性的討論議題。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 53
+
+## 761. concise
+
+**Pronunciation:** /kənˈsaɪs/
+
+**Chinese meaning:** 簡潔的；扼要的
+
+**Category:** Documentation / Lessons Learned
+
+**Difficulty:** 2
+
+**Example 1**
+
+Please keep the briefing document concise and focused.
+
+請讓簡報文件保持簡潔且聚焦。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+A concise summary helps the consultant understand the main issue quickly.
+
+簡潔的摘要有助於顧問快速了解主要問題。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 762. challenge
+
+**Pronunciation:** /ˈtʃæl.ɪndʒ/
+
+**Chinese meaning:** 挑戰
+
+**Category:** Troubleshooting
+
+**Difficulty:** 2
+
+**Example 1**
+
+The key challenge is the non-conductive composite structure.
+
+主要挑戰是不導電的複合材質結構。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9 Faying Surfaces, Joints, and Seams，p. 29
+
+**Example 2**
+
+Cable shield termination is a major challenge in this design.
+
+線纜屏蔽端接是此設計中的主要挑戰。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9 Faying Surfaces, Joints, and Seams，p. 30
+
+## 763. arranged at
+
+**Pronunciation:** /əˈreɪndʒd æt/
+
+**Chinese meaning:** 以……角度／位置排列
+
+**Category:** Grounding / Bonding
+
+**Difficulty:** 3
+
+**Example 1**
+
+The three composite panels are arranged at 120 degrees.
+
+三片複合板以 120 度排列。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 85
+
+**Example 2**
+
+The bonding points should be arranged at regular intervals around the ring.
+
+搭接點應沿航電環以固定間距排列。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 85
+
+## 764. Mercedes-star
+
+**Pronunciation:** /mɚˈseɪ.diːz stɑːr/
+
+**Chinese meaning:** 賓士星形結構；三叉星形配置
+
+**Category:** Overview / Scope
+
+**Difficulty:** 3
+
+**Example 1**
+
+The A1 mounting panels are arranged in a Mercedes-star configuration.
+
+A1 安裝板以賓士星形配置排列。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+The Mercedes-star layout provides three vertical mounting surfaces inside the ring.
+
+賓士星形配置在航電環內提供三個垂直安裝面。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 765. experience
+
+**Pronunciation:** /ɪkˈspɪr.i.əns/
+
+**Chinese meaning:** 經驗
+
+**Category:** Documentation / Lessons Learned
+
+**Difficulty:** 2
+
+**Example 1**
+
+We would appreciate your experience in rocket integration testing.
+
+我們很希望了解您在火箭整合測試方面的經驗。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 108
+
+**Example 2**
+
+Practical experience is important for grounding and shielding implementation.
+
+實務經驗對接地與屏蔽實作非常重要。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 103
+
+## 766. diagram
+
+**Pronunciation:** /ˈdaɪ.ə.ɡræm/
+
+**Chinese meaning:** 示意圖；圖解
+
+**Category:** Documentation / Lessons Learned
+
+**Difficulty:** 2
+
+**Example 1**
+
+The diagram shows the bonding connection between the panels and the avionics ring.
+
+示意圖顯示複合板與航電環之間的搭接連接。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，A.3.10 Multilayer Insulation，p. 6
+
+**Example 2**
+
+A clear diagram will help the consultant understand the installation concept.
+
+清楚的示意圖有助於顧問理解安裝概念。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.11 Verification，p. 46
+
+## 767. purposed
+
+**Pronunciation:** /ˈpɝː.pəst/
+
+**Chinese meaning:** 有目的的；被設計為某用途的（較少用；名詞建議用 purpose）
+
+**Category:** Documentation / Lessons Learned
+
+**Difficulty:** 3
+
+**Example 1**
+
+The proposed bonding network is purposed to provide a low-impedance reference path.
+
+所提出的搭接網路旨在提供低阻抗參考路徑。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+In most technical writing, use 'intended' or 'designed' instead of 'purposed'.
+
+在多數技術寫作中，建議用 intended 或 designed 取代 purposed。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 768. proposed
+
+**Pronunciation:** /prəˈpoʊzd/
+
+**Chinese meaning:** 建議的；提出的
+
+**Category:** Documentation / Lessons Learned
+
+**Difficulty:** 2
+
+**Example 1**
+
+The proposed topics are intended for the consultant's presentation.
+
+這些建議議題是提供給顧問簡報使用的。
+
+**Source:** 改寫自｜Report_June 26.docx，Topics discussed in the meeting，p. 7
+
+**Example 2**
+
+We need to review the proposed grounding concept before implementation.
+
+在實作前，我們需要審查建議的接地概念。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，6.5 International standardization agreement implementation，p. 38
+
+## 769. constraint
+
+**Pronunciation:** /kənˈstreɪnt/
+
+**Chinese meaning:** 限制條件
+
+**Category:** Launch Operations
+
+**Difficulty:** 3
+
+**Example 1**
+
+Countdown constraints may prevent certain RF transmitters from operating.
+
+倒數限制可能禁止某些 RF 發射機運作。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 164
+
+**Example 2**
+
+Each constraint should be linked to a safety or Electromagnetic Compatibility (EMC) requirement.
+
+每項限制條件都應連結到安全或 EMC 需求。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
+
+## 770. concern
+
+**Pronunciation:** /kənˈsɝːn/
+
+**Chinese meaning:** 疑慮；關切；擔心
+
+**Category:** Troubleshooting
+
+**Difficulty:** 2
+
+**Example 1**
+
+Our main concern is the lack of a conductive reference structure.
+
+我們主要的疑慮是缺少導電參考結構。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 85
+
+**Example 2**
+
+The consultant should understand our system-level Electromagnetic Compatibility (EMC) concerns.
+
+顧問應了解我們的系統級 EMC 疑慮。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 110
+
+## 771. ineffective
+
+**Pronunciation:** /ˌɪn.əˈfek.tɪv/
+
+**Chinese meaning:** 無效的；效果不佳的
+
+**Category:** Troubleshooting
+
+**Difficulty:** 3
+
+**Example 1**
+
+A long pigtail may make the cable shield ineffective at high frequency.
+
+過長的豬尾線可能使線纜屏蔽在高頻下失效。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
+
+**Example 2**
+
+Shielding can be ineffective without a proper termination reference.
+
+若沒有適當的端接參考，屏蔽可能無效。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7.1 Non-developmental items (NDI) and commercial items，p. 112
+
+## 772. react to
+
+**Pronunciation:** /riˈækt tuː/
+
+**Chinese meaning:** 對……反應；回應（注意：不是「導致」，導致可用 lead to / result in）
+
+**Category:** RF Compatibility
+
+**Difficulty:** 3
+
+**Example 1**
+
+We need to understand how the system will react to external Radio Frequency (RF) fields.
+
+我們需要了解系統會如何對外部 RF 場反應。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+The Data Acquisition (DAQ) system may react to conducted noise on the power line.
+
+DAQ 系統可能會對電源線上的傳導雜訊產生反應。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 773. effectiveness
+
+**Pronunciation:** /ɪˈfek.tɪv.nəs/
+
+**Chinese meaning:** 有效性；效果
+
+**Category:** RF Compatibility
+
+**Difficulty:** 3
+
+**Example 1**
+
+Shielding effectiveness depends on continuity and proper termination.
+
+屏蔽有效性取決於連續性與適當的端接。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 135
+
+**Example 2**
+
+We need to verify the effectiveness of the bonding network.
+
+我們需要驗證搭接網路的有效性。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
+
+## 774. although
+
+**Pronunciation:** /ɔːlˈðoʊ/
+
+**Chinese meaning:** 雖然；儘管
+
+**Category:** Overview / Scope
+
+**Difficulty:** 2
+
+**Example 1**
+
+Although each subsystem passed Military Standard 461 (MIL-STD-461), system-level integration still needs to be verified.
+
+雖然每個子系統都通過 MIL-STD-461，系統級整合仍然需要驗證。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
+
+**Example 2**
+
+Although the ring is lightweight, it does not provide a natural conductive reference.
+
+雖然航電環很輕，但它不會提供天然的導電參考。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
+
+## 775. approximately
+
+**Pronunciation:** /əˈprɑːk.sə.mət.li/
+
+**Chinese meaning:** 大約；約略
+
+**Category:** Overview / Scope
+
+**Difficulty:** 2
+
+**Example 1**
+
+The A1 avionics ring is approximately 110 cm in diameter.
+
+A1 航電環直徑約 110 公分。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2.4 Induced levels at antenna ports of antenna-connected receivers，p. 75
+
+**Example 2**
+
+Each composite panel is approximately 50 cm by 40 cm.
+
+每片複合板尺寸約為 50 公分乘 40 公分。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2.4 Induced levels at antenna ports of antenna-connected receivers，p. 75
+
+## 776. sufficient
+
+**Pronunciation:** /səˈfɪʃ.ənt/
+
+**Chinese meaning:** 足夠的；充足的
+
+**Category:** Requirements / Standards
+
+**Difficulty:** 2
+
+**Example 1**
+
+The structure may not provide a sufficient Radio Frequency (RF) reference.
+
+此結構可能無法提供足夠的 RF 參考。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+We need sufficient bonding points around the avionics ring.
+
+我們需要在航電環周圍提供足夠的搭接點。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 777. wire segregation
+
+**Pronunciation:** /waɪr ˌseɡ.rəˈɡeɪ.ʃən/
+
+**Chinese meaning:** 線路隔離、線種分離
+
+**Category:** Harness / Wiring / Shielding
+
+**Difficulty:** 5
+
+**Example 1**
+
+Wire segregation prevents noisy cables from coupling into sensitive signals.
+
+線路隔離可避免噪聲線纜耦合到敏感訊號。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 109
+
+**Example 2**
+
+Power, RF, and low-level analog wires need proper wire segregation.
+
+電源、RF 與低位準類比線路需要適當線路隔離。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11.1 Power current return path，p. 142
+
+## 778. susceptibility
+
+**Pronunciation:** /səˌsep.təˈbɪl.ə.ti/
+
+**Chinese meaning:** 電磁易感性；易受干擾性
+
+**Category:** Electromagnetic Compatibility (EMC) / Electromagnetic Environmental Effects (E3) Core Terms
+
+**Difficulty:** 4
+
+**Example 1**
+
+Susceptibility tests evaluate how equipment reacts to external fields.
+
+敏感度測試評估設備對外部場的反應。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
+
+**Example 2**
+
+Poor shielding increases system susceptibility.
+
+屏蔽不良會增加系統敏感度。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 105
+
+## 779. edge lifting
+
+**Pronunciation:** /edʒ ˈlɪftɪŋ/ | https://youglish.com/pronounce/edge%20lifting/english
+
+**Chinese meaning:** 邊緣翹起
+
+**Category:** Reliability / Failure Modes
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Edge lifting of copper foil should be avoided during installation.
+
+施工時應避免銅箔邊緣翹起。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+Edge lifting can create unreliable electrical contact.
+
+邊緣翹起可能造成不可靠的電氣接觸。
+
+**Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
+
+## 780. surface treatment
+
+**Pronunciation:** /ˈsɜːrfɪs ˈtriːtmənt/ | https://youglish.com/pronounce/surface%20treatment/english
+
+**Chinese meaning:** 表面處理
+
+**Category:** Manufacturing / Procurement
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Surface treatment must not insulate the bonding contact area.
+
+表面處理不可使搭接接觸面變成絕緣。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 25
+
+**Example 2**
+
+Copper, aluminum, and stainless steel may require different surface treatments.
+
+銅、鋁與不鏽鋼可能需要不同的表面處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 27
+
+## 781. adhesive
+
+**Pronunciation:** /ədˈhiːsɪv/ | https://youglish.com/pronounce/adhesive/english
+
+**Chinese meaning:** 黏著劑；膠
+
+**Category:** Manufacturing / Procurement
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Adhesive weight is outside the current estimate boundary.
+
+黏著劑重量不在目前估算邊界內。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.2 Precipitation static (P-static)，p. 121
+
+**Example 2**
+
+The adhesive process must prevent copper foil edges from lifting.
+
+黏著製程必須避免銅箔邊緣翹起。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
+
+## 782. weight estimate
+
+**Pronunciation:** /weɪt ˈestɪmət/ | https://youglish.com/pronounce/weight%20estimate/english
+
+**Chinese meaning:** 重量估算
+
+**Category:** Material Properties / Estimation
+
+**Difficulty:** Basic
+
+**Example 1**
+
+The weight estimate includes copper foil, busbars, screws, washers, and braided straps.
+
+重量估算包含銅箔、銅排、螺絲、墊片與編織帶。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+This weight estimate does not include adhesive or installation loss.
+
+此重量估算不包含黏著劑或施工耗損。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+## 783. circumference
+
+**Pronunciation:** /sərˈkʌmfərəns/ | https://youglish.com/pronounce/circumference/english
+
+**Chinese meaning:** 圓周長
+
+**Category:** Structure / Geometry
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The upper ring busbar length is based on the ring circumference.
+
+上方環形銅排長度依據環體圓周長計算。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+The circumference is calculated from the ring diameter.
+
+圓周長由環體直徑計算。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 784. flight article
+
+**Pronunciation:** /flaɪt ˈɑːrtɪkəl/ | https://youglish.com/pronounce/flight%20article/english
+
+**Chinese meaning:** 飛行件；實際飛行硬體
+
+**Category:** Scope / Baseline
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The final flight article should use the 100 micrometer copper foil baseline.
+
+最終飛行件應以 100 微米銅箔為基準。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+Prototype weights may differ from the flight article weight.
+
+原型件重量可能與飛行件重量不同。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+## 785. subject to final confirmation
+
+**Pronunciation:** /ˈsʌbdʒekt tuː ˈfaɪnəl ˌkɑːnfərˈmeɪʃən/
+
+**Chinese meaning:** 待最終確認；需最終確認
+
+**Category:** Engineering Documentation / Assumptions
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+The values are preliminary assumptions and subject to final confirmation.
+
+這些數值為初步假設，仍待最終確認。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+The bonding method is subject to final confirmation by the structural team.
+
+搭接方法仍需由結構團隊做最終確認。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
+
+## 786. functional degradation
+
+**Pronunciation:** /ˈfʌŋkʃənl ˌdeɡrəˈdeɪʃn/ | https://youglish.com/pronounce/functional%20degradation/english
+
+**Chinese meaning:** 功能劣化；功能下降
+
+**Category:** System Test / Failure Criteria
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+The acceptance criteria should define allowable functional degradation.
+
+驗收標準應定義允許的功能劣化程度。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
+
+**Example 2**
+
+Mission-critical functions should have no functional degradation during Electromagnetic Compatibility (EMC) testing.
+
+任務關鍵功能在 EMC 測試期間不應有功能劣化。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
+
+## 787. stitching
+
+**Pronunciation:** /ˈstɪtʃɪŋ/ | https://youglish.com/pronounce/stitching/english
+
+**Chinese meaning:** 多點縫合式連接；密集搭接點
+
+**Category:** Assembly / Ground Reference
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+More stitching points reduce the high-frequency impedance of the panel edge.
+
+更多 縫合搭接 點可降低板邊高頻阻抗。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+RF-sensitive areas should use a shorter stitching interval.
+
+RF 敏感區應使用較短的 縫合搭接 間距。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 788. preliminary assumption
+
+**Pronunciation:** /prɪˈlɪməneri əˈsʌmpʃən/
+
+**Chinese meaning:** 初步假設
+
+**Category:** Engineering Documentation / Assumptions
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The values shown in this table are preliminary assumptions.
+
+此表中的數值為初步假設。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 78
+
+**Example 2**
+
+This grounding layout is based on a preliminary assumption.
+
+此接地配置是基於初步假設。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 125
+
+## 789. preliminarily
+
+**Pronunciation:** /prɪˌlɪməˈnerəli/
+
+**Chinese meaning:** 初步地；暫時地
+
+**Category:** Engineering Documentation / Assumptions
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The structural department has preliminarily agreed to this approach.
+
+結構部門已初步同意此作法。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+The acceptance values were preliminarily defined for discussion.
+
+驗收值是為了討論而初步定義的。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 790. self-compatibility
+
+**Pronunciation:** /self kəmˌpæt̬.əˈbɪl.ə.t̬i/
+
+**Chinese meaning:** 自相容性
+
+**Category:** RF Compatibility
+
+**Difficulty:** 5
+
+**Example 1**
+
+Self-compatibility testing checks interference within the vehicle.
+
+自相容性測試會檢查載具內部干擾。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
+
+**Example 2**
+
+Self-compatibility problems often appear when multiple radios operate together.
+
+多個無線電同時運作時常會出現自相容性問題。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 791. tinned copper
+
+**Pronunciation:** /tɪnd ˈkɑːpər/ | https://youglish.com/pronounce/tinned%20copper/english
+
+**Chinese meaning:** 鍍錫銅
+
+**Category:** Conductive Materials / Electromagnetic Compatibility (EMC) Hardware
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The braided strap is modeled as tinned copper in the weight estimate.
+
+重量估算中將編織帶視為鍍錫銅。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+Tinned copper can improve corrosion resistance compared with bare copper.
+
+相較於裸銅，鍍錫銅可提升耐腐蝕性。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 792. inspection
+
+**Pronunciation:** /ɪnˈspek.ʃən/
+
+**Chinese meaning:** 檢查
+
+**Category:** Verification / Testing
+
+**Difficulty:** 2
+
+**Example 1**
+
+Bonding inspection should be performed after installation.
+
+安裝後應執行搭接檢查。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
+
+**Example 2**
+
+Visual inspection alone is not sufficient for bonding verification.
+
+僅靠目視檢查不足以驗證搭接。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 135
+
+## 793. acceptance criteria
+
+**Pronunciation:** /əkˈsep.təns kraɪˈtɪr.i.ə/
+
+**Chinese meaning:** 驗收標準
+
+**Category:** Verification / Testing
+
+**Difficulty:** 4
+
+**Example 1**
+
+The consultant should help define acceptance criteria.
+
+顧問應協助定義驗收標準。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
+
+**Example 2**
+
+Bonding resistance limits should be part of the acceptance criteria.
+
+搭接電阻限制應納入驗收標準。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
+
+## 794. coax shield
+
+**Pronunciation:** /ˈkoʊ.æks ʃiːld/
+
+**Chinese meaning:** 同軸線屏蔽層
+
+**Category:** Harness / Connector / Cable Shielding
+
+**Difficulty:** 4
+
+**Example 1**
+
+The coax shield should be bonded at the antenna interface.
+
+同軸線屏蔽層應在天線介面搭接。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
+
+**Example 2**
+
+Poor coax shield bonding may cause RF leakage.
+
+同軸屏蔽搭接不良可能造成 RF 洩漏。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
+
+## 795. conductive chassis
+
+**Pronunciation:** /kənˈdʌk.tɪv ˈʃæs.i/
+
+**Chinese meaning:** 導電機殼；導電底盤
+
+**Category:** Composite Structure / Conductive Hardware
+
+**Difficulty:** 4
+
+**Example 1**
+
+The avionics ring does not have a conductive chassis.
+
+航電環沒有導電機殼。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
+
+**Example 2**
+
+Without a conductive chassis, shield termination becomes more difficult.
+
+沒有導電機殼時，屏蔽端接會變得更困難。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 136
+
+## 796. enclosure
+
+**Pronunciation:** /ɪnˈkloʊ.ʒɚ/
+
+**Chinese meaning:** 外殼；機箱
+
+**Category:** Avionics Ring / Enclosure
+
+**Difficulty:** 3
+
+**Example 1**
+
+Each subsystem enclosure should be bonded to the reference network.
+
+每個子系統外殼都應搭接到參考網路。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.3 Mechanical interfaces，p. 146
+
+**Example 2**
+
+A floating enclosure may increase radiated emissions.
+
+浮接外殼可能增加輻射發射。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.4 Shock, fault, and ignitable vapor protection，p. 148
+
+## 797. umbilical transient
+
+**Pronunciation:** /ʌmˈbɪl.ɪ.kəl ˈtræn.zi.ənt/
+
+**Chinese meaning:** 臍帶纜線暫態
+
+**Category:** Launch Operations
+
+**Difficulty:** 5
+
+**Example 1**
+
+Umbilical transients may occur during disconnect.
+
+臍帶纜線在斷開時可能產生暫態。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
+
+**Example 2**
+
+The avionics power input must tolerate umbilical transients.
+
+航電電源輸入必須能承受臍帶纜線暫態。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 798. applicable standards
+
+**Pronunciation:** /ˈæp.lɪ.kə.bəl ˈstæn.dɚdz/
+
+**Chinese meaning:** 適用標準
+
+**Category:** Overview / Scope
+
+**Difficulty:** 3
+
+**Example 1**
+
+Military Standard 461 (MIL-STD-461) and MIL-STD-464 are applicable standards.
+
+MIL-STD-461 與 MIL-STD-464 是適用標準。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 109
+
+**Example 2**
+
+Applicable standards should be listed before test planning begins.
+
+在測試規劃開始前應列出適用標準。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 109
+
+## 799. compliance
+
+**Pronunciation:** /kəmˈplaɪ.əns/
+
+**Chinese meaning:** 符合性；合規
+
+**Category:** Electromagnetic Compatibility (EMC) / Electromagnetic Environmental Effects (E3) Core Terms
+
+**Difficulty:** 3
+
+**Example 1**
+
+Our goal is to support MIL-STD-464 compliance.
+
+我們的目標是支撐 MIL-STD-464 合規。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.1 Margins，p. 56
+
+**Example 2**
+
+Box-level compliance does not guarantee system-level compliance.
+
+單機合規不代表系統級一定合規。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 108
+
+## 800. geometry
+
+**Pronunciation:** /dʒiˈɑːmətri/ | https://youglish.com/pronounce/geometry/english
+
+**Chinese meaning:** 幾何尺寸；幾何形狀
+
+**Category:** Structure / Geometry
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The weight model is based on the ring geometry and copper coverage.
+
+重量模型以環體幾何尺寸與銅箔覆蓋率為基礎。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
+
+**Example 2**
+
+Incorrect geometry will lead to an incorrect weight estimate.
+
+幾何尺寸錯誤會導致重量估算錯誤。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
 
 ## 801. table
 
