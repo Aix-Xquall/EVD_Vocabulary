@@ -207,10 +207,13 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare lean Pages artifact
+        run: python tools/prepare_pages_artifact.py output "${RUNNER_TEMP}/pages-site"
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: output
+          path: ${{ runner.temp }}/pages-site
 
   deploy:
     needs: build
