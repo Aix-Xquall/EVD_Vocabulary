@@ -4,6 +4,25 @@
 
 Put vocabulary CSV files in `vocabulary/`. GitHub Actions watches this folder, so future CSV additions or edits there will be included in the daily site update.
 
+### Avionics integration test lesson
+
+`vocabulary/航電整合測試.csv` contains the complete bilingual meeting practice,
+from Opening through P1-P5 to Closing. Its 39 words and phrases come first; the
+48 sentence passages follow in source order. Longer passages are split into
+matching English and Chinese chunks. The web page offers Chinese-hint recall
+for both stages. This chapter is published in full rather than released daily.
+
+The source discussion HTML is a local attachment and is not checked into this
+public repository. The checked-in CSV is the deployable lesson. To rebuild it
+after editing the source HTML or `annotations/avionics_integration_terms.csv`, run:
+
+```powershell
+python tools/import_avionics_integration.py "D:\\path\\to\\consultant-discussion-2026-12-17.html"
+```
+
+Commit the regenerated CSV to trigger the normal GitHub Actions audio and Pages
+workflow. Audio segments are generated once per distinct text and voice.
+
 ### MSFC-HDBK-3697 daily curriculum
 
 The MSFC handbook vocabulary follows the source document's chapter structure instead

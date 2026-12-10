@@ -494,6 +494,18 @@
     });
   }
 
+  function buildLessonRecallCandidates(words, stage) {
+    return (words || [])
+      .filter((word) => word.learning_stage === stage && String(word.word || "").trim())
+      .map((word) => ({
+        word,
+        answer: word.word.trim(),
+        clozeText: word.word.trim().split(/\s+/).map(() => "_____").join(" "),
+        hint: String(word.chinese_meaning || ""),
+        exampleIndex: 0,
+      }));
+  }
+
   function buildClozeCandidate(word, target, exampleIndex) {
     const exampleText = String(word?.[`example_${exampleIndex}_en`] || "");
     const match = findTargetPhraseMatches(exampleText, target)[0];
@@ -621,6 +633,7 @@
   return {
     buildSuggestionSegments,
     buildClozeCandidates,
+    buildLessonRecallCandidates,
     calculateSpellingSimilarity,
     describePluralAnswerRequirement,
     describeVerbAnswerRequirement,

@@ -1,0 +1,40 @@
+word,chinese_meaning,section,difficulty
+avionics integration testbed,航電整合測試平台,Opening,3
+avionics subsystems,航電子系統,P1,3
+subsystem testing,子系統測試,P1,3
+integration testing,整合測試,P1,3
+power up,上電,Opening,3
+subsystem interfaces,子系統介面,P1,3
+flight control,飛行控制,P1,3
+navigation,導航,P1,2
+equipment chassis,設備機殼,P1,3
+common ground reference,共同接地參考,P1,4
+power domain,電源域,P1,4
+power supply unit (PSU),電源供應器（PSU）,P4,3
+electrical power system (EPS),電力系統（EPS）,P4,4
+equipotential reference plane (ERP),等電位參考地平面（ERP）,P2,5
+copper-foil area,銅箔區,P5,3
+copper-foil seam,銅箔接縫,P2,4
+busbars,銅排,P2,3
+main earthing terminal (MET),主接地端子排（MET）,P2,5
+mains protective earth,市電保護接地,P2,5
+antistatic floor lead,防靜電地板引線,P2,4
+ERP trunk,ERP 主幹線,P2,4
+measurement points and limits,量測點與門檻,P2,4
+bench-foot insulation,桌腳絕緣,P2,4
+PCB ground,印刷電路板接地,P3,4
+direct electrical connection,直接電氣連接,P3,4
+ground areas,接地區域,P3,3
+resistor,電阻,P3,2
+capacitor,電容,P3,2
+TVS,暫態電壓抑制器（TVS）,P3,4
+mounting hardware,鎖固件,P3,3
+isolated outputs,隔離輸出,P4,4
+DC return path,直流回流路徑,P4,5
+signal cables,訊號線,P4,3
+cable shields,電纜屏蔽層,P4,4
+test instruments,量測儀器,P4,3
+load,負載,P4,3
+chassis-bonded load,機殼搭接型負載,P5,5
+route cables,安排線束走線,P5,3
+measurement points,量測點,P5,3

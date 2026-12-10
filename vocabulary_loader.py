@@ -69,6 +69,7 @@ def load_vocabulary(
                     column: _normalize_cell(column, row.get(column) or "")
                     for column in REQUIRED_COLUMNS
                 }
+                normalized["learning_stage"] = str(row.get("learning_stage") or "").strip()
                 word_key = normalized["word"].casefold()
                 if is_hard_words_file:
                     if word_key in seen_hard_words:

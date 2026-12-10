@@ -1,6 +1,7 @@
 const DEFAULT_PLAYBACK_RATE = 1.0;
 const DEFAULT_ENGLISH_REPEAT_COUNT = 5;
 const DEFAULT_ENGLISH_VOICE = "en-US-Neural2-J";
+const AVIONICS_LESSON_SOURCE = "航電整合測試.csv";
 const ENGLISH_VOICE_OPTIONS = Object.freeze({
   "en-US-Neural2-J": "男聲，目前最清楚",
   "en-US-Neural2-E": "女聲，目前最清楚",
@@ -32,6 +33,7 @@ const LEARNING_COLOR_SETTINGS = Object.freeze({
 });
 const {
   buildClozeCandidates,
+  buildLessonRecallCandidates,
   buildSuggestionSegments,
   calculateSpellingSimilarity,
   describePluralAnswerRequirement,
@@ -124,12 +126,15 @@ const state = {
     current: null,
     attempts: 0,
     correct: 0,
+    lessonStage: "",
   },
 };
 
 const elements = {
   chapterSelect: document.getElementById("chapterSelect"),
+  wordListTitle: document.getElementById("wordListTitle"),
   wordList: document.getElementById("wordList"),
+  examplesPanel: document.querySelector(".examples"),
   categoryText: document.getElementById("categoryText"),
   wordText: document.getElementById("wordText"),
   pronunciationText: document.getElementById("pronunciationText"),
@@ -464,6 +469,10 @@ function rebuildStudyChapters() {
     state.baseChapters,
     state.familiarMsfcWordKeys,
   );
+  const featuredIndex = chapters.findIndex((chapter) => chapter.source_file === AVIONICS_LESSON_SOURCE);
+  if (featuredIndex > 1) {
+    chapters.splice(1, 0, chapters.splice(featuredIndex, 1)[0]);
+  }
   state.chapters = [{
     id: MSFC_NEW_CHAPTER_ID,
     title: "MSFC新單字(5單字/每日)",
@@ -500,11 +509,17 @@ function render() {
   const chapter = currentChapter();
   const words = currentWords();
   const word = currentWord();
+  const isAvionicsLesson = chapter.source_file === AVIONICS_LESSON_SOURCE;
+  const isSentence = isAvionicsLesson && word.learning_stage === "sentence";
   const readStateChanged = markCurrentNewWordRead();
   saveCurrentChapterProgress();
-  elements.categoryText.textContent = `${word.category || "Category"} · Difficulty ${word.difficulty || "-"}`;
+  elements.wordListTitle.textContent = isAvionicsLesson ? "本章練習" : "今日單字";
+  elements.categoryText.textContent = isAvionicsLesson
+    ? (word.category || "航電整合測試")
+    : `${word.category || "Category"} · Difficulty ${word.difficulty || "-"}`;
+  elements.wordText.classList.toggle("sentence-text", isSentence);
   elements.wordText.innerHTML = word.word
-    ? renderWordWithVowels(word.word)
+    ? (isSentence ? escapeHtml(word.word) : renderWordWithVowels(word.word))
     : (chapterKey(chapter) === MSFC_NEW_CHAPTER_ID ? "目前沒有待熟悉單字" : "請選擇章節");
   const pronunciationHtml = renderPronunciation(word);
   elements.pronunciationText.innerHTML = pronunciationHtml;
@@ -527,6 +542,7 @@ function render() {
   elements.exampleTwoZh.innerHTML = renderTranslationWithTense(word.example_2_zh, word.example_2_tense);
   elements.exampleTwoSource.textContent = word.word ? formatExampleSource(word.example_2_source) : "";
   elements.exampleTwoSource.hidden = !elements.exampleTwoSource.textContent;
+  elements.examplesPanel.hidden = isAvionicsLesson;
   updateImportantExampleControls(chapter, word);
 
   document.body.classList.toggle("hidden-meaning", state.hideMeaning);
@@ -539,6 +555,13 @@ function render() {
   saveProgress();
   if (readStateChanged) {
     markPracticeSettingsChanged();
+  }
+  const lessonStage = isAvionicsLesson ? word.learning_stage : "";
+  if (lessonStage && state.practice.lessonStage !== lessonStage) {
+    state.practice.lessonStage = lessonStage;
+    buildQuestion();
+  } else if (!lessonStage) {
+    state.practice.lessonStage = "";
   }
 }
 
@@ -638,11 +661,20 @@ function saveCurrentChapterProgress() {
 
 function renderWordList() {
   elements.wordList.innerHTML = "";
+  const isAvionicsLesson = currentChapter().source_file === AVIONICS_LESSON_SOURCE;
+  let previousStage = "";
   currentWords().forEach((word, index) => {
+    if (isAvionicsLesson && word.learning_stage !== previousStage) {
+      const heading = document.createElement("p");
+      heading.className = "word-stage-label";
+      heading.textContent = word.learning_stage === "sentence" ? "句子 · Opening → Closing" : "單字／片語";
+      elements.wordList.appendChild(heading);
+      previousStage = word.learning_stage;
+    }
     const button = document.createElement("button");
     button.type = "button";
     const masteredClass = isMasteredWord(word) ? "word-item mastered" : "word-item";
-    button.className = `${masteredClass}${index === state.currentIndex ? " active" : ""}`;
+    button.className = `${masteredClass}${index === state.currentIndex ? " active" : ""}${word.learning_stage === "sentence" ? " sentence-item" : ""}`;
     const unreadMarker = isUnreadNewWord(word)
       ? '<span class="new-word-dot" role="img" aria-label="新單字" title="新單字"></span>'
       : "";
@@ -862,7 +894,7 @@ function updateHardWordControls() {
   if (!elements.hardWordButton || !elements.hardWordStatus) {
     return;
   }
-  if (!state.hardWordsWriteUrl) {
+  if (!state.hardWordsWriteUrl || currentWord().learning_stage === "sentence") {
     elements.hardWordButton.hidden = true;
     elements.hardWordHelp.hidden = true;
     elements.hardWordStatus.hidden = true;
@@ -2270,7 +2302,11 @@ function resolveAssetPath(path) {
 }
 
 function buildQuestion(focusInput = false) {
-  const candidates = buildClozeCandidates(currentWords());
+  const isAvionicsLesson = currentChapter().source_file === AVIONICS_LESSON_SOURCE;
+  const lessonStage = currentWord().learning_stage || "word";
+  const candidates = isAvionicsLesson
+    ? buildLessonRecallCandidates(currentWords(), lessonStage)
+    : buildClozeCandidates(currentWords());
   if (candidates.length === 0) {
     state.practice.current = null;
     elements.questionMode.textContent = "英文例句填空";
@@ -2289,7 +2325,9 @@ function buildQuestion(focusInput = false) {
     source: findVocabularySource(candidate.word, state.chapters),
     tense: candidate.word?.[`example_${candidate.exampleIndex}_tense`] || {},
   };
-  elements.questionMode.textContent = "請依中文提示填空";
+  elements.questionMode.textContent = isAvionicsLesson
+    ? (lessonStage === "sentence" ? "依中文提示寫出完整句子" : "依中文提示寫出單字或片語")
+    : "請依中文提示填空";
   elements.questionText.textContent = candidate.clozeText;
   elements.questionHint.textContent = candidate.hint;
   elements.answerFeedback.textContent = "";
@@ -2308,9 +2346,9 @@ function answerQuestion(answer) {
     return;
   }
   state.practice.attempts += 1;
-  const sourceText = current.source
-    ? `（出處：${current.source.chapterTitle}，第 ${current.source.wordIndex} 個單字）`
-    : "";
+  const sourceText = !current.source ? "" : current.word.learning_stage === "sentence"
+    ? `（出處：${current.source.chapterTitle}，第 ${current.source.wordIndex} 項）`
+    : `（出處：${current.source.chapterTitle}，第 ${current.source.wordIndex} 個單字）`;
   if (isCorrectClozeAnswer(answer, current.correctAnswer)) {
     state.practice.correct += 1;
     elements.answerFeedback.textContent = `答對${sourceText}`;

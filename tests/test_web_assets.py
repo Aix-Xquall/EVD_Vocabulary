@@ -278,10 +278,7 @@ class WebAssetsTests(unittest.TestCase):
         index_html = (PROJECT_DIR / "web" / "index.html").read_text(encoding="utf-8")
 
         self.assertIn("ipaVowelHighlightSegments(word?.pronunciation)", app_js)
-        self.assertIn(
-            '<script src="learning_helpers.js?v=20261027-washer-images"></script>',
-            index_html,
-        )
+        self.assertRegex(index_html, r'<script src="learning_helpers\.js\?v=[^"]+"></script>')
 
     def test_pronunciation_highlights_ipa_vowels_and_hides_electromagnetic_terms(self):
         app_js = (PROJECT_DIR / "web" / "app.js").read_text(encoding="utf-8")
@@ -323,8 +320,8 @@ class WebAssetsTests(unittest.TestCase):
             32,
             len(re.findall(r'\["[^"]+", "#[0-9a-f]{6}"\]', palette_source)),
         )
-        self.assertIn('href="styles.css?v=20261027-washer-images"', index_html)
-        self.assertIn('src="app.js?v=20261027-washer-images"', index_html)
+        self.assertRegex(index_html, r'href="styles\.css\?v=[^"]+"')
+        self.assertRegex(index_html, r'src="app\.js\?v=[^"]+"')
 
     def test_object_photos_use_attributed_sources_for_verified_terms(self):
         app_js = (PROJECT_DIR / "web" / "app.js").read_text(encoding="utf-8")

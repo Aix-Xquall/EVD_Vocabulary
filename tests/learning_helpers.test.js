@@ -4,6 +4,7 @@ const test = require("node:test");
 const {
   buildSuggestionSegments,
   buildClozeCandidates,
+  buildLessonRecallCandidates,
   calculateSpellingSimilarity,
   describePluralAnswerRequirement,
   describeVerbAnswerRequirement,
@@ -25,6 +26,18 @@ const {
   shouldHidePronunciation,
   vowelHighlightSegments,
 } = require("../web/learning_helpers.js");
+
+test("meeting lesson recall follows the active learning stage", () => {
+  const words = [
+    { word: "power domain", chinese_meaning: "電源域", learning_stage: "word" },
+    { word: "Where would you check first?", chinese_meaning: "您會先檢查哪裡？", learning_stage: "sentence" },
+  ];
+  assert.deepEqual(buildLessonRecallCandidates(words, "word").map((item) => item.answer), ["power domain"]);
+  const sentences = buildLessonRecallCandidates(words, "sentence");
+  assert.deepEqual(sentences.map((item) => item.answer), ["Where would you check first?"]);
+  assert.equal(sentences[0].clozeText, "_____ _____ _____ _____ _____");
+  assert.equal(sentences[0].hint, "您會先檢查哪裡？");
+});
 
 test("all new MSFC words move temporarily and return after familiarity", () => {
   const source = {

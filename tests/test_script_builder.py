@@ -36,6 +36,22 @@ class ScriptBuilderTests(unittest.TestCase):
         self.assertIn("The impedance must be controlled.", markdown)
         self.assertIn("阻抗必須被控制。", markdown)
 
+    def test_build_markdown_omits_empty_fields_for_lesson_items(self):
+        entry = sample_entry()
+        entry.update({
+            "word": "Can we start the bench test?",
+            "chinese_meaning": "我們可以開始平台測試嗎？",
+            "pronunciation": "",
+            "example_1_en": "",
+            "example_2_en": "",
+            "learning_stage": "sentence",
+        })
+        markdown = build_markdown([entry], date(2026, 12, 10))
+
+        self.assertIn("Can we start the bench test?", markdown)
+        self.assertNotIn("**Pronunciation:**", markdown)
+        self.assertNotIn("**Example 1**", markdown)
+
     def test_build_markdown_contains_example_reference_section(self):
         entry = sample_entry()
         entry["_source_file"] = "chapter-a.csv"

@@ -45,7 +45,7 @@ class VocabularyDataTests(unittest.TestCase):
                 else:
                     seen[word_key] = path.name
 
-        self.assertEqual(row_count, 973)
+        self.assertEqual(row_count, 1060)
         self.assertEqual(duplicates, [])
 
     def test_all_formal_examples_have_chinese_translations(self):
@@ -60,6 +60,8 @@ class VocabularyDataTests(unittest.TestCase):
                 continue
             for row in read_rows(path):
                 for example_number in (1, 2):
+                    if row.get("learning_stage") and not row.get(f"example_{example_number}_en"):
+                        continue
                     translation = str(row.get(f"example_{example_number}_zh") or "").strip()
                     if not translation:
                         missing.append((path.name, row["id"], example_number))

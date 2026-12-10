@@ -7282,3283 +7282,7 @@ Switching noise may disturb the Data Acquisition (DAQ) channels.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 281. dictate
-
-**Pronunciation:** /dɪkˈteɪt/
-
-**Chinese meaning:** 規定；命令；指定
-
-**Category:** Requirements & Process
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The designer does not need to dictate how manufacturing performs the bonding task.
-
-設計師不需要規定製造單位如何執行 搭接 作業。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The specification may dictate the required test method.
-
-規範可能會指定所需的測試方法。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.4 Performance Requirements，p. 18
-
-## 282. entail
-
-**Pronunciation:** /ɪnˈteɪl/
-
-**Chinese meaning:** 涉及；包含；需要
-
-**Category:** Requirements & Process
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The engineer should understand what the task entails.
-
-工程師應了解這項任務包含哪些工作。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-This design change may entail additional verification.
-
-這項設計變更可能需要額外驗證。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
-
-## 283. preferred method
-
-**Pronunciation:** /prɪˈfɜːrd ˈmeθəd/
-
-**Chinese meaning:** 優先採用的方法
-
-**Category:** Requirements & Process
-
-**Difficulty:** 3
-
-**Example 1**
-
-A preferred method is the selected option when several methods are acceptable.
-
-優先採用的方法是在多種可接受方法中選定的方式。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The preferred method is noted on the design when one option is better.
-
-當某個選項較佳時，優先採用的方法會註記在設計中。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-## 284. mechanical designer
-
-**Pronunciation:** /məˈkænɪkəl dɪˈzaɪnər/
-
-**Chinese meaning:** 機械設計人員
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the mechanical designer during requirements development.
-
-設計團隊在需求開發期間會考量機械設計人員。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The design team reviews "mechanical designer" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「機械設計人員」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-## 285. electrical bonding requirement
-
-**Pronunciation:** /ɪˈlɛktrɪkəl ˈbɑndɪŋ rɪkˈwaɪrmənt/
-
-**Chinese meaning:** 電氣接合要求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the electrical bonding requirement during requirements development.
-
-設計團隊在需求開發期間會考量電氣接合要求。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The design team reviews "electrical bonding requirement" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「電氣接合要求」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-## 286. space vehicle
-
-**Pronunciation:** /speɪs ˈviɪkəl/
-
-**Chinese meaning:** 太空載具
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the space vehicle during requirements development.
-
-設計團隊在需求開發期間會考量太空載具。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The design team reviews "space vehicle" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「太空載具」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-## 287. manufacturing organization
-
-**Pronunciation:** /ˌmænjəˈfækʧərɪŋ ˌɔrgənəˈzeɪʃən/
-
-**Chinese meaning:** 製造組織
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the manufacturing organization during requirements development.
-
-設計團隊在需求開發期間會考量製造組織。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The design team reviews "manufacturing organization" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「製造組織」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-## 288. design preference
-
-**Pronunciation:** /dɪˈzaɪn ˈprɛfərəns/
-
-**Chinese meaning:** 設計偏好
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the design preference during requirements development.
-
-設計團隊在需求開發期間會考量設計偏好。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The design team reviews "design preference" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「設計偏好」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-## 289. design option
-
-**Pronunciation:** /dɪˈzaɪn ˈɔpʃən/
-
-**Chinese meaning:** 設計選項
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the design option during requirements development.
-
-設計團隊在需求開發期間會考量設計選項。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The design team reviews "design option" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「設計選項」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-## 290. applicable requirement
-
-**Pronunciation:** /ˈæpləkəbəl rɪkˈwaɪrmənt/
-
-**Chinese meaning:** 適用要求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the applicable requirement during requirements development.
-
-設計團隊在需求開發期間會考量適用要求。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-**Example 2**
-
-The design team reviews "applicable requirement" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「適用要求」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
-
-## 291. bonding road map
-
-**Pronunciation:** /ˈbɑndɪŋ roʊd mæp/
-
-**Chinese meaning:** 接合設計路線圖
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the bonding road map during requirements development.
-
-設計團隊在需求開發期間會考量接合設計路線圖。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
-
-**Example 2**
-
-The design team reviews "bonding road map" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「接合設計路線圖」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
-
-## 292. mechanical design
-
-**Pronunciation:** /məˈkænɪkəl dɪˈzaɪn/
-
-**Chinese meaning:** 機械設計
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the mechanical design during requirements development.
-
-設計團隊在需求開發期間會考量機械設計。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
-
-**Example 2**
-
-The design team reviews "mechanical design" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「機械設計」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
-
-## 293. assumption
-
-**Pronunciation:** /əˈsʌmpʃən/
-
-**Chinese meaning:** 假設
-
-**Category:** Engineering General
-
-**Difficulty:** 2
-
-**Example 1**
-
-The table values are assumptions, not final acceptance limits.
-
-表格數值是假設，不是最終驗收限制。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.2 Hazards of electromagnetic radiation to fuel (HERF)，p. 127
-
-**Example 2**
-
-Every design assumption should be reviewed with the consultant.
-
-每個設計假設都應與顧問確認。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 125
-
-## 294. requirements flowdown
-
-**Pronunciation:** /rɪˈkwaɪərmənts ˈfloʊdaʊn/
-
-**Chinese meaning:** 需求逐層分解與下達
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-Requirements flowdown is an iterative process across system levels.
-
-需求逐層分解與下達是在各系統層級間反覆進行的流程。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-**Example 2**
-
-Clear requirements flowdown is important for every design team.
-
-清楚的需求逐層下達對每個設計團隊都很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-## 295. iterative process
-
-**Pronunciation:** /ˈɪtərˌeɪtɪv ˈprɔˌsɛs/
-
-**Chinese meaning:** 反覆迭代流程
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the iterative process during requirements development.
-
-設計團隊在需求開發期間會考量反覆迭代流程。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-**Example 2**
-
-The design team reviews "iterative process" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「反覆迭代流程」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-## 296. requirement validation
-
-**Pronunciation:** /rɪkˈwaɪrmənt ˌvæləˈdeɪʃən/
-
-**Chinese meaning:** 需求驗證
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the requirement validation during requirements development.
-
-設計團隊在需求開發期間會考量需求驗證。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-**Example 2**
-
-The design team reviews "requirement validation" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「需求驗證」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-## 297. requirements analysis
-
-**Pronunciation:** /rɪkˈwaɪrmənts æˈnælɪsɪs/
-
-**Chinese meaning:** 需求分析
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the requirements analysis during requirements development.
-
-設計團隊在需求開發期間會考量需求分析。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-**Example 2**
-
-The design team reviews "requirements analysis" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「需求分析」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-## 298. requirement adjustment
-
-**Pronunciation:** /rɪkˈwaɪrmənt əˈʤəstmənt/
-
-**Chinese meaning:** 需求調整
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the requirement adjustment during requirements development.
-
-設計團隊在需求開發期間會考量需求調整。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-**Example 2**
-
-The design team reviews "requirement adjustment" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「需求調整」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-## 299. design progress
-
-**Pronunciation:** /dɪˈzaɪn ˈprɑˌgrɛs/
-
-**Chinese meaning:** 設計進展
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the design progress during requirements development.
-
-設計團隊在需求開發期間會考量設計進展。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-**Example 2**
-
-The design team reviews "design progress" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「設計進展」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
-
-## 300. mission requirement
-
-**Pronunciation:** /ˈmɪʃən rɪˈkwaɪərmənt/
-
-**Chinese meaning:** 任務需求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 3
-
-**Example 1**
-
-A mission requirement is usually defined at the highest level.
-
-任務需求通常在最高層級定義。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
-
-**Example 2**
-
-The mission requirement drives the system-level Electromagnetic Compatibility (EMC) design.
-
-任務需求會推動系統層級的 EMC 設計。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 163
-
-## 301. mission objective
-
-**Pronunciation:** /ˈmɪʃən əˈbʤɛktɪv/
-
-**Chinese meaning:** 任務目標
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the mission objective during requirements development.
-
-設計團隊在需求開發期間會考量任務目標。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.1 MISSION REQUIREMENTS，p. 7
-
-**Example 2**
-
-The design team reviews "mission objective" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「任務目標」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.1 MISSION REQUIREMENTS，p. 7
-
-## 302. system requirement
-
-**Pronunciation:** /ˈsɪstəm rɪˈkwaɪərmənt/
-
-**Chinese meaning:** 系統需求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 3
-
-**Example 1**
-
-The system requirement must be traceable to the mission objective.
-
-系統需求必須能追溯到任務目標。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 161
-
-**Example 2**
-
-A clear system requirement prevents different teams from using different assumptions.
-
-清楚的系統需求可避免不同團隊使用不同假設。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 54
-
-## 303. system requirements review
-
-**Pronunciation:** /ˈsɪstəm rɪkˈwaɪrmənts ˌrivˈju/
-
-**Chinese meaning:** 系統需求審查
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the system requirements review during requirements development.
-
-設計團隊在需求開發期間會考量系統需求審查。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
-
-**Example 2**
-
-The design team reviews "system requirements review" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「系統需求審查」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
-
-## 304. requirements baseline
-
-**Pronunciation:** /rɪkˈwaɪrmənts ˈbeɪsˌlaɪn/
-
-**Chinese meaning:** 需求基準
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the requirements baseline during requirements development.
-
-設計團隊在需求開發期間會考量需求基準。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
-
-**Example 2**
-
-The design team reviews "requirements baseline" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「需求基準」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
-
-## 305. derived requirement
-
-**Pronunciation:** /dɪˈraɪvd rɪˈkwaɪərmənt/
-
-**Chinese meaning:** 衍生需求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-A derived requirement is created from system analysis and interfaces.
-
-衍生需求是由系統分析與介面關係所產生。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-Each derived requirement is part of the allocated baseline.
-
-每項衍生需求都是分配基準的一部分。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 306. producibility
-
-**Pronunciation:** /prəˌduːsəˈbɪləti/
-
-**Chinese meaning:** 可製造性
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-Producibility is the ability to manufacture a design consistently.
-
-可製造性是以一致方式製造設計的能力。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-Producibility is included when the allocated baseline is developed.
-
-建立分配基準時會納入可製造性。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 307. reliability
-
-**Pronunciation:** /rɪˌlaɪəˈbɪləti/
-
-**Chinese meaning:** 可靠度
-
-**Category:** Requirements & Process
-
-**Difficulty:** 3
-
-**Example 1**
-
-Reliability is the ability of a system to perform as intended.
-
-可靠度是系統依預期執行功能的能力。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-Reliability is considered with other derived requirements.
-
-可靠度會與其他衍生需求一併考量。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 308. supportability
-
-**Pronunciation:** /səˌpɔːrtəˈbɪləti/
-
-**Chinese meaning:** 支援性；維護支援能力
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-Supportability is the ability to maintain and support a system.
-
-支援性是維護與支援系統的能力。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-Supportability is part of the allocated design baseline.
-
-支援性是分配設計基準的一部分。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 309. physical hierarchy
-
-**Pronunciation:** /ˈfɪzɪkəl ˈhaɪərɑːrki/
-
-**Chinese meaning:** 實體階層
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-A physical hierarchy is an ordered structure of systems and components.
-
-實體階層是系統與元件的有序結構。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The lowest level of the physical hierarchy is assigned to a design team.
-
-實體階層的最底層會分配給設計團隊負責。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 310. design-to requirement
-
-**Pronunciation:** /dɪˈzaɪn tuː rɪˈkwaɪərmənt/
-
-**Chinese meaning:** 設計必須符合的需求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-A design-to requirement is a requirement that directly controls the design.
-
-設計必須符合的需求會直接約束設計。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-Each design-to requirement is defined in the allocated baseline.
-
-每項設計必須符合的需求都定義於分配基準中。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 311. requirement allocation
-
-**Pronunciation:** /rɪˈkwaɪərmənt ˌæləˈkeɪʃən/
-
-**Chinese meaning:** 需求分配
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-Requirement allocation is the process of assigning requirements to system elements.
-
-需求分配是將需求指派給系統元素的流程。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-Clear requirement allocation is necessary before detailed design begins.
-
-開始詳細設計前，清楚的需求分配是必要的。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 312. design responsibility
-
-**Pronunciation:** /dɪˈzaɪn rɪˌspɑːnsəˈbɪləti/
-
-**Chinese meaning:** 設計責任
-
-**Category:** Requirements & Process
-
-**Difficulty:** 3
-
-**Example 1**
-
-Design responsibility is assigned to the team that develops each component.
-
-設計責任會指派給負責開發各元件的團隊。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-Each design responsibility is defined at the bottom of the physical hierarchy.
-
-每項設計責任都會在實體階層的最底層定義。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
-
-## 313. allocated baseline
-
-**Pronunciation:** /ˈæləkeɪtɪd ˈbeɪslaɪn/
-
-**Chinese meaning:** 分配基準；配置基準
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The allocated baseline defines the design-to requirements.
-
-分配基準定義了設計所需符合的要求。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
-
-**Example 2**
-
-Each subsystem should follow the allocated baseline.
-
-每個子系統都應遵循分配基準。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 4
-
-## 314. functional analysis
-
-**Pronunciation:** /ˈfʌŋkʃənəl əˈnæləsɪs/
-
-**Chinese meaning:** 功能分析
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-Functional analysis breaks a high-level requirement into detailed functions.
-
-功能分析會把高層級需求拆成詳細功能。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
-
-**Example 2**
-
-The team used functional analysis to define bonding interfaces.
-
-團隊使用功能分析來定義接合介面。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
-
-## 315. interface constraint
-
-**Pronunciation:** /ˈɪntərfeɪs kənˈstreɪnt/
-
-**Chinese meaning:** 介面限制；介面約束
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The interface constraint defines how the equipment is mounted and connected.
-
-介面限制定義設備如何安裝與連接。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
-
-**Example 2**
-
-Bonding points should be included as interface constraints.
-
-接合點應納入介面限制中。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
-
-## 316. traceable
-
-**Pronunciation:** /ˈtreɪsəbəl/
-
-**Chinese meaning:** 可追溯的
-
-**Category:** Requirements & Process
-
-**Difficulty:** 3
-
-**Example 1**
-
-Each measurement result should be traceable to a specific joint.
-
-每個量測結果都應可追溯到特定接點。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.11 Verification，p. 46
-
-**Example 2**
-
-Requirements should be traceable from system level to design drawings.
-
-要求應可從系統層級追溯到設計圖面。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
-
-## 317. system technical requirement
-
-**Pronunciation:** /ˈsɪstəm ˈtɛknɪkəl rɪkˈwaɪrmənt/
-
-**Chinese meaning:** 系統技術要求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the system technical requirement during requirements development.
-
-設計團隊在需求開發期間會考量系統技術要求。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "system technical requirement" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「系統技術要求」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 318. functional architecture
-
-**Pronunciation:** /ˈfəŋkʃənəl ˈɑrkəˌtɛkʧər/
-
-**Chinese meaning:** 功能架構
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the functional architecture during requirements development.
-
-設計團隊在需求開發期間會考量功能架構。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "functional architecture" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「功能架構」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 319. product technical requirement
-
-**Pronunciation:** /ˈprɑdəkt ˈtɛknɪkəl rɪkˈwaɪrmənt/
-
-**Chinese meaning:** 產品技術要求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the product technical requirement during requirements development.
-
-設計團隊在需求開發期間會考量產品技術要求。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "product technical requirement" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「產品技術要求」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 320. technical constraint
-
-**Pronunciation:** /ˈtɛknɪkəl kənˈstreɪnt/
-
-**Chinese meaning:** 技術限制條件
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the technical constraint during requirements development.
-
-設計團隊在需求開發期間會考量技術限制條件。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "technical constraint" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「技術限制條件」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 321. design team
-
-**Pronunciation:** /dɪˈzaɪn tim/
-
-**Chinese meaning:** 設計團隊
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the design team during requirements development.
-
-設計團隊在需求開發期間會考量設計團隊。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "design team" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「設計團隊」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 322. subcontractor
-
-**Pronunciation:** /səbˈkɑnˌtræktər/
-
-**Chinese meaning:** 分包商
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the subcontractor during requirements development.
-
-設計團隊在需求開發期間會考量分包商。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "subcontractor" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「分包商」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 323. component development
-
-**Pronunciation:** /kəmˈpoʊnənt dɪˈvɛləpmənt/
-
-**Chinese meaning:** 元件開發
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the component development during requirements development.
-
-設計團隊在需求開發期間會考量元件開發。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "component development" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「元件開發」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 324. allocation process
-
-**Pronunciation:** /ˌæləˈkeɪʃən ˈprɔˌsɛs/
-
-**Chinese meaning:** 分配流程
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the allocation process during requirements development.
-
-設計團隊在需求開發期間會考量分配流程。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "allocation process" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「分配流程」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 325. system element
-
-**Pronunciation:** /ˈsɪstəm ˈɛləmənt/
-
-**Chinese meaning:** 系統元素
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the system element during requirements development.
-
-設計團隊在需求開發期間會考量系統元素。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-**Example 2**
-
-The design team reviews "system element" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「系統元素」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
-
-## 326. electromagnetic environment
-
-**Pronunciation:** /ɪˌlektroʊmæɡˈnetɪk ɪnˈvaɪrənmənt/
-
-**Chinese meaning:** 電磁環境
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 4
-
-**Example 1**
-
-The launch vehicle is exposed to a severe electromagnetic environment.
-
-運載火箭會暴露在嚴苛的電磁環境中。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.2.1.1 Specifications, standards, and handbooks，p. 42
-
-**Example 2**
-
-The electromagnetic environment includes onboard and external sources.
-
-電磁環境包含機載與外部來源。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 62
-
-## 327. onboard
-
-**Pronunciation:** /ˈɑːnbɔːrd/
-
-**Chinese meaning:** 機載的；機上的
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 3
-
-**Example 1**
-
-Onboard electronics can generate unintentional RF noise.
-
-機載電子設備可能產生非預期 RF 雜訊。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.14.1 Emission control (EMCON)，p. 156
-
-**Example 2**
-
-The onboard power system must not disturb sensitive receivers.
-
-機載電源系統不應干擾敏感接收器。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
-
-## 328. external source
-
-**Pronunciation:** /ɪkˈstɜːrnəl sɔːrs/
-
-**Chinese meaning:** 外部來源
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 3
-
-**Example 1**
-
-An external source may couple RF energy into the vehicle harness.
-
-外部來源可能把 RF 能量耦合進載具線路。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.2 Hazards of electromagnetic radiation to fuel (HERF)，p. 126
-
-**Example 2**
-
-Pad RF transmitters are one possible external source.
-
-發射場 RF 發射機是一種可能的外部來源。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 76
-
-## 329. essential
-
-**Pronunciation:** /ɪˈsenʃəl/
-
-**Chinese meaning:** 必要的；不可或缺的
-
-**Category:** General Engineering
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Electrical continuity is essential across mechanical joints.
-
-機械接合處的電氣連續性是必要的。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-**Example 2**
-
-A low-impedance path is essential for RF bonding.
-
-低阻抗路徑對 RF 搭接 是必要的。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-## 330. equipotential
-
-**Pronunciation:** /ˌiːkwɪpəˈtenʃəl/
-
-**Chinese meaning:** 等電位的
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 4
-
-**Example 1**
-
-The goal is to make the structure as equipotential as practical.
-
-目標是讓結構盡可能接近等電位。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-**Example 2**
-
-An equipotential reference reduces unwanted voltage differences.
-
-等電位參考可減少非預期電位差。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-## 331. inadvertently
-
-**Pronunciation:** /ˌɪnədˈvɜːrtəntli/
-
-**Chinese meaning:** 無意地；不慎地
-
-**Category:** Safety & Fault Protection
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-Primary power may be inadvertently shorted to the enclosure.
-
-主電源可能不慎短路到外殼。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-**Example 2**
-
-Do not place the strap where it can be inadvertently damaged.
-
-不要將 搭接帶 放在可能被不慎損壞的位置。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.4 Electrical and electronic subsystems，p. 123
-
-## 332. interference
-
-**Pronunciation:** /ˌɪntərˈfɪrəns/
-
-**Chinese meaning:** 干擾
-
-**Category:** Electromagnetic Compatibility (EMC) / Electromagnetic Interference (EMI)
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-High currents can create electromagnetic interference.
-
-高電流可能產生電磁干擾。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-**Example 2**
-
-Shielding reduces interference coupled into sensitive equipment.
-
-屏蔽 可降低耦合進敏感設備的干擾。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
-
-## 333. subassembly
-
-**Pronunciation:** /ˌsʌbəˈsembli/
-
-**Chinese meaning:** 次組件；子組裝件
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-Every subassembly should have electrical continuity to the next higher assembly.
-
-每個次組件都應與上一層組件具有電氣連續性。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-**Example 2**
-
-The avionics panel is treated as a subassembly of the ring.
-
-航電板可視為航電環的一個次組件。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-## 334. plumbing
-
-**Pronunciation:** /ˈplʌmɪŋ/
-
-**Chinese meaning:** 管路；管線系統
-
-**Category:** Vehicle Structure & Systems
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Metallic plumbing can carry lightning current.
-
-金屬管路可能承載雷擊電流。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-**Example 2**
-
-The fuel plumbing must be reviewed for bonding continuity.
-
-燃料管路必須審查 搭接 連續性。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-## 335. program requirement
-
-**Pronunciation:** /ˈproʊˌgræm rɪkˈwaɪrmənt/
-
-**Chinese meaning:** 計畫要求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the program requirement during requirements development.
-
-設計團隊在需求開發期間會考量計畫要求。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
-
-**Example 2**
-
-The design team reviews "program requirement" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「計畫要求」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
-
-## 336. project requirement
-
-**Pronunciation:** /ˈprɑʤɛkt rɪkˈwaɪrmənt/
-
-**Chinese meaning:** 專案要求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the project requirement during requirements development.
-
-設計團隊在需求開發期間會考量專案要求。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
-
-**Example 2**
-
-The design team reviews "project requirement" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「專案要求」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
-
-## 337. generic requirement
-
-**Pronunciation:** /ʤəˈnɛrɪk rɪkˈwaɪrmənt/
-
-**Chinese meaning:** 通用要求
-
-**Category:** Requirements & Process
-
-**Difficulty:** 4
-
-**Example 1**
-
-The design team considers the generic requirement during requirements development.
-
-設計團隊在需求開發期間會考量通用要求。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
-
-**Example 2**
-
-The design team reviews "generic requirement" before the bonding requirement is released.
-
-設計團隊會在電氣接合要求發行前考量「通用要求」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
-
-## 338. specific
-
-**Pronunciation:** /spəˈsɪfɪk/
-
-**Chinese meaning:** 特定的；明確的
-
-**Category:** Requirements & Process
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Specific bonding requirements apply to each hardware item.
-
-每項硬體都適用特定的接合要求。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11.3 Mechanical interfaces，p. 145
-
-**Example 2**
-
-Program documents may include requirements for a specific project.
-
-計畫文件可能包含特定專案的要求。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
-
-## 339. incorporate
-
-**Pronunciation:** /ɪnˈkɔːrpəreɪt/
-
-**Chinese meaning:** 納入；整合；包含
-
-**Category:** Design Integration
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The designer must incorporate mechanical and thermal requirements.
-
-設計師必須納入機械與熱要求。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
-
-**Example 2**
-
-The panel design should incorporate dedicated bonding points.
-
-板件設計應納入專用 搭接 點。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
-
-## 340. electrical bond
-
-**Pronunciation:** /ɪˈlektrɪkəl bɑːnd/
-
-**Chinese meaning:** 電氣接合
-
-**Category:** Bonding Design
-
-**Difficulty:** 3
-
-**Example 1**
-
-An electrical bond is a conductive connection between two items.
-
-電氣接合是兩個物件之間的導電連接。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
-
-**Example 2**
-
-A reliable electrical bond is necessary for current return and protection.
-
-可靠的電氣接合對電流回路與防護很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
-
-## 341. bond classification
-
-**Pronunciation:** /bɑːnd ˌklæsɪfɪˈkeɪʃən/
-
-**Chinese meaning:** 接合分類
-
-**Category:** Bonding Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-A bond classification is based on the purpose of the electrical bond.
-
-接合分類是依電氣接合的用途決定。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
-
-**Example 2**
-
-Each bond classification is associated with different electrical characteristics.
-
-每種接合分類都對應不同的電氣特性。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
-
-## 342. characteristics
-
-**Pronunciation:** /ˌkærəktəˈrɪstɪks/
-
-**Chinese meaning:** 特性；特徵
-
-**Category:** General Engineering
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Each bond class has different characteristics.
-
-每一種搭接類別 都有不同特性。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 77
-
-**Example 2**
-
-Material characteristics affect bonding performance.
-
-材料特性會影響 搭接 性能。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，5.1 Margins，p. 18
-
-## 343. shock hazard
-
-**Pronunciation:** /ʃɑːk ˈhæzərd/
-
-**Chinese meaning:** 電擊危害；觸電風險
-
-**Category:** Safety & Fault Protection
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-A floating chassis can become a shock hazard.
-
-浮接 機殼 可能變成電擊危害。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.4 Shock, fault, and ignitable vapor protection，p. 148
-
-**Example 2**
-
-Class H bonding reduces the shock hazard during a fault.
-
-H 類搭接 可降低故障時的電擊危害。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 12
-
-## 344. current return path
-
-**Pronunciation:** /ˈkɜːrənt rɪˈtɜːrn pæθ/
-
-**Chinese meaning:** 電流回流路徑
-
-**Category:** Electrical Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-A dedicated current return path is preferred for power circuits.
-
-電源電路最好使用專用的電流回流路徑。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
-
-**Example 2**
-
-Do not rely on the composite panel as the current return path.
-
-不要依賴複材板作為電流回流路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
-
-## 345. dedicated
-
-**Pronunciation:** /ˈdedɪkeɪtɪd/
-
-**Chinese meaning:** 專用的；專門的
-
-**Category:** Power & Return Path
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Use a dedicated power return instead of relying on structure.
-
-使用專用電源回流，而不是依賴結構。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
-
-**Example 2**
-
-A dedicated bonding pad simplifies inspection.
-
-專用 搭接墊 可簡化檢查。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
-
-## 346. coordination
-
-**Pronunciation:** /koʊˌɔːrdɪˈneɪʃən/
-
-**Chinese meaning:** 協調；協同作業
-
-**Category:** Team Coordination
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Coordination with the power distribution designer may be required.
-
-可能需要與電源分配設計工程師協調。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
-
-**Example 2**
-
-Good coordination between Electromagnetic Compatibility (EMC) and structural teams reduces rework.
-
-EMC 與結構團隊良好協調可減少重工。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 163
-
-## 347. especially
-
-**Pronunciation:** /ɪˈspeʃəli/
-
-**Chinese meaning:** 尤其；特別是
-
-**Category:** General English
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Large systems, especially those with Electromagnetic Interference (EMI) concerns, need a dedicated return.
-
-大型系統，尤其是有 EMI 疑慮者，需要專用回流。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
-
-**Example 2**
-
-This is especially important near fuel systems.
-
-這在燃料系統附近尤其重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
-
-## 348. voltage drop
-
-**Pronunciation:** /ˈvoʊltɪdʒ drɑːp/
-
-**Chinese meaning:** 壓降
-
-**Category:** Electrical Design
-
-**Difficulty:** 3
-
-**Example 1**
-
-The voltage drop must be controlled in the power return path.
-
-電源回流路徑中的壓降必須受到控制。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.2 Power Current Return，p. 30
-
-**Example 2**
-
-Excessive voltage drop may reduce equipment margin.
-
-過大的壓降可能降低設備裕度。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
-
-## 349. rely on
-
-**Pronunciation:** /rɪˈlaɪ ɑːn/
-
-**Chinese meaning:** 依賴；仰賴
-
-**Category:** Power & Return Path
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Do not rely on the vehicle structure as the primary power return.
-
-不要依賴載具結構作為主要電源回流路徑。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic，p. 35
-
-**Example 2**
-
-Bonding jumpers should not rely on adjacent parts for their connection.
-
-搭接跨接線 不應依賴相鄰零件形成連接。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.1.2 Bond Straps，p. 25
-
-## 350. power current return
-
-**Pronunciation:** /paʊər ˈkɑrənt rɪˈtərn/
-
-**Chinese meaning:** 電源電流回流
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the power current return while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估電源電流回流。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
-
-**Example 2**
-
-The designer reviews "power current return" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「電源電流回流」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
-
-## 351. intentional current
-
-**Pronunciation:** /ˌɪnˈtɛnʃənəl ˈkɑrənt/
-
-**Chinese meaning:** 預期電流
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the intentional current while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估預期電流。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
-
-**Example 2**
-
-The designer reviews "intentional current" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「預期電流」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
-
-## 352. dedicated power return
-
-**Pronunciation:** /ˈdɛdəkeɪtəd paʊər rɪˈtərn/
-
-**Chinese meaning:** 專用電源回流
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the dedicated power return while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估專用電源回流。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
-
-**Example 2**
-
-The designer reviews "dedicated power return" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「專用電源回流」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
-
-## 353. vapor
-
-**Pronunciation:** /ˈveɪpər/
-
-**Chinese meaning:** 蒸氣
-
-**Category:** Safety & Hazardous Areas
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Fuel vapors can ignite if sparks occur.
-
-若產生火花，燃料蒸氣可能被點燃。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 98
-
-**Example 2**
-
-Joints near vapors require special attention.
-
-靠近蒸氣的接合處需要特別注意。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 138
-
-## 354. DC bond resistance
-
-**Pronunciation:** /ˌdiː ˈsiː bɑːnd rɪˈzɪstəns/
-
-**Chinese meaning:** 直流接合電阻
-
-**Category:** Bonding Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-DC bond resistance is measured across an electrical joint.
-
-直流接合電阻是在電氣接點兩端量測。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，TABLE I SUMMARY OF ELECTRICAL BONDING CLASSES，p. 12
-
-**Example 2**
-
-The allowed DC bond resistance is different for each bond class.
-
-各接合分類允許的直流接合電阻不同。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，TABLE I SUMMARY OF ELECTRICAL BONDING CLASSES，p. 12
-
-## 355. power return bond
-
-**Pronunciation:** /ˈpaʊər rɪˈtɜːrn bɑːnd/
-
-**Chinese meaning:** 電源回流接合
-
-**Category:** Bonding Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-A power return bond is used to carry intentional current through structure.
-
-電源回流接合用於讓預定電流經結構回流。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATHS (CLASS C) BONDING，p. 13
-
-**Example 2**
-
-A power return bond is sized for current and voltage-drop limits.
-
-電源回流接合會依電流與壓降限制決定尺寸。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATHS (CLASS C) BONDING，p. 13
-
-## 356. achieve
-
-**Pronunciation:** /əˈtʃiːv/
-
-**Chinese meaning:** 達成；實現
-
-**Category:** Requirements & Process
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Proper bonding helps achieve the shielding objective.
-
-適當的 搭接 有助於達成 屏蔽 目標。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2.4 Induced levels at antenna ports of antenna-connected receivers，p. 74
-
-**Example 2**
-
-To achieve low resistance, remove nonconductive coatings from the faying surface.
-
-為達成低電阻，需移除接合面的非導電塗層。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
-
-## 357. intent of
-
-**Pronunciation:** /ɪnˈtent əv/
-
-**Chinese meaning:** ……的目的；……的意圖
-
-**Category:** Requirements & Process
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The intent of a Class H bond is to prevent shock hazards.
-
-H 類搭接 的目的在於防止電擊危害。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
-
-**Example 2**
-
-Understand the intent of the requirement before selecting a method.
-
-選擇方法前，要先理解要求的目的。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.1 Margins，p. 56
-
-## 358. fault current
-
-**Pronunciation:** /fɔːlt ˈkɜːrənt/
-
-**Chinese meaning:** 故障電流
-
-**Category:** Electrical Safety
-
-**Difficulty:** 4
-
-**Example 1**
-
-The structure must carry fault current until the protection device opens.
-
-結構必須承載故障電流，直到保護裝置動作斷開。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
-
-**Example 2**
-
-A small contact area may overheat under fault current.
-
-接觸面積太小可能在故障電流下過熱。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
-
-## 359. shock-hazard bond
-
-**Pronunciation:** /ˈʃɑːk ˌhæzərd bɑːnd/
-
-**Chinese meaning:** 觸電危害防護接合
-
-**Category:** Bonding Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-A shock-hazard bond is used to protect personnel from exposed voltage.
-
-觸電危害防護接合用於保護人員免受外露電壓危害。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
-
-**Example 2**
-
-A shock-hazard bond is required to carry fault current safely.
-
-觸電危害防護接合必須能安全承載故障電流。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
-
-## 360. chassis
-
-**Pronunciation:** /ˈʃæsi/
-
-**Chinese meaning:** 機殼；底盤
-
-**Category:** Electrical Safety
-
-**Difficulty:** 3
-
-**Example 1**
-
-The chassis should be connected to the reference plane.
-
-機殼應連接到參考平面。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
-
-**Example 2**
-
-A powered chassis must have a safe fault-current path.
-
-有供電的機殼必須具有安全的故障電流路徑。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
-
-## 361. accidental
-
-**Pronunciation:** /ˌæksɪˈdentəl/
-
-**Chinese meaning:** 意外的；非預期的
-
-**Category:** Safety & Fault Protection
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-An accidental fault may place primary power on the equipment enclosure.
-
-意外故障可能使設備外殼帶有主電源電壓。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 149
-
-**Example 2**
-
-Proper bonding provides a safe path for accidental current.
-
-適當的 搭接 可為意外電流提供安全路徑。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.3 Hazards of electromagnetic radiation to ordnance (HERO)，p. 129
-
-## 362. protective device
-
-**Pronunciation:** /prəˈtɛktɪv dɪˈvaɪs/
-
-**Chinese meaning:** 保護裝置
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the protective device while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估保護裝置。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "protective device" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「保護裝置」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-## 363. upstream protective device
-
-**Pronunciation:** /ˈəpˈstrim prəˈtɛktɪv dɪˈvaɪs/
-
-**Chinese meaning:** 上游保護裝置
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the upstream protective device while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估上游保護裝置。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "upstream protective device" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「上游保護裝置」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-## 364. exposed case
-
-**Pronunciation:** /ɪkˈspoʊzd keɪs/
-
-**Chinese meaning:** 外露機殼
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the exposed case while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估外露機殼。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "exposed case" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「外露機殼」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-## 365. fire hazard
-
-**Pronunciation:** /faɪər ˈhæzərd/
-
-**Chinese meaning:** 火災危害
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the fire hazard while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估火災危害。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "fire hazard" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「火災危害」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-## 366. shock protection
-
-**Pronunciation:** /ʃɑk prəˈtɛkʃən/
-
-**Chinese meaning:** 電擊防護
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the shock protection while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估電擊防護。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "shock protection" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「電擊防護」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
-
-## 367. RF impedance
-
-**Pronunciation:** /ˌɑːr ˈef ɪmˈpiːdəns/
-
-**Chinese meaning:** RF 阻抗；射頻阻抗
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 4
-
-**Example 1**
-
-RF impedance is more important than DC resistance for high-frequency bonding.
-
-對高頻接合而言，RF 阻抗比直流電阻更重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-The reference ring should minimize RF impedance.
-
-參考環應盡量降低 RF 阻抗。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 368. radio-frequency bond
-
-**Pronunciation:** /ˈreɪdioʊ ˈfriːkwənsi bɑːnd/
-
-**Chinese meaning:** 射頻接合
-
-**Category:** Bonding Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-A radio-frequency bond is designed for low impedance at high frequency.
-
-射頻接合是針對高頻低阻抗所設計。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-A radio-frequency bond is important for shields and filters.
-
-射頻接合對屏蔽與濾波器很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 369. low-inductance path
-
-**Pronunciation:** /loʊ ɪnˈdʌktəns pæθ/
-
-**Chinese meaning:** 低電感路徑
-
-**Category:** Bonding Design
-
-**Difficulty:** 5
-
-**Example 1**
-
-A low-inductance path is necessary for rapidly changing current.
-
-快速變化的電流需要低電感路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-A short and wide bond is a low-inductance path at high frequency.
-
-短而寬的接合在高頻下是低電感路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 370. nonconductive coating
-
-**Pronunciation:** /ˌnɑːnkənˈdʌktɪv ˈkoʊtɪŋ/
-
-**Chinese meaning:** 非導電塗層
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Nonconductive coating must be removed from the bonding area.
-
-非導電塗層必須從接合區域移除。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 Removal of Nonconductive Films or Finishes，p. 31
-
-**Example 2**
-
-A thin nonconductive coating can make a good joint electrically poor.
-
-薄薄的非導電塗層可能讓良好的機械接合變成差的電氣接合。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 371. foreign matter
-
-**Pronunciation:** /ˈfɔːrən ˈmætər/
-
-**Chinese meaning:** 異物；外來物
-
-**Category:** Manufacturing
-
-**Difficulty:** 3
-
-**Example 1**
-
-Foreign matter on the contact area can increase resistance.
-
-接觸區域上的異物會增加電阻。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-Remove all chips, dust, and foreign matter before assembly.
-
-組裝前應移除所有切屑、灰塵與異物。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 25
-
-## 372. micro-ohmmeter
-
-**Pronunciation:** /ˈmaɪkroʊ ˈoʊmˌmiːtər/
-
-**Chinese meaning:** 微歐姆計
-
-**Category:** Verification
-
-**Difficulty:** 4
-
-**Example 1**
-
-A micro-ohmmeter is used to measure very low bonding resistance.
-
-微歐姆計用於量測很低的接合電阻。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-Use a four-wire method with the micro-ohmmeter.
-
-使用微歐姆計時應採用四線式量測。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 373. historically
-
-**Pronunciation:** /hɪˈstɔːrɪkəli/
-
-**Chinese meaning:** 歷史上；過去以來
-
-**Category:** Technical Writing
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Historically, Class R bonding has been associated with 2.5 milliohms.
-
-歷史上，R 類搭接 通常與 2.5 mΩ 相關。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-Historically, DC resistance was used as a workmanship indicator.
-
-過去以來，DC 電阻常被用作品質指標。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 374. associated
-
-**Pronunciation:** /əˈsoʊʃieɪtɪd/
-
-**Chinese meaning:** 相關聯的；伴隨的
-
-**Category:** Technical Writing
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Class R bonding is associated with RF suppression performance.
-
-R 類搭接 與 RF 抑制性能相關。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-The risk is associated with high current and fast rise time.
-
-此風險與高電流及快速上升時間相關。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 95
-
-## 375. unfortunately
-
-**Pronunciation:** /ʌnˈfɔːrtʃənətli/
-
-**Chinese meaning:** 不幸的是；可惜的是
-
-**Category:** Technical Writing
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Unfortunately, low DC resistance does not guarantee low RF impedance.
-
-可惜的是，低 DC 電阻不保證低 RF 阻抗。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-Unfortunately, long straps can behave poorly at high frequency.
-
-可惜的是，長 搭接帶 在高頻下表現可能很差。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 376. relatively easy with
-
-**Pronunciation:** /ˈrelətɪvli ˈiːzi wɪð/
-
-**Chinese meaning:** 使用……相對容易
-
-**Category:** Technical Writing
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Measuring DC resistance is relatively easy with a micro-ohmmeter.
-
-使用 微歐姆計 量測 DC 電阻相對容易。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-Bond inspection is relatively easy with clear drawing notes.
-
-有清楚圖面註記時，搭接 檢查相對容易。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 377. realistically
-
-**Pronunciation:** /ˌriːəˈlɪstɪkli/
-
-**Chinese meaning:** 實際上；務實地
-
-**Category:** Design Feasibility
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-A direct RF bond may not be realistically obtained with shock mounts.
-
-使用 隔振座 時，直接 RF 搭接 可能實際上無法達成。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-Choose a method that can be realistically manufactured and inspected.
-
-選擇能實際製造與檢查的方法。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-## 378. radio frequency current
-
-**Pronunciation:** /ˈreɪdiˌoʊ ˈfrikwənsi ˈkɑrənt/
-
-**Chinese meaning:** 射頻電流
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the radio frequency current while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估射頻電流。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "radio frequency current" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「射頻電流」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
-
-## 379. shielding effectiveness
-
-**Pronunciation:** /ˈʃildɪŋ ˈifɛktɪvnəs/
-
-**Chinese meaning:** 屏蔽效能
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the shielding effectiveness while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估屏蔽效能。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "shielding effectiveness" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「屏蔽效能」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
-
-## 380. frequency of interest
-
-**Pronunciation:** /ˈfrikwənsi əv ˈɪntəˌrɛst/
-
-**Chinese meaning:** 關注頻率
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the frequency of interest while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估關注頻率。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "frequency of interest" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「關注頻率」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
-
-## 381. strike
-
-**Pronunciation:** /straɪk/
-
-**Chinese meaning:** 擊中；雷擊；打擊
-
-**Category:** Lightning & Transients
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Lightning strikes can induce large currents in the structure.
-
-雷擊可能在結構中感應大電流。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 97
-
-**Example 2**
-
-A strike path should stay outside the vehicle.
-
-雷擊路徑應盡量保持在載具外部。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 13
-
-## 382. extremity
-
-**Pronunciation:** /ɪkˈstreməti/
-
-**Chinese meaning:** 端部；末端
-
-**Category:** Lightning & Transients
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-Lightning current may enter one extremity of the vehicle.
-
-雷擊電流可能從載具一端進入。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 13
-
-**Example 2**
-
-Bonding should provide a current path from one extremity to another.
-
-搭接 應提供從一端到另一端的電流路徑。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.5 Lightning Protection (Class L)，p. 42
-
-## 383. lightning current
-
-**Pronunciation:** /ˈlaɪtnɪŋ ˈkɑrənt/
-
-**Chinese meaning:** 雷擊電流
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the lightning current while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估雷擊電流。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 13
-
-**Example 2**
-
-The designer reviews "lightning current" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「雷擊電流」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 13
-
-## 384. margin
-
-**Pronunciation:** /ˈmɑːrdʒɪn/
-
-**Chinese meaning:** 裕度；安全餘裕
-
-**Category:** Engineering General
-
-**Difficulty:** 2
-
-**Example 1**
-
-The design should keep enough electrical and thermal margin.
-
-設計應保留足夠的電氣與熱裕度。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-A poor bonding path can reduce Electromagnetic Compatibility (EMC) margin.
-
-不良接合路徑可能降低 EMC 裕度。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
-
-## 385. soldered terminals
-
-**Pronunciation:** /ˈsɑːdərd ˈtɜːrmɪnəlz/
-
-**Chinese meaning:** 焊接端子
-
-**Category:** Lightning & Transients
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Do not use soldered terminals for lightning current paths.
-
-雷擊電流路徑不要使用焊接端子。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-Soldered terminals may fail under high-current transients.
-
-焊接端子可能在高電流暫態下失效。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 386. ignition
-
-**Pronunciation:** /ɪɡˈnɪʃən/
-
-**Chinese meaning:** 點燃；著火
-
-**Category:** Lightning & Transients
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-Fuel and pyrotechnics should be enclosed by a Faraday cage to provide an adequate margin against ignition.
-
-燃料與火工品應由 法拉第籠 包覆，以提供足夠的防點燃裕度。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-A bond must carry lightning current without heating enough to become an ignition hazard.
-
-搭接 必須能承載雷擊電流，且不得因過熱而形成點燃危害。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 387. around fuel
-
-**Pronunciation:** /əˈraʊnd ˈfjuːəl/
-
-**Chinese meaning:** 在燃料周圍；燃料附近
-
-**Category:** Safety & Hazardous Areas
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Bonding near areas around fuel requires special attention.
-
-燃料周圍區域的 搭接 需要特別注意。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-Avoid sparks around fuel during fault or lightning conditions.
-
-在故障或雷擊條件下，應避免燃料周圍產生火花。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 388. flammable liquids
-
-**Pronunciation:** /ˈflæməbəl ˈlɪkwɪdz/
-
-**Chinese meaning:** 易燃液體
-
-**Category:** Safety & Hazardous Areas
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Joints near flammable liquids are considered hazardous.
-
-靠近易燃液體的接合處被視為危險。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-Bonding near flammable liquids must be reviewed carefully.
-
-易燃液體附近的 搭接 必須仔細審查。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 389. perforation
-
-**Pronunciation:** /ˌpɜːrfəˈreɪʃən/
-
-**Chinese meaning:** 穿孔；孔洞形成
-
-**Category:** Lightning & Damage Effects
-
-**Difficulty:** Advanced
-
-**Example 1**
-
-Sparking between panels may cause perforation of the vehicle skin.
-
-面板間火花可能造成載具外殼穿孔。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-Inspect the panel for perforation after a high-current event.
-
-高電流事件後應檢查面板是否穿孔。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 390. lightning bond
-
-**Pronunciation:** /ˈlaɪtnɪŋ bɑːnd/
-
-**Chinese meaning:** 雷擊電流接合
-
-**Category:** Bonding Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-A lightning bond is designed to carry large transient currents.
-
-雷擊電流接合是為承載大型暫態電流而設計。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-A lightning bond is kept short to reduce series inductance.
-
-雷擊電流接合會保持短路徑以降低串聯電感。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 391. crimped
-
-**Pronunciation:** /krɪmpt/
-
-**Chinese meaning:** 壓接的
-
-**Category:** Manufacturing & Assembly
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Most crimped connectors are satisfactory for bonding jumpers.
-
-大多數壓接式接頭可用於 搭接跨接線。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-Use a qualified crimped terminal for the strap.
-
-搭接帶 應使用合格的壓接端子。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION (MLI)，p. 39
-
-## 392. pyrotechnics
-
-**Pronunciation:** /ˌpaɪroʊˈteknɪks/
-
-**Chinese meaning:** 火工品；爆炸螺栓等火工裝置
-
-**Category:** System Safety
-
-**Difficulty:** 4
-
-**Example 1**
-
-Pyrotechnics require special attention to prevent accidental ignition.
-
-火工品需要特別注意，以避免意外點燃。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-Wires to pyrotechnics should be carefully shielded and terminated.
-
-連到火工品的線路應仔細屏蔽並妥善終端處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 393. satisfactory
-
-**Pronunciation:** /ˌsætɪsˈfæktəri/
-
-**Chinese meaning:** 可接受的；令人滿意的
-
-**Category:** Quality & Verification
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Most crimped connectors are satisfactory for this application.
-
-大多數壓接式接頭對此應用是可接受的。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-A low resistance reading is a satisfactory workmanship indicator.
-
-低電阻讀值是可接受的作業品質指標。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 40
-
-## 394. adequate
-
-**Pronunciation:** /ˈædɪkwət/
-
-**Chinese meaning:** 足夠的；適當的
-
-**Category:** General Engineering
-
-**Difficulty:** Basic
-
-**Example 1**
-
-The design must provide an adequate margin against ignition.
-
-設計必須提供足夠的防點燃裕度。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-The contact area must be adequate for the expected current.
-
-接觸面積必須足以承載預期電流。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
-
-## 395. particularly
-
-**Pronunciation:** /pərˈtɪkjələrli/
-
-**Chinese meaning:** 特別地；尤其
-
-**Category:** General English
-
-**Difficulty:** Basic
-
-**Example 1**
-
-This is particularly important around fuel and pyrotechnics.
-
-這在燃料與火工品周圍特別重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-Class R bonding is particularly sensitive to strap length.
-
-R 類搭接對 搭接帶 長度特別敏感。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
-
-## 396. against
-
-**Pronunciation:** /əˈɡenst/
-
-**Chinese meaning:** 防止；對抗；針對
-
-**Category:** General English
-
-**Difficulty:** Basic
-
-**Example 1**
-
-The Faraday cage provides protection against ignition.
-
-法拉第籠 提供防止點燃的保護。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-The bonding path should protect against arcing at joints.
-
-搭接路徑 應防止接合點電弧。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.5 Lightning Protection (Class L)，p. 42
-
-## 397. aperture
-
-**Pronunciation:** /ˈæpərtʃər/
-
-**Chinese meaning:** 孔洞；開口；電磁洩漏開口
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 4
-
-**Example 1**
-
-An unbonded seam can become an RF aperture.
-
-未良好接合的接縫可能形成 RF 開口。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 136
-
-**Example 2**
-
-Reducing aperture size improves enclosure performance.
-
-縮小開口尺寸可改善外殼性能。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
-
-## 398. spark
-
-**Pronunciation:** /spɑːrk/
-
-**Chinese meaning:** 火花；產生火花
-
-**Category:** Lightning & Transients
-
-**Difficulty:** Basic
-
-**Example 1**
-
-A poor joint can create a spark during a lightning event.
-
-不良接合可能在雷擊事件中產生火花。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 97
-
-**Example 2**
-
-Sparks must not jump between metallic structures near fuel.
-
-火花不得在燃料附近的金屬結構間跳躍。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.2 Hazards of electromagnetic radiation to fuel (HERF)，p. 126
-
-## 399. fast rise time
-
-**Pronunciation:** /fæst raɪz taɪm/
-
-**Chinese meaning:** 快速上升時間
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the fast rise time while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估快速上升時間。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "fast rise time" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「快速上升時間」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-## 400. magnetic force
-
-**Pronunciation:** /mægˈnɛtɪk fɔrs/
-
-**Chinese meaning:** 磁力
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the magnetic force while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估磁力。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "magnetic force" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「磁力」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-## 401. vehicle skin
-
-**Pronunciation:** /ˈviɪkəl skɪn/
-
-**Chinese meaning:** 載具外殼蒙皮
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the vehicle skin while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估載具外殼蒙皮。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "vehicle skin" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「載具外殼蒙皮」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-## 402. conductive material
-
-**Pronunciation:** /kənˈdəktɪv məˈtɪriəl/
-
-**Chinese meaning:** 導電材料
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the conductive material while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估導電材料。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "conductive material" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「導電材料」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-## 403. ignition hazard
-
-**Pronunciation:** /ˌɪgˈnɪʃən ˈhæzərd/
-
-**Chinese meaning:** 點火危害
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the ignition hazard while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估點火危害。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "ignition hazard" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「點火危害」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-## 404. series inductance
-
-**Pronunciation:** /ˈsɪriz ˌɪnˈdəktəns/
-
-**Chinese meaning:** 串聯電感
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the series inductance while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估串聯電感。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "series inductance" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「串聯電感」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-## 405. bond discontinuity
-
-**Pronunciation:** /bɑnd dɪˌskɑntɪˈnuɪti/
-
-**Chinese meaning:** 接合不連續處
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the bond discontinuity while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估接合不連續處。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "bond discontinuity" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「接合不連續處」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-## 406. large-current capacity
-
-**Pronunciation:** /lɑrʤ ˈkɑrənt kəˈpæsɪti/
-
-**Chinese meaning:** 大電流承載能力
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the large-current capacity while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估大電流承載能力。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "large-current capacity" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「大電流承載能力」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
-
-## 407. electrostatic discharge prevention
+## 281. electrostatic discharge prevention
 
 **Pronunciation:** /ˌɪˌlɛktroʊˈstætɪk ˈdɪsˌʧɑrʤ priˈvɛnʃən/
 
@@ -10584,8743 +7308,7 @@ The designer reviews "electrostatic discharge prevention" before selecting a bon
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
 
-## 408. charge imbalance
-
-**Pronunciation:** /ʧɑrʤ ɪmˈbæləns/
-
-**Chinese meaning:** 電荷不平衡
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the charge imbalance while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估電荷不平衡。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "charge imbalance" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「電荷不平衡」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-## 409. potential difference
-
-**Pronunciation:** /pəˈtɛnʃəl ˈdɪfərəns/
-
-**Chinese meaning:** 電位差
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the potential difference while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估電位差。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "potential difference" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「電位差」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-## 410. dielectric breakdown
-
-**Pronunciation:** /ˌdaɪəˈlɛktrɪk ˈbreɪkˌdaʊn/
-
-**Chinese meaning:** 介電崩潰
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the dielectric breakdown while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估介電崩潰。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "dielectric breakdown" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「介電崩潰」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-## 411. static charge buildup
-
-**Pronunciation:** /ˈstætɪk ʧɑrʤ ˈbɪlˌdəp/
-
-**Chinese meaning:** 靜電荷累積
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the static charge buildup while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估靜電荷累積。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "static charge buildup" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「靜電荷累積」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-## 412. electrostatic-charge bond
-
-**Pronunciation:** /ɪˌlektroʊˈstætɪk tʃɑːrdʒ bɑːnd/
-
-**Chinese meaning:** 靜電荷接合
-
-**Category:** Bonding Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-An electrostatic-charge bond is used to dissipate stored charge.
-
-靜電荷接合用於消散儲存的電荷。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
-
-**Example 2**
-
-An electrostatic-charge bond is applied to items subject to charging.
-
-靜電荷接合會用於可能累積電荷的物件。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
-
-## 413. stored energy
-
-**Pronunciation:** /stɔːrd ˈenərdʒi/
-
-**Chinese meaning:** 儲存能量
-
-**Category:** Bonding Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-Stored energy is the energy retained by an electrostatically charged item.
-
-儲存能量是靜電帶電物件所保留的能量。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
-
-**Example 2**
-
-The allowed bond resistance is dependent on the stored energy of the item.
-
-允許的接合電阻取決於物件的儲存能量。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
-
-## 414. conductive item
-
-**Pronunciation:** /kənˈdəktɪv ˈaɪtəm/
-
-**Chinese meaning:** 導電物件
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the conductive item while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估導電物件。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
-
-**Example 2**
-
-The designer reviews "conductive item" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「導電物件」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
-
-## 415. active antenna element
-
-**Pronunciation:** /ˈæktɪv ænˈtɛnə ˈɛləmənt/
-
-**Chinese meaning:** 主動天線元件
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the active antenna element while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估主動天線元件。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
-
-**Example 2**
-
-The designer reviews "active antenna element" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「主動天線元件」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
-
-## 416. performance analysis
-
-**Pronunciation:** /pərˈfɔrməns æˈnælɪsɪs/
-
-**Chinese meaning:** 性能分析
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the performance analysis while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估性能分析。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
-
-**Example 2**
-
-The designer reviews "performance analysis" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「性能分析」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
-
-## 417. permanent joint
-
-**Pronunciation:** /ˈpɜːrmənənt dʒɔɪnt/
-
-**Chinese meaning:** 永久接頭
-
-**Category:** Bonding Methods
-
-**Difficulty:** 3
-
-**Example 1**
-
-A permanent joint is formed when mating surfaces become one piece of metal.
-
-永久接頭是在配合面結合成一體金屬時形成。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
-
-**Example 2**
-
-A welded or brazed joint is considered a permanent joint.
-
-焊接或硬銲接頭被視為永久接頭。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
-
-## 418. semi-permanent joint
-
-**Pronunciation:** /ˌsemi ˈpɜːrmənənt dʒɔɪnt/
-
-**Chinese meaning:** 半永久接頭
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-A semi-permanent joint is held together by removable fasteners.
-
-半永久接頭是以可拆式緊固件固定。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
-
-**Example 2**
-
-A bolted or riveted assembly is considered a semi-permanent joint.
-
-螺栓或鉚接組件被視為半永久接頭。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
-
-## 419. brazed joint
-
-**Pronunciation:** /breɪzd dʒɔɪnt/
-
-**Chinese meaning:** 硬銲接頭
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-A brazed joint is a permanent metallic connection formed with filler metal.
-
-硬銲接頭是利用填料金屬形成的永久金屬連接。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
-
-**Example 2**
-
-A properly brazed joint is considered inherently bonded.
-
-正確製作的硬銲接頭被視為本質上已接合。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
-
-## 420. metal-to-metal contact
-
-**Pronunciation:** /ˈmetəl tə ˈmetəl ˈkɑːntækt/
-
-**Chinese meaning:** 金屬對金屬接觸
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-Metal-to-metal contact is preferred for RF performance.
-
-金屬對金屬接觸對 RF 性能較佳。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
-
-**Example 2**
-
-A gasket may be needed when metal-to-metal contact is not reliable.
-
-當金屬對金屬接觸不可靠時，可能需要墊片。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 139
-
-## 421. surface area
-
-**Pronunciation:** /ˈsɜːrfɪs ˈeriə/
-
-**Chinese meaning:** 表面積；接觸面積
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-Larger surface area improves current carrying capability.
-
-較大的表面積可改善載流能力。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
-
-**Example 2**
-
-The design should maximize surface area at RF joints.
-
-設計應最大化 RF 接點的接觸面積。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
-
-## 422. direct bonding
-
-**Pronunciation:** /dəˈrekt ˈbɑːndɪŋ/
-
-**Chinese meaning:** 直接接合
-
-**Category:** Bonding Methods
-
-**Difficulty:** 3
-
-**Example 1**
-
-Direct bonding is metal-to-metal contact between joined members.
-
-直接接合是相接構件之間的金屬對金屬接觸。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
-
-**Example 2**
-
-Direct bonding is preferred when the mating surfaces are accessible.
-
-當配合面可接近時，直接接合是優先方法。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
-
-## 423. threaded fastener
-
-**Pronunciation:** /ˈθredɪd ˈfæsənər/
-
-**Chinese meaning:** 螺紋緊固件
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 4
-
-**Example 1**
-
-A threaded fastener should not be the only current path.
-
-螺紋緊固件不應成為唯一的電流路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1 TORQUE THREADED FASTENER PER MSFC-STD-486，p. 50
-
-**Example 2**
-
-The threaded fastener mainly provides mechanical preload.
-
-螺紋緊固件主要提供機械預緊力。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.2 Fasteners，p. 30
-
-## 424. preload
-
-**Pronunciation:** /ˈpriːloʊd/
-
-**Chinese meaning:** 預緊力；預載
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 4
-
-**Example 1**
-
-Proper preload keeps the joint stable under vibration.
-
-適當的預緊力可讓接點在振動下保持穩定。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-Loss of preload may increase contact resistance.
-
-預緊力喪失可能增加接觸電阻。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 425. contact pressure
-
-**Pronunciation:** /ˈkɑːntækt ˈpreʃər/
-
-**Chinese meaning:** 接觸壓力
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-Contact pressure is necessary to maintain a stable conductive interface.
-
-接觸壓力對維持穩定導電介面是必要的。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-Adequate contact pressure is maintained by fasteners on the faying surfaces.
-
-配合面上的緊固件會維持足夠的接觸壓力。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 426. multiple fasteners
-
-**Pronunciation:** /ˈmʌltəpəl ˈfæsənərz/
-
-**Chinese meaning:** 多個緊固件
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-Multiple fasteners are useful on large mating flanges.
-
-多個緊固件適用於大型配合法蘭。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-The use of multiple fasteners is analyzed as part of the bond path.
-
-多個緊固件的使用會作為接合路徑的一部分進行分析。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 427. high-strength steel bolt
-
-**Pronunciation:** /haɪ strɛŋθ stil boʊlt/
-
-**Chinese meaning:** 高強度鋼螺栓
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the high-strength steel bolt before completing the bond joint.
-
-安裝人員在完成接合處前會檢查高強度鋼螺栓。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-The installer reviews "high-strength steel bolt" before completing the joint.
-
-安裝人員會在完成接頭前檢查「高強度鋼螺栓」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 428. alloying material
-
-**Pronunciation:** /əˈlɔɪɪŋ məˈtɪriəl/
-
-**Chinese meaning:** 合金材料
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the alloying material before completing the bond joint.
-
-安裝人員在完成接合處前會檢查合金材料。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-The installer reviews "alloying material" before completing the joint.
-
-安裝人員會在完成接頭前檢查「合金材料」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 429. mating flange
-
-**Pronunciation:** /ˈmeɪtɪŋ flænʤ/
-
-**Chinese meaning:** 配合法蘭
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the mating flange before completing the bond joint.
-
-安裝人員在完成接合處前會檢查配合法蘭。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-The installer reviews "mating flange" before completing the joint.
-
-安裝人員會在完成接頭前檢查「配合法蘭」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 430. spring nut
-
-**Pronunciation:** /spərɪŋ nət/
-
-**Chinese meaning:** 彈簧螺帽
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the spring nut before completing the bond joint.
-
-安裝人員在完成接合處前會檢查彈簧螺帽。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-The installer reviews "spring nut" before completing the joint.
-
-安裝人員會在完成接頭前檢查「彈簧螺帽」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 431. self-tapping screw
-
-**Pronunciation:** /sɛlf ˈtæpɪŋ skru/
-
-**Chinese meaning:** 自攻螺絲
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the self-tapping screw before completing the bond joint.
-
-安裝人員在完成接合處前會檢查自攻螺絲。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-The installer reviews "self-tapping screw" before completing the joint.
-
-安裝人員會在完成接頭前檢查「自攻螺絲」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 432. locking feature
-
-**Pronunciation:** /ˈlɑkɪŋ ˈfiʧər/
-
-**Chinese meaning:** 防鬆特徵
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the locking feature before completing the bond joint.
-
-安裝人員在完成接合處前會檢查防鬆特徵。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-The installer reviews "locking feature" before completing the joint.
-
-安裝人員會在完成接頭前檢查「防鬆特徵」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 433. preload-critical joint
-
-**Pronunciation:** /ˈpriːloʊd ˈkrɪtɪkəl ʤɔɪnt/
-
-**Chinese meaning:** 預緊力關鍵接頭
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the preload-critical joint before completing the bond joint.
-
-安裝人員在完成接合處前會檢查預緊力關鍵接頭。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-The installer reviews "preload-critical joint" before completing the joint.
-
-安裝人員會在完成接頭前檢查「預緊力關鍵接頭」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 434. dynamic environment
-
-**Pronunciation:** /daɪˈnæmɪk ɪnˈvaɪrənmənt/
-
-**Chinese meaning:** 動態環境
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-The joint must maintain contact in a dynamic environment.
-
-接點必須在動態環境下維持接觸。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-**Example 2**
-
-Vibration and shock are part of the dynamic environment.
-
-振動與衝擊是動態環境的一部分。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
-
-## 435. flat washer
-
-**Pronunciation:** /flæt ˈwɑʃər/
-
-**Chinese meaning:** 平墊圈
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the flat washer before completing the bond joint.
-
-安裝人員在完成接合處前會檢查平墊圈。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-**Example 2**
-
-The installer reviews "flat washer" before completing the joint.
-
-安裝人員會在完成接頭前檢查「平墊圈」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-## 436. conical washer
-
-**Pronunciation:** /ˈkɑnɪkəl ˈwɑʃər/
-
-**Chinese meaning:** 錐形墊圈
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the conical washer before completing the bond joint.
-
-安裝人員在完成接合處前會檢查錐形墊圈。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-**Example 2**
-
-The installer reviews "conical washer" before completing the joint.
-
-安裝人員會在完成接頭前檢查「錐形墊圈」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-## 437. helical-spring washer
-
-**Pronunciation:** /ˈhɛlɪkəl spərɪŋ ˈwɑʃər/
-
-**Chinese meaning:** 螺旋彈簧墊圈
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the helical-spring washer before completing the bond joint.
-
-安裝人員在完成接合處前會檢查螺旋彈簧墊圈。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-**Example 2**
-
-The installer reviews "helical-spring washer" before completing the joint.
-
-安裝人員會在完成接頭前檢查「螺旋彈簧墊圈」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-## 438. lock washer
-
-**Pronunciation:** /lɑk ˈwɑʃər/
-
-**Chinese meaning:** 防鬆墊圈
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the lock washer before completing the bond joint.
-
-安裝人員在完成接合處前會檢查防鬆墊圈。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-**Example 2**
-
-The installer reviews "lock washer" before completing the joint.
-
-安裝人員會在完成接頭前檢查「防鬆墊圈」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-## 439. foreign object debris
-
-**Pronunciation:** /ˈfɔrən ˈɑbʤɛkt dəˈbri/
-
-**Chinese meaning:** 外來物碎屑
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the foreign object debris before completing the bond joint.
-
-安裝人員在完成接合處前會檢查外來物碎屑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-**Example 2**
-
-The installer reviews "foreign object debris" before completing the joint.
-
-安裝人員會在完成接頭前檢查「外來物碎屑」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
-
-## 440. rivet
-
-**Pronunciation:** /ˈrɪvɪt/
-
-**Chinese meaning:** 鉚釘
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-Rivets can provide good contact when installed correctly.
-
-鉚釘若正確安裝，可提供良好接觸。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-**Example 2**
-
-At least three rivets are often recommended for one junction.
-
-一個接合點通常建議至少使用三個鉚釘。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-## 441. match-drilled hole
-
-**Pronunciation:** /mæʧ drɪld hoʊl/
-
-**Chinese meaning:** 配鑽孔
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the match-drilled hole before completing the bond joint.
-
-安裝人員在完成接合處前會檢查配鑽孔。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-**Example 2**
-
-The installer reviews "match-drilled hole" before completing the joint.
-
-安裝人員會在完成接頭前檢查「配鑽孔」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-## 442. countersinking
-
-**Pronunciation:** /ˈkaʊntərˌsɪŋkɪŋ/
-
-**Chinese meaning:** 埋頭孔加工
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the countersinking before completing the bond joint.
-
-安裝人員在完成接合處前會檢查埋頭孔加工。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-**Example 2**
-
-The installer reviews "countersinking" before completing the joint.
-
-安裝人員會在完成接頭前檢查「埋頭孔加工」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-## 443. dimpling
-
-**Pronunciation:** /ˈdɪmplɪŋ/
-
-**Chinese meaning:** 壓窩成形
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the dimpling before completing the bond joint.
-
-安裝人員在完成接合處前會檢查壓窩成形。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-**Example 2**
-
-The installer reviews "dimpling" before completing the joint.
-
-安裝人員會在完成接頭前檢查「壓窩成形」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-## 444. blind structural rivet
-
-**Pronunciation:** /blaɪnd ˈstrəkʧərəl ˈrɪvət/
-
-**Chinese meaning:** 盲孔結構鉚釘
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the blind structural rivet before completing the bond joint.
-
-安裝人員在完成接合處前會檢查盲孔結構鉚釘。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-**Example 2**
-
-The installer reviews "blind structural rivet" before completing the joint.
-
-安裝人員會在完成接頭前檢查「盲孔結構鉚釘」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-## 445. blind nonstructural rivet
-
-**Pronunciation:** /blaɪnd ˌnɑːnˈstrʌktʃərəl ˈrɪvət/
-
-**Chinese meaning:** 盲孔非結構鉚釘
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the blind nonstructural rivet before completing the bond joint.
-
-安裝人員在完成接合處前會檢查盲孔非結構鉚釘。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-**Example 2**
-
-The installer reviews "blind nonstructural rivet" before completing the joint.
-
-安裝人員會在完成接頭前檢查「盲孔非結構鉚釘」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
-
-## 446. cleanliness
-
-**Pronunciation:** /ˈkliːnlinəs/
-
-**Chinese meaning:** 清潔度
-
-**Category:** Manufacturing
-
-**Difficulty:** 2
-
-**Example 1**
-
-Cleanliness is essential for reliable electrical contact.
-
-清潔度對可靠電氣接觸非常重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS 15，p. 4
-
-**Example 2**
-
-Poor cleanliness can cause unstable measurement results.
-
-清潔度不佳可能造成量測結果不穩定。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 Surface cleanliness，p. 21
-
-## 447. strap
-
-**Pronunciation:** /stræp/
-
-**Chinese meaning:** 搭接帶；編織帶
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-A flat strap usually has lower inductance than a round wire.
-
-扁平帶材通常比圓線有較低電感。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.1.2 Bond Straps，p. 25
-
-**Example 2**
-
-Keep the strap as short as possible.
-
-盡可能縮短帶材長度。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
-
-## 448. length-to-width ratio
-
-**Pronunciation:** /leŋθ tə wɪdθ ˈreɪʃiˌoʊ/
-
-**Chinese meaning:** 長寬比
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 4
-
-**Example 1**
-
-The length-to-width ratio of the strap should be kept low.
-
-帶材的長寬比應盡量低。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic，p. 35
-
-**Example 2**
-
-A high length-to-width ratio increases inductance.
-
-高長寬比會增加電感。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.1.2 Bond Straps，p. 25
-
-## 449. arc discharge
-
-**Pronunciation:** /ɑːrk ˈdɪstʃɑːrdʒ/
-
-**Chinese meaning:** 電弧放電
-
-**Category:** System Safety
-
-**Difficulty:** 4
-
-**Example 1**
-
-High impedance at a joint can cause arc discharge.
-
-接點高阻抗可能造成電弧放電。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.6 Electrostatic Discharge (Class S)，p. 43
-
-**Example 2**
-
-Arc discharge near fuel or pyrotechnics is dangerous.
-
-燃料或火工品附近的電弧放電很危險。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.6 Electrostatic Discharge (Class S)，p. 43
-
-## 450. electric-field interference
-
-**Pronunciation:** /ɪˈlɛktrɪk fild ˌɪnərˈfɪrəns/
-
-**Chinese meaning:** 電場干擾
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the electric-field interference before completing the bond joint.
-
-安裝人員在完成接合處前會檢查電場干擾。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-The designer reviews "electric-field interference" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「電場干擾」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 451. jumper
-
-**Pronunciation:** /ˈdʒʌmpər/
-
-**Chinese meaning:** 跳接線；跨接線
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-A jumper may be used when direct contact is impractical.
-
-當直接接觸不可行時，可使用跳接線。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-The jumper should be short, wide, and easy to inspect.
-
-跳接線應該短、寬且容易檢查。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
-
-## 452. indirect bonding
-
-**Pronunciation:** /ˌɪndəˈrekt ˈbɑːndɪŋ/
-
-**Chinese meaning:** 間接接合
-
-**Category:** Bonding Methods
-
-**Difficulty:** 3
-
-**Example 1**
-
-Indirect bonding is a connection made with a conductive jumper or strap.
-
-間接接合是利用導電跨接線或接合帶形成的連接。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-Indirect bonding is used when direct metal contact is impractical.
-
-當直接金屬接觸不可行時會使用間接接合。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 453. cross-sectional area
-
-**Pronunciation:** /ˌkrɔːs ˈsekʃənəl ˈeriə/
-
-**Chinese meaning:** 截面積
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-Cross-sectional area is selected for the current carried by a conductor.
-
-截面積會依導體承載的電流選定。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-Adequate cross-sectional area is necessary for lightning bonding straps.
-
-雷擊接合帶需要足夠的截面積。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 454. fabrication tolerance
-
-**Pronunciation:** /ˌfæbrɪˈkeɪʃən ˈtɑlərəns/
-
-**Chinese meaning:** 製造公差
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the fabrication tolerance before completing the bond joint.
-
-安裝人員在完成接合處前會檢查製造公差。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-The installer reviews "fabrication tolerance" before completing the joint.
-
-安裝人員會在完成接頭前檢查「製造公差」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 455. installation tolerance
-
-**Pronunciation:** /ˌɪnstəˈleɪʃən ˈtɑlərəns/
-
-**Chinese meaning:** 安裝公差
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the installation tolerance before completing the bond joint.
-
-安裝人員在完成接合處前會檢查安裝公差。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-The installer reviews "installation tolerance" before completing the joint.
-
-安裝人員會在完成接頭前檢查「安裝公差」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 456. resonant frequency
-
-**Pronunciation:** /ˈrɛzənənt ˈfrikwənsi/
-
-**Chinese meaning:** 共振頻率
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the resonant frequency before completing the bond joint.
-
-安裝人員在完成接合處前會檢查共振頻率。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-The installer reviews "resonant frequency" before completing the joint.
-
-安裝人員會在完成接頭前檢查「共振頻率」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 457. adjacent part
-
-**Pronunciation:** /əˈʤeɪsənt pɑrt/
-
-**Chinese meaning:** 相鄰零件
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the adjacent part before completing the bond joint.
-
-安裝人員在完成接合處前會檢查相鄰零件。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-The installer reviews "adjacent part" before completing the joint.
-
-安裝人員會在完成接頭前檢查「相鄰零件」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 458. secure attachment
-
-**Pronunciation:** /sɪˈkjʊr əˈtæʧmənt/
-
-**Chinese meaning:** 牢固固定
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the secure attachment before completing the bond joint.
-
-安裝人員在完成接合處前會檢查牢固固定。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-The installer reviews "secure attachment" before completing the joint.
-
-安裝人員會在完成接頭前檢查「牢固固定」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 459. flexible connection
-
-**Pronunciation:** /ˈflɛksəbəl kəˈnɛkʃən/
-
-**Chinese meaning:** 可撓連接
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the flexible connection before completing the bond joint.
-
-安裝人員在完成接合處前會檢查可撓連接。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-The installer reviews "flexible connection" before completing the joint.
-
-安裝人員會在完成接頭前檢查「可撓連接」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 460. intermittent
-
-**Pronunciation:** /ˌɪntərˈmɪtənt/
-
-**Chinese meaning:** 間歇性的；時有時無的
-
-**Category:** Quality & Verification
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Movement of a loose bond strap can create an intermittent connection and electrical noise.
-
-鬆動 搭接帶 的移動可能造成間歇性連接與電氣雜訊。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
-
-**Example 2**
-
-An intermittent bond may cause arcing during vibration.
-
-間歇性的 搭接 可能在振動期間造成電弧。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
-
-## 461. round strap
-
-**Pronunciation:** /raʊnd stræp/
-
-**Chinese meaning:** 圓形接合帶
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the round strap before completing the bond joint.
-
-安裝人員在完成接合處前會檢查圓形接合帶。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
-
-**Example 2**
-
-The installer reviews "round strap" before completing the joint.
-
-安裝人員會在完成接頭前檢查「圓形接合帶」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
-
-## 462. flat strap
-
-**Pronunciation:** /flæt stræp/
-
-**Chinese meaning:** 扁平接合帶
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the flat strap before completing the bond joint.
-
-安裝人員在完成接合處前會檢查扁平接合帶。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
-
-**Example 2**
-
-The installer reviews "flat strap" before completing the joint.
-
-安裝人員會在完成接頭前檢查「扁平接合帶」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
-
-## 463. bond strap terminal
-
-**Pronunciation:** /bɑnd stræp ˈtərmənəl/
-
-**Chinese meaning:** 接合帶端子
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the bond strap terminal before completing the bond joint.
-
-安裝人員在完成接合處前會檢查接合帶端子。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
-
-**Example 2**
-
-The installer reviews "bond strap terminal" before completing the joint.
-
-安裝人員會在完成接頭前檢查「接合帶端子」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
-
-## 464. terminal stack
-
-**Pronunciation:** /ˈtərmənəl stæk/
-
-**Chinese meaning:** 端子堆疊
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the terminal stack before completing the bond joint.
-
-安裝人員在完成接合處前會檢查端子堆疊。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
-
-**Example 2**
-
-The installer reviews "terminal stack" before completing the joint.
-
-安裝人員會在完成接頭前檢查「端子堆疊」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
-
-## 465. Belleville washer
-
-**Pronunciation:** /bəlˈvɪl ˈwɑʃər/
-
-**Chinese meaning:** 碟形彈簧墊圈
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the Belleville washer before completing the bond joint.
-
-安裝人員在完成接合處前會檢查碟形彈簧墊圈。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
-
-**Example 2**
-
-The installer reviews "Belleville washer" before completing the joint.
-
-安裝人員會在完成接頭前檢查「碟形彈簧墊圈」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
-
-## 466. vibration
-
-**Pronunciation:** /vaɪˈbreɪʃən/
-
-**Chinese meaning:** 振動
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 2
-
-**Example 1**
-
-Vibration can loosen a poorly designed connection.
-
-振動可能使設計不良的連接鬆脫。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
-
-**Example 2**
-
-The strap must survive vibration without cracking.
-
-該帶材必須能承受振動而不破裂。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
-
-## 467. bond strap installation
-
-**Pronunciation:** /bɑːnd stræp ˌɪnstəˈleɪʃən/
-
-**Chinese meaning:** 接合帶安裝
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-Bond strap installation is controlled to prevent damage and excess inductance.
-
-接合帶安裝會受到控制，以避免損傷與過大電感。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
-
-**Example 2**
-
-Proper bond strap installation is important under vibration and motion.
-
-正確的接合帶安裝對振動與移動環境很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
-
-## 468. strain relief
-
-**Pronunciation:** /streɪn rɪˈliːf/
-
-**Chinese meaning:** 應變消除；拉力緩解
-
-**Category:** Bonding Methods
-
-**Difficulty:** 3
-
-**Example 1**
-
-Strain relief is used to prevent mechanical loads from damaging a bond strap.
-
-應變消除用於避免機械負載損傷接合帶。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
-
-**Example 2**
-
-Adequate strain relief is important when a strap moves during service.
-
-接合帶在使用中會移動時，足夠的應變消除很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
-
-## 469. galvanic compatibility
-
-**Pronunciation:** /gælˈvænɪk kəmˌpætəˈbɪləˌti/
-
-**Chinese meaning:** 電偶相容性
-
-**Category:** Bonding Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-The installer checks the galvanic compatibility before completing the bond joint.
-
-安裝人員在完成接合處前會檢查電偶相容性。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 20
-
-**Example 2**
-
-The installer reviews "galvanic compatibility" before completing the joint.
-
-安裝人員會在完成接頭前檢查「電偶相容性」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 20
-
-## 470. interference frequency spectrum
-
-**Pronunciation:** /ˌɪntərˈfɪrəns ˈfriːkwənsi ˈspektrəm/
-
-**Chinese meaning:** 干擾頻率頻譜
-
-**Category:** Bond Factors
-
-**Difficulty:** 5
-
-**Example 1**
-
-The interference frequency spectrum is used to evaluate bond impedance.
-
-干擾頻率頻譜用於評估接合阻抗。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
-
-**Example 2**
-
-A broad interference frequency spectrum is important for radio-frequency bonding.
-
-寬廣的干擾頻率頻譜對射頻接合很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
-
-## 471. contact surface area
-
-**Pronunciation:** /ˈkɑːntækt ˈsɜːrfɪs ˈeriə/
-
-**Chinese meaning:** 接觸表面積
-
-**Category:** Bond Factors
-
-**Difficulty:** 3
-
-**Example 1**
-
-Contact surface area is selected to carry the expected current.
-
-接觸表面積會依預期承載電流選定。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.3 SURFACE AREA，p. 21
-
-**Example 2**
-
-A larger contact surface area is helpful for reducing joint impedance.
-
-較大的接觸表面積有助於降低接點阻抗。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.3 SURFACE AREA，p. 21
-
-## 472. surface condition
-
-**Pronunciation:** /ˈsɜːrfɪs kənˈdɪʃən/
-
-**Chinese meaning:** 表面狀態
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Surface condition affects contact resistance.
-
-表面狀態會影響接觸電阻。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS 15，p. 4
-
-**Example 2**
-
-Roughness and hardness are part of surface condition.
-
-粗糙度與硬度屬於表面狀態的一部分。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS 15，p. 4
-
-## 473. surface roughness
-
-**Pronunciation:** /ˈsərfəs ˈrəfnəs/
-
-**Chinese meaning:** 表面粗糙度
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the surface roughness before preparing the bond surface.
-
-技術人員在處理接合表面前會評估表面粗糙度。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-**Example 2**
-
-The team reviews "surface roughness" before sealing the bond joint.
-
-團隊會在密封接合處前評估「表面粗糙度」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-## 474. real contact area
-
-**Pronunciation:** /ril ˈkɑnˌtækt ˈɛriə/
-
-**Chinese meaning:** 實際接觸面積
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the real contact area before preparing the bond surface.
-
-技術人員在處理接合表面前會評估實際接觸面積。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-**Example 2**
-
-The team reviews "real contact area" before sealing the bond joint.
-
-團隊會在密封接合處前評估「實際接觸面積」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-## 475. apparent contact area
-
-**Pronunciation:** /əˈpɛrənt ˈkɑnˌtækt ˈɛriə/
-
-**Chinese meaning:** 表觀接觸面積
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the apparent contact area before preparing the bond surface.
-
-技術人員在處理接合表面前會評估表觀接觸面積。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-**Example 2**
-
-The team reviews "apparent contact area" before sealing the bond joint.
-
-團隊會在密封接合處前評估「表觀接觸面積」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-## 476. microscopic peak
-
-**Pronunciation:** /ˌmaɪkrəˈskɑpɪk pik/
-
-**Chinese meaning:** 微觀凸峰
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the microscopic peak before preparing the bond surface.
-
-技術人員在處理接合表面前會評估微觀凸峰。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-**Example 2**
-
-The team reviews "microscopic peak" before sealing the bond joint.
-
-團隊會在密封接合處前評估「微觀凸峰」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-## 477. elastic deformation
-
-**Pronunciation:** /ɪˈlæstɪk ˌdifɔrˈmeɪʃən/
-
-**Chinese meaning:** 彈性變形
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the elastic deformation before preparing the bond surface.
-
-技術人員在處理接合表面前會評估彈性變形。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-**Example 2**
-
-The team reviews "elastic deformation" before sealing the bond joint.
-
-團隊會在密封接合處前評估「彈性變形」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-## 478. plastic deformation
-
-**Pronunciation:** /ˈplæstɪk ˌdifɔrˈmeɪʃən/
-
-**Chinese meaning:** 塑性變形
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the plastic deformation before preparing the bond surface.
-
-技術人員在處理接合表面前會評估塑性變形。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-**Example 2**
-
-The team reviews "plastic deformation" before sealing the bond joint.
-
-團隊會在密封接合處前評估「塑性變形」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
-
-## 479. surface hardness
-
-**Pronunciation:** /ˈsərfəs ˈhɑrdnəs/
-
-**Chinese meaning:** 表面硬度
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the surface hardness before preparing the bond surface.
-
-技術人員在處理接合表面前會評估表面硬度。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.2 SURFACE HARDNESS，p. 22
-
-**Example 2**
-
-The team reviews "surface hardness" before sealing the bond joint.
-
-團隊會在密封接合處前評估「表面硬度」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.2 SURFACE HARDNESS，p. 22
-
-## 480. mating surface
-
-**Pronunciation:** /ˈmeɪtɪŋ ˈsɜːrfɪs/
-
-**Chinese meaning:** 配合面；接觸配合面
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-Both mating surfaces must be free of nonconductive films.
-
-兩個配合面都必須沒有非導電薄膜。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-**Example 2**
-
-The connector flange and panel mating surface require preparation.
-
-連接器法蘭與面板配合面需要進行表面準備。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
-
-## 481. finishing process
-
-**Pronunciation:** /ˈfɪnɪʃɪŋ ˈprɔˌsɛs/
-
-**Chinese meaning:** 表面處理製程
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the finishing process before preparing the bond surface.
-
-技術人員在處理接合表面前會評估表面處理製程。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-**Example 2**
-
-The team reviews "finishing process" before sealing the bond joint.
-
-團隊會在密封接合處前評估「表面處理製程」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-## 482. contaminant removal
-
-**Pronunciation:** /kənˈtæmənənt rɪˈmuvəl/
-
-**Chinese meaning:** 污染物去除
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the contaminant removal before preparing the bond surface.
-
-技術人員在處理接合表面前會評估污染物去除。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-**Example 2**
-
-The team reviews "contaminant removal" before sealing the bond joint.
-
-團隊會在密封接合處前評估「污染物去除」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-## 483. dust removal
-
-**Pronunciation:** /dəst rɪˈmuvəl/
-
-**Chinese meaning:** 灰塵去除
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the dust removal before preparing the bond surface.
-
-技術人員在處理接合表面前會評估灰塵去除。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-**Example 2**
-
-The team reviews "dust removal" before sealing the bond joint.
-
-團隊會在密封接合處前評估「灰塵去除」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-## 484. grease removal
-
-**Pronunciation:** /gris rɪˈmuvəl/
-
-**Chinese meaning:** 油脂去除
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the grease removal before preparing the bond surface.
-
-技術人員在處理接合表面前會評估油脂去除。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-**Example 2**
-
-The team reviews "grease removal" before sealing the bond joint.
-
-團隊會在密封接合處前評估「油脂去除」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-## 485. oil removal
-
-**Pronunciation:** /ɔɪl rɪˈmuvəl/
-
-**Chinese meaning:** 油污去除
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the oil removal before preparing the bond surface.
-
-技術人員在處理接合表面前會評估油污去除。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-**Example 2**
-
-The team reviews "oil removal" before sealing the bond joint.
-
-團隊會在密封接合處前評估「油污去除」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-## 486. corrosion product
-
-**Pronunciation:** /kərˈoʊʒən ˈprɑdəkt/
-
-**Chinese meaning:** 腐蝕產物
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the corrosion product before preparing the bond surface.
-
-技術人員在處理接合表面前會評估腐蝕產物。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-**Example 2**
-
-The team reviews "corrosion product" before sealing the bond joint.
-
-團隊會在密封接合處前評估「腐蝕產物」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
-
-## 487. alkaline solution
-
-**Pronunciation:** /ˈælkəˌlaɪn səˈluʃən/
-
-**Chinese meaning:** 鹼性溶液
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the alkaline solution before preparing the bond surface.
-
-技術人員在處理接合表面前會評估鹼性溶液。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
-
-**Example 2**
-
-The team reviews "alkaline solution" before sealing the bond joint.
-
-團隊會在密封接合處前評估「鹼性溶液」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
-
-## 488. acidic material
-
-**Pronunciation:** /əˈsɪdɪk məˈtɪriəl/
-
-**Chinese meaning:** 酸性材料
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the acidic material before preparing the bond surface.
-
-技術人員在處理接合表面前會評估酸性材料。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
-
-**Example 2**
-
-The team reviews "acidic material" before sealing the bond joint.
-
-團隊會在密封接合處前評估「酸性材料」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
-
-## 489. oxidizing acid
-
-**Pronunciation:** /ˈɑksəˌdaɪzɪŋ ˈæsəd/
-
-**Chinese meaning:** 氧化性酸
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the oxidizing acid before preparing the bond surface.
-
-技術人員在處理接合表面前會評估氧化性酸。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
-
-**Example 2**
-
-The team reviews "oxidizing acid" before sealing the bond joint.
-
-團隊會在密封接合處前評估「氧化性酸」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
-
-## 490. acid fluoride
-
-**Pronunciation:** /ˈæsəd ˈflʊˌraɪd/
-
-**Chinese meaning:** 氟化酸
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the acid fluoride before preparing the bond surface.
-
-技術人員在處理接合表面前會評估氟化酸。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
-
-**Example 2**
-
-The team reviews "acid fluoride" before sealing the bond joint.
-
-團隊會在密封接合處前評估「氟化酸」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
-
-## 491. solvent
-
-**Pronunciation:** /ˈsɑːlvənt/
-
-**Chinese meaning:** 溶劑
-
-**Category:** Manufacturing
-
-**Difficulty:** 2
-
-**Example 1**
-
-Use an approved solvent to clean the faying surface.
-
-使用核可的溶劑清潔接合面。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 Cleaning Precautions，p. 23
-
-**Example 2**
-
-The solvent must be compatible with the hardware.
-
-溶劑必須與硬體材料相容。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
-
-## 492. chlorinated solvent
-
-**Pronunciation:** /ˈklɔrəˌneɪtəd ˈsɑlvənt/
-
-**Chinese meaning:** 含氯溶劑
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the chlorinated solvent before preparing the bond surface.
-
-技術人員在處理接合表面前會評估含氯溶劑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
-
-**Example 2**
-
-The team reviews "chlorinated solvent" before sealing the bond joint.
-
-團隊會在密封接合處前評估「含氯溶劑」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
-
-## 493. corrosion prevention and control plan
-
-**Pronunciation:** /kərˈoʊʒən priˈvɛnʃən ənd kənˈtroʊl plæn/
-
-**Chinese meaning:** 腐蝕預防與控制計畫
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the corrosion prevention and control plan before preparing the bond surface.
-
-技術人員在處理接合表面前會評估腐蝕預防與控制計畫。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
-
-**Example 2**
-
-The team reviews "corrosion prevention and control plan" before sealing the bond joint.
-
-團隊會在密封接合處前評估「腐蝕預防與控制計畫」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
-
-## 494. cleaning fluid
-
-**Pronunciation:** /ˈklinɪŋ fluɪd/
-
-**Chinese meaning:** 清潔液
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the cleaning fluid before preparing the bond surface.
-
-技術人員在處理接合表面前會評估清潔液。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.2 CHEMICAL CLEANERS AND SOLVENTS，p. 23
-
-**Example 2**
-
-The team reviews "cleaning fluid" before sealing the bond joint.
-
-團隊會在密封接合處前評估「清潔液」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.2 CHEMICAL CLEANERS AND SOLVENTS，p. 23
-
-## 495. metallic wool
-
-**Pronunciation:** /məˈtælɪk wʊl/
-
-**Chinese meaning:** 金屬棉
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the metallic wool before preparing the bond surface.
-
-技術人員在處理接合表面前會評估金屬棉。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.4 METALLIC WOOL，p. 23
-
-**Example 2**
-
-The team reviews "metallic wool" before sealing the bond joint.
-
-團隊會在密封接合處前評估「金屬棉」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.4 METALLIC WOOL，p. 23
-
-## 496. wire brush
-
-**Pronunciation:** /waɪər brəʃ/
-
-**Chinese meaning:** 鋼絲刷
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the wire brush before preparing the bond surface.
-
-技術人員在處理接合表面前會評估鋼絲刷。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.5 WIRE BRUSHES，p. 23
-
-**Example 2**
-
-The team reviews "wire brush" before sealing the bond joint.
-
-團隊會在密封接合處前評估「鋼絲刷」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.5 WIRE BRUSHES，p. 23
-
-## 497. fiber wool
-
-**Pronunciation:** /ˈfaɪbər wʊl/
-
-**Chinese meaning:** 纖維棉
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the fiber wool before preparing the bond surface.
-
-技術人員在處理接合表面前會評估纖維棉。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
-
-**Example 2**
-
-The team reviews "fiber wool" before sealing the bond joint.
-
-團隊會在密封接合處前評估「纖維棉」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
-
-## 498. aluminum oxide abrasive
-
-**Pronunciation:** /əˈlumənəm ˈɑkˌsaɪd əˈbreɪsɪv/
-
-**Chinese meaning:** 氧化鋁磨料
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the aluminum oxide abrasive before preparing the bond surface.
-
-技術人員在處理接合表面前會評估氧化鋁磨料。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
-
-**Example 2**
-
-The team reviews "aluminum oxide abrasive" before sealing the bond joint.
-
-團隊會在密封接合處前評估「氧化鋁磨料」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
-
-## 499. surface cleanliness
-
-**Pronunciation:** /ˈsɜːrfɪs ˈklenlinəs/
-
-**Chinese meaning:** 表面清潔度
-
-**Category:** Bond Factors
-
-**Difficulty:** 3
-
-**Example 1**
-
-Surface cleanliness is necessary for low-resistance metal contact.
-
-表面清潔度對低電阻金屬接觸是必要的。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 24
-
-**Example 2**
-
-Good surface cleanliness is maintained before bond assembly.
-
-接合組裝前會維持良好的表面清潔度。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 24
-
-## 500. mitigation
-
-**Pronunciation:** /ˌmɪtɪˈɡeɪʃən/
-
-**Chinese meaning:** 緩解；降低風險措施
-
-**Category:** Engineering General
-
-**Difficulty:** 3
-
-**Example 1**
-
-Corrosion mitigation must be included in the design.
-
-設計中必須包含腐蝕緩解措施。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.5.1 Standard Metal Finishes，p. 25
-
-**Example 2**
-
-The copper reference ring is one mitigation for RF coupling.
-
-銅參考環是降低 RF 耦合的一項措施。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.5.1 Standard Metal Finishes，p. 25
-
-## 501. compromise
-
-**Pronunciation:** /ˈkɑːmprəmaɪz/
-
-**Chinese meaning:** 妥協；折衷；取捨
-
-**Category:** Design Tradeoff
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-The final design may require a compromise between weight and Electromagnetic Compatibility (EMC) margin.
-
-最終設計可能需要在重量和 EMC 裕度之間取捨。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-**Example 2**
-
-Avoid a compromise that weakens the fault-current path.
-
-避免做出會削弱故障電流路徑的妥協。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-## 502. dissimilar metal
-
-**Pronunciation:** /dɪˈsɪmələr ˈmetəl/
-
-**Chinese meaning:** 異種金屬
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Dissimilar metal contact should be reviewed by materials engineers.
-
-異種金屬接觸應由材料工程師審查。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-**Example 2**
-
-Use plating or sealing when dissimilar metal contact is unavoidable.
-
-當無法避免異種金屬接觸時，應使用鍍層或密封處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
-
-## 503. aqueous environment
-
-**Pronunciation:** /ˈeɪkwiəs ɪnˈvaɪrənmənt/
-
-**Chinese meaning:** 含水腐蝕環境
-
-**Category:** Bond Factors
-
-**Difficulty:** 5
-
-**Example 1**
-
-An aqueous environment is an environment that contains liquid water or condensation.
-
-含水腐蝕環境是含有液態水或凝結水的環境。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-**Example 2**
-
-An aqueous environment is considered when fasteners are sealed against corrosion.
-
-評估緊固件防蝕密封時會考量含水腐蝕環境。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-## 504. corrosion-resistant steel
-
-**Pronunciation:** /kəˈroʊʒən rɪˈzɪstənt stiːl/
-
-**Chinese meaning:** 耐蝕鋼
-
-**Category:** Bond Factors
-
-**Difficulty:** 4
-
-**Example 1**
-
-Corrosion-resistant steel is used where resistance to corrosion is required.
-
-需要抗腐蝕能力時會使用耐蝕鋼。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-**Example 2**
-
-Corrosion-resistant steel is compared with other metals in the galvanic series.
-
-耐蝕鋼會在電偶序中與其他金屬比較。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-## 505. galvanic couple
-
-**Pronunciation:** /ɡælˈvænɪk ˈkʌpəl/
-
-**Chinese meaning:** 電偶組合
-
-**Category:** Bond Factors
-
-**Difficulty:** 5
-
-**Example 1**
-
-A galvanic couple is formed when dissimilar metals are electrically connected.
-
-不同金屬電氣連接時會形成電偶組合。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-**Example 2**
-
-A galvanic couple is more active when an electrolyte is present.
-
-有電解質存在時，電偶組合的反應更明顯。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
-
-## 506. plating
-
-**Pronunciation:** /ˈpleɪtɪŋ/
-
-**Chinese meaning:** 電鍍；鍍層
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Plating can improve corrosion resistance and electrical contact.
-
-電鍍可改善耐蝕性與電氣接觸。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 29
-
-**Example 2**
-
-The plating material must be selected for galvanic compatibility.
-
-鍍層材料必須依電偶相容性選擇。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
-
-## 507. corrosion control
-
-**Pronunciation:** /kəˈroʊʒən kənˈtroʊl/
-
-**Chinese meaning:** 腐蝕控制
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Corrosion control must be considered together with electrical contact.
-
-腐蝕控制必須與電氣接觸一起考量。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
-
-**Example 2**
-
-Poor corrosion control will degrade the joint over time.
-
-腐蝕控制不佳會讓接點隨時間劣化。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12.1 Aircraft grounding jacks，p. 153
-
-## 508. galvanic series
-
-**Pronunciation:** /ɡælˈvænɪk ˈsɪriːz/
-
-**Chinese meaning:** 電偶序列；金屬電位序
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-The galvanic series helps compare material compatibility.
-
-電偶序列可用來比較材料相容性。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
-
-**Example 2**
-
-Materials far apart in the galvanic series need special protection.
-
-在電偶序列中相距很遠的材料需要特殊防護。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.3 Galvanic Corrosion of Dissimilar Materials，p. 27
-
-## 509. cathode
-
-**Pronunciation:** /ˈkæθoʊd/
-
-**Chinese meaning:** 陰極
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-Carbon-fiber composites often behave as the cathode in a galvanic couple.
-
-碳纖複材在電偶對中常表現為陰極。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
-
-**Example 2**
-
-The cathode is usually the more noble material.
-
-陰極通常是較惰性、較耐蝕的材料。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
-
-## 510. electrolyte
-
-**Pronunciation:** /ɪˈlektroʊlaɪt/
-
-**Chinese meaning:** 電解質
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-Moisture can act as an electrolyte in galvanic corrosion.
-
-濕氣可在電偶腐蝕中扮演電解質。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
-
-**Example 2**
-
-Preventing electrolyte intrusion helps prevent corrosion.
-
-防止電解質侵入有助於避免腐蝕。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
-
-## 511. tin plating
-
-**Pronunciation:** /tɪn ˈpleɪtɪŋ/
-
-**Chinese meaning:** 鍍錫
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-Tin plating is often used on copper or steel surfaces.
-
-鍍錫常用於銅或鋼表面。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
-
-**Example 2**
-
-Tin plating may require special control to prevent whisker growth.
-
-鍍錫可能需要特殊管制以避免錫鬚生長。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
-
-## 512. chemical conversion coating
-
-**Pronunciation:** /ˈkemɪkəl kənˈvɜːrʒən ˈkoʊtɪŋ/
-
-**Chinese meaning:** 化學轉化膜；化成處理
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-Chemical conversion coating can protect aluminum while maintaining conductivity.
-
-化學轉化膜可保護鋁材，同時維持導電能力。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
-
-**Example 2**
-
-The drawing may call out a Class 3 chemical conversion coating.
-
-圖面可標註 第 3 類 化學轉化膜。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 Aluminum to Aluminum Faying Surfaces，p. 47
-
-## 513. passivation
-
-**Pronunciation:** /ˌpæsɪˈveɪʃən/
-
-**Chinese meaning:** 鈍化處理
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-Passivation improves the corrosion resistance of stainless steel.
-
-鈍化處理可改善不鏽鋼的耐蝕性。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
-
-**Example 2**
-
-Passivation is not primarily an electrical bonding requirement.
-
-鈍化處理主要不是電氣接合要求。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
-
-## 514. tin whisker
-
-**Pronunciation:** /tɪn ˈwɪskər/
-
-**Chinese meaning:** 錫鬚
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-Tin whisker growth can create reliability problems.
-
-錫鬚生長可能造成可靠度問題。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
-
-**Example 2**
-
-Lead-alloyed tin may be used to reduce tin whisker risk.
-
-含鉛合金錫可用於降低錫鬚風險。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
-
-## 515. effective chromium
-
-**Pronunciation:** /ˈifɛktɪv ˈkroʊmiəm/
-
-**Chinese meaning:** 有效鉻含量
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the effective chromium before preparing the bond surface.
-
-技術人員在處理接合表面前會評估有效鉻含量。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
-
-**Example 2**
-
-The team reviews "effective chromium" before sealing the bond joint.
-
-團隊會在密封接合處前評估「有效鉻含量」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
-
-## 516. hexavalent chromium
-
-**Pronunciation:** /ˌhɛksəˈveɪlənt ˈkroʊmiəm/
-
-**Chinese meaning:** 六價鉻
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the hexavalent chromium before preparing the bond surface.
-
-技術人員在處理接合表面前會評估六價鉻。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
-
-**Example 2**
-
-The team reviews "hexavalent chromium" before sealing the bond joint.
-
-團隊會在密封接合處前評估「六價鉻」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
-
-## 517. trivalent chromium
-
-**Pronunciation:** /traɪˈveɪlənt ˈkroʊmiəm/
-
-**Chinese meaning:** 三價鉻
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the trivalent chromium before preparing the bond surface.
-
-技術人員在處理接合表面前會評估三價鉻。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
-
-**Example 2**
-
-The team reviews "trivalent chromium" before sealing the bond joint.
-
-團隊會在密封接合處前評估「三價鉻」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
-
-## 518. wet faying surface sealing
-
-**Pronunciation:** /wɛt ˈfeɪɪŋ ˈsərfəs ˈsilɪŋ/
-
-**Chinese meaning:** 濕式配合面密封
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the wet faying surface sealing before preparing the bond surface.
-
-技術人員在處理接合表面前會評估濕式配合面密封。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 28
-
-**Example 2**
-
-The team reviews "wet faying surface sealing" before sealing the bond joint.
-
-團隊會在密封接合處前評估「濕式配合面密封」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 28
-
-## 519. sealant
-
-**Pronunciation:** /ˈsiːlənt/
-
-**Chinese meaning:** 密封膠；封膠
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Apply sealant around the joint to prevent moisture intrusion.
-
-在接點周圍塗佈密封膠以防止濕氣進入。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
-
-**Example 2**
-
-The sealant must not block the electrical contact area.
-
-密封膠不得阻隔電氣接觸區域。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
-
-## 520. anode
-
-**Pronunciation:** /ˈænoʊd/
-
-**Chinese meaning:** 陽極
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-The anode is the material that tends to corrode.
-
-陽極是較容易腐蝕的材料。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
-
-**Example 2**
-
-Protect the anode when dissimilar metals cannot be avoided.
-
-當無法避免異種金屬時，應保護陽極材料。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
-
-## 521. corrosion preventive compound
-
-**Pronunciation:** /kərˈoʊʒən prɪˈvɛnɪv ˈkɑmpaʊnd/
-
-**Chinese meaning:** 防蝕化合物
-
-**Category:** Surface & Corrosion
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the corrosion preventive compound before preparing the bond surface.
-
-技術人員在處理接合表面前會評估防蝕化合物。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 29
-
-**Example 2**
-
-The team reviews "corrosion preventive compound" before sealing the bond joint.
-
-團隊會在密封接合處前評估「防蝕化合物」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 29
-
-## 522. nickel plating
-
-**Pronunciation:** /ˈnɪkəl ˈpleɪtɪŋ/
-
-**Chinese meaning:** 鍍鎳
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-Nickel plating can reduce dissimilar-metal corrosion risk.
-
-鍍鎳可降低異種金屬腐蝕風險。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
-
-**Example 2**
-
-Aluminum may be nickel-plated before mating with stainless steel.
-
-鋁件與不鏽鋼接合前可進行鍍鎳處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
-
-## 523. conductive finish
-
-**Pronunciation:** /kənˈdʌktɪv ˈfɪnɪʃ/
-
-**Chinese meaning:** 導電塗層；導電表面處理
-
-**Category:** Bond Factors
-
-**Difficulty:** 4
-
-**Example 1**
-
-A conductive finish is retained on a prepared bonding surface.
-
-導電塗層會保留在已處理的接合表面上。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
-
-**Example 2**
-
-A conductive finish is cleaned rather than removed before assembly.
-
-組裝前會清潔導電塗層，而不是將其移除。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
-
-## 524. nonconductive film
-
-**Pronunciation:** /ˌnɑːnkənˈdʌktɪv fɪlm/
-
-**Chinese meaning:** 非導電薄膜
-
-**Category:** Bond Factors
-
-**Difficulty:** 4
-
-**Example 1**
-
-A nonconductive film is removed from a faying surface before bonding.
-
-接合前會從配合面移除非導電薄膜。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
-
-**Example 2**
-
-A nonconductive film is removed by the least invasive practical method.
-
-非導電薄膜會以可行且侵入性最低的方法移除。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
-
-## 525. abrasive material
-
-**Pronunciation:** /əˈbreɪsɪv məˈtɪriəl/
-
-**Chinese meaning:** 研磨材料
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Use abrasive material carefully to avoid damaging the base metal.
-
-使用研磨材料時要小心，避免損傷基材。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 Removal of Nonconductive Films or Finishes，p. 31
-
-**Example 2**
-
-The abrasive material should be compatible with the surface.
-
-研磨材料應與表面材料相容。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 Removal of Nonconductive Films or Finishes，p. 31
-
-## 526. protective finish
-
-**Pronunciation:** /prəˈtektɪv ˈfɪnɪʃ/
-
-**Chinese meaning:** 保護性表面處理
-
-**Category:** Bond Factors
-
-**Difficulty:** 3
-
-**Example 1**
-
-A protective finish is applied to limit corrosion and surface damage.
-
-保護性表面處理用於限制腐蝕與表面損傷。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
-
-**Example 2**
-
-The original protective finish is restored after bonding work is complete.
-
-接合作業完成後會恢復原有的保護性表面處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
-
-## 527. refinishing
-
-**Pronunciation:** /ˌriːˈfɪnɪʃɪŋ/
-
-**Chinese meaning:** 重新表面處理
-
-**Category:** Bond Factors
-
-**Difficulty:** 4
-
-**Example 1**
-
-Refinishing is the restoration of a protective finish after bonding work.
-
-重新表面處理是在接合作業後恢復保護性表面處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
-
-**Example 2**
-
-Refinishing is completed soon after the original coating is removed.
-
-移除原塗層後會儘快完成重新表面處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
-
-## 528. thin paint
-
-**Pronunciation:** /θɪn peɪnt/
-
-**Chinese meaning:** 薄漆層
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates the thin paint before preparing the bond surface.
-
-技術人員在處理接合表面前會評估薄漆層。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
-
-**Example 2**
-
-The engineering team reviews "thin paint" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「薄漆層」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
-
-## 529. treated like
-
-**Pronunciation:** /ˈtriːtɪd laɪk/
-
-**Chinese meaning:** 被視同；像……一樣處理
-
-**Category:** Materials & Corrosion
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Faying surfaces of bond straps should be treated like other faying surfaces.
-
-搭接帶 的接合面應像其他接合面一樣處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
-
-**Example 2**
-
-Graphite-based composites should be treated like dissimilar metal couples.
-
-石墨基複合材料應像異種金屬組合一樣處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
-
-## 530. enclosure shielding integrity
-
-**Pronunciation:** /ɪnˈkloʊʒər ˈʃiːldɪŋ ɪnˈteɡrəti/
-
-**Chinese meaning:** 機箱屏蔽完整性
-
-**Category:** Special Bonding
-
-**Difficulty:** 5
-
-**Example 1**
-
-Enclosure shielding integrity is maintained across seams and access covers.
-
-機箱屏蔽完整性會在接縫與檢修蓋處維持。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
-
-**Example 2**
-
-Good enclosure shielding integrity is dependent on low-impedance joints.
-
-良好的機箱屏蔽完整性取決於低阻抗接點。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
-
-## 531. enclosure seam
-
-**Pronunciation:** /ɪnˈkloʊʒər sim/
-
-**Chinese meaning:** 機箱接縫
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the enclosure seam.
-
-機箱設計會考量機箱接縫。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
-
-**Example 2**
-
-The integration team checks the enclosure seam during assembly.
-
-整合團隊在組裝期間會檢查機箱接縫。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
-
-## 532. moisture
-
-**Pronunciation:** /ˈmɔɪstʃər/
-
-**Chinese meaning:** 濕氣；水分
-
-**Category:** Materials & Surface
-
-**Difficulty:** 2
-
-**Example 1**
-
-Moisture can accelerate corrosion at the joint.
-
-濕氣會加速接點腐蝕。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.2 CORROSION CONTROL，p. 46
-
-**Example 2**
-
-Seal the joint to keep moisture out.
-
-密封接點以防止濕氣進入。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 533. gasket
-
-**Pronunciation:** /ˈɡæskɪt/
-
-**Chinese meaning:** 墊片；密封墊
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-A conductive gasket can improve seam performance.
-
-導電墊片可改善接縫性能。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The gasket must be compressed within the specified range.
-
-墊片必須壓縮在規定範圍內。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 534. compression set
-
-**Pronunciation:** /kəmˈpreʃən set/
-
-**Chinese meaning:** 壓縮永久變形
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 4
-
-**Example 1**
-
-Compression set affects whether a gasket can be reused.
-
-壓縮永久變形會影響墊片是否可重複使用。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-Low compression set is important for removable covers.
-
-低壓縮永久變形對可拆蓋板很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 535. conductive gasket
-
-**Pronunciation:** /kənˈdʌktɪv ˈɡæskɪt/
-
-**Chinese meaning:** 導電墊片
-
-**Category:** Special Bonding
-
-**Difficulty:** 4
-
-**Example 1**
-
-A conductive gasket is used to bridge irregularities along an enclosure seam.
-
-導電墊片用於跨接機箱接縫的不平整處。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-A conductive gasket is selected for compression and shielding effectiveness.
-
-導電墊片會依壓縮特性與屏蔽效能選用。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 536. resilient conductive gasket
-
-**Pronunciation:** /rɪˈzɪljənt kənˈdəktɪv ˈgæskət/
-
-**Chinese meaning:** 彈性導電墊片
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the resilient conductive gasket.
-
-機箱設計會考量彈性導電墊片。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The integration team checks the resilient conductive gasket during assembly.
-
-整合團隊在組裝期間會檢查彈性導電墊片。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 537. threat frequency
-
-**Pronunciation:** /θrɛt ˈfrikwənsi/
-
-**Chinese meaning:** 威脅頻率
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the threat frequency.
-
-機箱設計會考量威脅頻率。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The integration team checks the threat frequency during assembly.
-
-整合團隊在組裝期間會檢查威脅頻率。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 538. emission frequency
-
-**Pronunciation:** /ɪˈmɪʃən ˈfrikwənsi/
-
-**Chinese meaning:** 發射頻率
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the emission frequency.
-
-機箱設計會考量發射頻率。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The integration team checks the emission frequency during assembly.
-
-整合團隊在組裝期間會檢查發射頻率。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 539. environmental seal
-
-**Pronunciation:** /ɪnˌvaɪrənˈmɛnəl sil/
-
-**Chinese meaning:** 環境密封
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the environmental seal.
-
-機箱設計會考量環境密封。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The integration team checks the environmental seal during assembly.
-
-整合團隊在組裝期間會檢查環境密封。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 540. compression-deflection capability
-
-**Pronunciation:** /kəmˈprɛʃən dɪˈflɛkʃən ˌkeɪpəˈbɪləti/
-
-**Chinese meaning:** 壓縮變形能力
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the compression-deflection capability.
-
-機箱設計會考量壓縮變形能力。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The integration team checks the compression-deflection capability during assembly.
-
-整合團隊在組裝期間會檢查壓縮變形能力。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 541. knitted wire mesh gasket
-
-**Pronunciation:** /ˈnɪtɪd waɪər mɛʃ ˈgæskət/
-
-**Chinese meaning:** 針織金屬網墊片
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the knitted wire mesh gasket.
-
-機箱設計會考量針織金屬網墊片。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The integration team checks the knitted wire mesh gasket during assembly.
-
-整合團隊在組裝期間會檢查針織金屬網墊片。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 542. elastomeric gasket
-
-**Pronunciation:** /ɪˌlæstəˈmɛrɪk ˈgæskət/
-
-**Chinese meaning:** 彈性體墊片
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the elastomeric gasket.
-
-機箱設計會考量彈性體墊片。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The integration team checks the elastomeric gasket during assembly.
-
-整合團隊在組裝期間會檢查彈性體墊片。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 543. removable cover plate
-
-**Pronunciation:** /rɪˈmuvəbəl ˈkəvər pleɪt/
-
-**Chinese meaning:** 可拆式蓋板
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the removable cover plate.
-
-機箱設計會考量可拆式蓋板。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-**Example 2**
-
-The integration team checks the removable cover plate during assembly.
-
-整合團隊在組裝期間會檢查可拆式蓋板。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
-
-## 544. mounting surface
-
-**Pronunciation:** /ˈmaʊntɪŋ ˈsɜːrfɪs/
-
-**Chinese meaning:** 安裝面
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-The mounting surface should be prepared before the connector is installed.
-
-接頭安裝前，安裝面應先完成表面準備。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
-
-**Example 2**
-
-A painted mounting surface may isolate the chassis.
-
-有塗裝的安裝面可能會使機殼電氣隔離。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
-
-## 545. connector shell
-
-**Pronunciation:** /kəˈnɛktər ʃɛl/
-
-**Chinese meaning:** 連接器外殼
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the connector shell.
-
-機箱設計會考量連接器外殼。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
-
-**Example 2**
-
-The integration team checks the connector shell during assembly.
-
-整合團隊在組裝期間會檢查連接器外殼。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
-
-## 546. connector backshell
-
-**Pronunciation:** /kəˈnektər ˈbækʃel/
-
-**Chinese meaning:** 連接器後殼
-
-**Category:** Special Bonding
-
-**Difficulty:** 4
-
-**Example 1**
-
-A connector backshell is bonded to the metal enclosure.
-
-連接器後殼會與金屬機箱接合。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
-
-**Example 2**
-
-The connector backshell is important for a complete cable-shield termination.
-
-連接器後殼對完整的纜線屏蔽終端很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
-
-## 547. cable shield termination
-
-**Pronunciation:** /ˈkeɪbəl ʃiːld ˌtɜːrmɪˈneɪʃən/
-
-**Chinese meaning:** 纜線屏蔽終端
-
-**Category:** Special Bonding
-
-**Difficulty:** 5
-
-**Example 1**
-
-A cable shield termination is connected to a low-impedance enclosure surface.
-
-纜線屏蔽終端會連接至低阻抗機箱表面。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
-
-**Example 2**
-
-A complete cable shield termination is necessary for effective shielding.
-
-完整的纜線屏蔽終端對有效屏蔽是必要的。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
-
-## 548. connector flange
-
-**Pronunciation:** /kəˈnɛktər flænʤ/
-
-**Chinese meaning:** 連接器法蘭
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the connector flange.
-
-機箱設計會考量連接器法蘭。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
-
-**Example 2**
-
-The integration team checks the connector flange during assembly.
-
-整合團隊在組裝期間會檢查連接器法蘭。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
-
-## 549. fluid flow
-
-**Pronunciation:** /fluɪd floʊ/
-
-**Chinese meaning:** 流體流動
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the fluid flow.
-
-機箱設計會考量流體流動。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
-
-**Example 2**
-
-The integration team checks the fluid flow during assembly.
-
-整合團隊在組裝期間會檢查流體流動。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
-
-## 550. nonconductive fluid
-
-**Pronunciation:** /ˌnɑːnkənˈdʌktɪv fluɪd/
-
-**Chinese meaning:** 非導電流體
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the nonconductive fluid.
-
-機箱設計會考量非導電流體。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
-
-**Example 2**
-
-The integration team checks the nonconductive fluid during assembly.
-
-整合團隊在組裝期間會檢查非導電流體。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
-
-## 551. conductive pipe
-
-**Pronunciation:** /kənˈdəktɪv paɪp/
-
-**Chinese meaning:** 導電管路
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the conductive pipe.
-
-機箱設計會考量導電管路。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
-
-**Example 2**
-
-The integration team checks the conductive pipe during assembly.
-
-整合團隊在組裝期間會檢查導電管路。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
-
-## 552. volume resistivity
-
-**Pronunciation:** /ˈvɑːljuːm rɪˌzɪstɪˈvɪti/
-
-**Chinese meaning:** 體積電阻率
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-Volume resistivity determines whether a material can dissipate charge.
-
-體積電阻率決定材料是否能釋放電荷。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.1 AREAS TO BE BONDED AND CLASSIFICATION，p. 45
-
-**Example 2**
-
-Nonmetallic tubing may need a volume resistivity limit.
-
-非金屬管路可能需要體積電阻率限制。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 34
-
-## 553. nonmetallic tubing
-
-**Pronunciation:** /ˌnɑːnməˈtælɪk ˈtubɪŋ/
-
-**Chinese meaning:** 非金屬管路
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the nonmetallic tubing.
-
-機箱設計會考量非金屬管路。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 34
-
-**Example 2**
-
-The integration team checks the nonmetallic tubing during assembly.
-
-整合團隊在組裝期間會檢查非金屬管路。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 34
-
-## 554. bonding clamp
-
-**Pronunciation:** /ˈbɑːndɪŋ klæmp/
-
-**Chinese meaning:** 接合夾具
-
-**Category:** Special Bonding
-
-**Difficulty:** 3
-
-**Example 1**
-
-A bonding clamp is installed without damaging the conduit or hose.
-
-接合夾具安裝時不得損傷導管或軟管。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 34
-
-**Example 2**
-
-A bonding clamp is attached to a clean metal contact area.
-
-接合夾具會安裝在清潔的金屬接觸區域。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 34
-
-## 555. plain bonding clamp
-
-**Pronunciation:** /pleɪn ˈbɑndɪŋ klæmp/
-
-**Chinese meaning:** 無襯墊接合夾具
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the plain bonding clamp.
-
-機箱設計會考量無襯墊接合夾具。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
-
-**Example 2**
-
-The integration team checks the plain bonding clamp during assembly.
-
-整合團隊在組裝期間會檢查無襯墊接合夾具。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
-
-## 556. cushion clamp
-
-**Pronunciation:** /ˈkʊʃən klæmp/
-
-**Chinese meaning:** 緩衝夾具
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the cushion clamp.
-
-機箱設計會考量緩衝夾具。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
-
-**Example 2**
-
-The integration team checks the cushion clamp during assembly.
-
-整合團隊在組裝期間會檢查緩衝夾具。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
-
-## 557. rotating joint
-
-**Pronunciation:** /ˈroʊteɪtɪŋ dʒɔɪnt/
-
-**Chinese meaning:** 旋轉接頭
-
-**Category:** Special Bonding
-
-**Difficulty:** 4
-
-**Example 1**
-
-A rotating joint is bonded to prevent the accumulation of static charge.
-
-旋轉接頭會進行接合，以防止靜電荷累積。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
-
-**Example 2**
-
-A rotating joint is commonly bonded with a slip ring and brush assembly.
-
-旋轉接頭通常使用滑環與電刷組件進行接合。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
-
-## 558. slip ring
-
-**Pronunciation:** /ˈslɪp rɪŋ/
-
-**Chinese meaning:** 滑環
-
-**Category:** Special Bonding
-
-**Difficulty:** 3
-
-**Example 1**
-
-A slip ring is a conductive device used on rotating machinery.
-
-滑環是用於旋轉機械的導電裝置。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
-
-**Example 2**
-
-A slip ring is paired with a brush to provide a bonding path.
-
-滑環會搭配電刷形成接合路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
-
-## 559. phosphor-bronze finger
-
-**Pronunciation:** /ˈfɑsˌfɔr brɑnz ˈfɪŋgər/
-
-**Chinese meaning:** 磷青銅接觸片
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the phosphor-bronze finger.
-
-機箱設計會考量磷青銅接觸片。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
-
-**Example 2**
-
-The integration team checks the phosphor-bronze finger during assembly.
-
-整合團隊在組裝期間會檢查磷青銅接觸片。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
-
-## 560. shock mount
-
-**Pronunciation:** /ˈʃɑːk maʊnt/
-
-**Chinese meaning:** 隔振座；減震座
-
-**Category:** Special Bonding
-
-**Difficulty:** 3
-
-**Example 1**
-
-A shock mount is a support device that isolates vibration and motion.
-
-隔振座是隔離振動與位移的支撐裝置。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.6 SHOCK MOUNTS，p. 35
-
-**Example 2**
-
-A shock mount is bridged by flexible bonding straps when bonding is required.
-
-需要接合時，隔振座會以柔性接合帶跨接。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.6 SHOCK MOUNTS，p. 35
-
-## 561. piano hinge
-
-**Pronunciation:** /piˈænoʊ hɪndʒ/
-
-**Chinese meaning:** 長鉸鏈；鋼琴鉸鏈
-
-**Category:** Special Bonding
-
-**Difficulty:** 4
-
-**Example 1**
-
-A piano hinge is not a reliable bonding path when lubricant is present.
-
-有潤滑劑時，長鉸鏈不是可靠的接合路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 36
-
-**Example 2**
-
-A flexible strap across a piano hinge is an alternate electrical path.
-
-跨接長鉸鏈的柔性接合帶是替代電氣路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 36
-
-## 562. electrical
-
-**Pronunciation:** /ɪˈlektrɪkəl/
-
-**Chinese meaning:** 電氣的；電的
-
-**Category:** Electrical Engineering
-
-**Difficulty:** Basic
-
-**Example 1**
-
-Electrical equipment must be bonded to structure.
-
-電氣設備必須 搭接 到結構。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
-
-**Example 2**
-
-The electrical path should not depend on paint or adhesive.
-
-電氣路徑不應依賴油漆或膠材。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.2 Precipitation static (P-static)，p. 121
-
-## 563. alternate electrical path
-
-**Pronunciation:** /ˈɔltərˌneɪt ɪˈlɛktrɪkəl pæθ/
-
-**Chinese meaning:** 替代電氣路徑
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the alternate electrical path.
-
-機箱設計會考量替代電氣路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 37
-
-**Example 2**
-
-The integration team checks the alternate electrical path during assembly.
-
-整合團隊在組裝期間會檢查替代電氣路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 37
-
-## 564. tray-to-tray bond
-
-**Pronunciation:** /treɪ tɪ treɪ bɑnd/
-
-**Chinese meaning:** 托盤間接合
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the tray-to-tray bond.
-
-機箱設計會考量托盤間接合。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
-
-**Example 2**
-
-The integration team checks the tray-to-tray bond during assembly.
-
-整合團隊在組裝期間會檢查托盤間接合。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
-
-## 565. continuous path
-
-**Pronunciation:** /kənˈtɪnjuəs pæθ/
-
-**Chinese meaning:** 連續路徑
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the continuous path.
-
-機箱設計會考量連續路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
-
-**Example 2**
-
-The integration team checks the continuous path during assembly.
-
-整合團隊在組裝期間會檢查連續路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
-
-## 566. graphite epoxy
-
-**Pronunciation:** /ˈgræˌfaɪt ɪˈpɑksi/
-
-**Chinese meaning:** 石墨環氧樹脂
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the graphite epoxy.
-
-機箱設計會考量石墨環氧樹脂。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
-
-**Example 2**
-
-The integration team checks the graphite epoxy during assembly.
-
-整合團隊在組裝期間會檢查石墨環氧樹脂。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
-
-## 567. graphite filament reinforced plastic
-
-**Pronunciation:** /ˈgræˌfaɪt ˈfɪləmənt ˌriɪnˈfɔrst ˈplæstɪk/
-
-**Chinese meaning:** 石墨纖維強化塑膠
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the graphite filament reinforced plastic.
-
-機箱設計會考量石墨纖維強化塑膠。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
-
-**Example 2**
-
-The integration team checks the graphite filament reinforced plastic during assembly.
-
-整合團隊在組裝期間會檢查石墨纖維強化塑膠。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
-
-## 568. short circuit
-
-**Pronunciation:** /ˌʃɔːrt ˈsɜːrkɪt/
-
-**Chinese meaning:** 短路
-
-**Category:** Electrical Safety
-
-**Difficulty:** 3
-
-**Example 1**
-
-A short circuit to the chassis can create a shock hazard.
-
-短路到機殼可能造成觸電危害。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
-
-**Example 2**
-
-The design should prevent a short circuit from entering the composite structure.
-
-設計應避免短路電流進入複材結構。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
-
-## 569. conductivity
-
-**Pronunciation:** /ˌkɑːndʌkˈtɪvəti/
-
-**Chinese meaning:** 導電率；導電性
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Graphite epoxy has much lower conductivity than aluminum.
-
-石墨環氧材料的導電性遠低於鋁。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
-
-**Example 2**
-
-Additional metal paths can improve overall conductivity.
-
-額外金屬路徑可改善整體導電性。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.2 Bond Implementation，p. 38
-
-## 570. conductive adhesive
-
-**Pronunciation:** /kənˈdəktɪv əˈdhisɪv/
-
-**Chinese meaning:** 導電膠黏劑
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the conductive adhesive.
-
-機箱設計會考量導電膠黏劑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.2 BOND IMPLEMENTATION，p. 38
-
-**Example 2**
-
-The integration team checks the conductive adhesive during assembly.
-
-整合團隊在組裝期間會檢查導電膠黏劑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.2 BOND IMPLEMENTATION，p. 38
-
-## 571. weakens
-
-**Pronunciation:** /ˈwiːkənz/
-
-**Chinese meaning:** 削弱；使變弱
-
-**Category:** Lightning & Damage Effects
-
-**Difficulty:** Intermediate
-
-**Example 1**
-
-Lightning current weakens a fastener when excessive heat develops at the connection.
-
-當連接處產生過多熱量時，雷擊電流會削弱緊固件。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.3 Galvanic Corrosion of Dissimilar Materials，p. 27
-
-**Example 2**
-
-Corrosion weakens the bond and increases electrical resistance.
-
-腐蝕會削弱 搭接 並增加電阻。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.3 Galvanic Corrosion of Dissimilar Materials，p. 27
-
-## 572. lightning strike zone
-
-**Pronunciation:** /ˈlaɪtnɪŋ straɪk zoʊn/
-
-**Chinese meaning:** 雷擊區域
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the lightning strike zone.
-
-機箱設計會考量雷擊區域。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
-
-**Example 2**
-
-The integration team checks the lightning strike zone during assembly.
-
-整合團隊在組裝期間會檢查雷擊區域。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
-
-## 573. metallic pathway
-
-**Pronunciation:** /məˈtælɪk ˈpæθˌweɪ/
-
-**Chinese meaning:** 金屬導電路徑
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the metallic pathway.
-
-機箱設計會考量金屬導電路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
-
-**Example 2**
-
-The integration team checks the metallic pathway during assembly.
-
-整合團隊在組裝期間會檢查金屬導電路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
-
-## 574. delamination
-
-**Pronunciation:** /diːˌlæməˈneɪʃən/
-
-**Chinese meaning:** 分層；剝離
-
-**Category:** Materials & Surface
-
-**Difficulty:** 4
-
-**Example 1**
-
-High current at a fastener can cause local heating and delamination.
-
-緊固件處的高電流可能造成局部發熱與分層。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.3 Lightning and Fault Currents，p. 38
-
-**Example 2**
-
-Composite delamination is a serious structural concern.
-
-複材分層是嚴重的結構問題。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.3 Lightning and Fault Currents，p. 38
-
-## 575. conductive metal strip
-
-**Pronunciation:** /kənˈdəktɪv ˈmɛtəl strɪp/
-
-**Chinese meaning:** 導電金屬帶
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the conductive metal strip.
-
-機箱設計會考量導電金屬帶。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 39
-
-**Example 2**
-
-The integration team checks the conductive metal strip during assembly.
-
-整合團隊在組裝期間會檢查導電金屬帶。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 39
-
-## 576. multilayer insulation
-
-**Pronunciation:** /ˌmʌltiˈleɪər ˌɪnsəˈleɪʃən/
-
-**Chinese meaning:** 多層絕熱材料
-
-**Category:** Special Bonding
-
-**Difficulty:** 5
-
-**Example 1**
-
-Multilayer insulation is a thermal blanket made from several thin layers.
-
-多層絕熱材料是由多層薄膜構成的熱控毯。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 40
-
-**Example 2**
-
-Conductive multilayer insulation is bonded to prevent static-charge buildup.
-
-導電多層絕熱材料會進行接合，以防止靜電荷累積。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 40
-
-## 577. honeycomb panel
-
-**Pronunciation:** /ˈhəniˌkoʊm ˈpænəl/
-
-**Chinese meaning:** 蜂巢板
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the honeycomb panel.
-
-機箱設計會考量蜂巢板。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.11 METAL HONEYCOMB PANELS，p. 40
-
-**Example 2**
-
-The integration team checks the honeycomb panel during assembly.
-
-整合團隊在組裝期間會檢查蜂巢板。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.11 METAL HONEYCOMB PANELS，p. 40
-
-## 578. equipment rack
-
-**Pronunciation:** /ɪˈkwɪpmənt ræk/
-
-**Chinese meaning:** 設備機架；設備架
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-The avionics panel can be treated like a small equipment rack.
-
-航電板可視為小型設備機架。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
-
-**Example 2**
-
-An equipment rack should provide defined mounting and bonding points.
-
-設備機架應提供明確的安裝與接合點。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
-
-## 579. mounting bracket
-
-**Pronunciation:** /ˈmaʊntɪŋ ˈbrækɪt/
-
-**Chinese meaning:** 安裝支架
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 3
-
-**Example 1**
-
-The mounting bracket must have a defined electrical path.
-
-安裝支架必須有明確的電氣路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
-
-**Example 2**
-
-Do not rely on a painted mounting bracket for RF return.
-
-不要依賴有塗裝的安裝支架作為 RF 回流。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
-
-## 580. facility ground
-
-**Pronunciation:** /fəˈsɪlɪti graʊnd/
-
-**Chinese meaning:** 設施接地
-
-**Category:** Special Applications
-
-**Difficulty:** 4
-
-**Example 1**
-
-The enclosure design accounts for the facility ground.
-
-機箱設計會考量設施接地。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 42
-
-**Example 2**
-
-The integration team checks the facility ground during assembly.
-
-整合團隊在組裝期間會檢查設施接地。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 42
-
-## 581. quality record
-
-**Pronunciation:** /ˈkwɑːləti ˈrekərd/
-
-**Chinese meaning:** 品質紀錄
-
-**Category:** Verification
-
-**Difficulty:** 3
-
-**Example 1**
-
-Quality records should include bonding resistance measurements.
-
-品質紀錄應包含接合電阻量測值。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-The quality record supports final acceptance.
-
-品質紀錄可支援最終驗收。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-## 582. verification matrix
-
-**Pronunciation:** /ˌverɪfɪˈkeɪʃən ˈmeɪtrɪks/
-
-**Chinese meaning:** 驗證矩陣
-
-**Category:** Verification
-
-**Difficulty:** 4
-
-**Example 1**
-
-A verification matrix maps each bonding path to a test method.
-
-驗證矩陣會將每條接合路徑對應到測試方法。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
-
-**Example 2**
-
-The avionics ring should have its own verification matrix.
-
-航電環應建立自己的驗證矩陣。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
-
-## 583. bond verification
-
-**Pronunciation:** /bɑːnd ˌverɪfɪˈkeɪʃən/
-
-**Chinese meaning:** 接合驗證
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-Bond verification is the process of confirming that a bond meets its requirements.
-
-接合驗證是確認接合符合要求的流程。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-Bond verification is performed by inspection or resistance measurement.
-
-接合驗證會以檢查或電阻量測執行。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-## 584. milliohm meter
-
-**Pronunciation:** /ˈmɪliˌoʊm ˈmiːtər/
-
-**Chinese meaning:** 毫歐姆計
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-A milliohm meter is used to measure very low electrical resistance.
-
-毫歐姆計用於量測極低的電阻。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-A milliohm meter is connected with separate current and voltage leads.
-
-毫歐姆計會使用分離的電流與電壓導線連接。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-## 585. four-wire method
-
-**Pronunciation:** /ˈfɔːr waɪər ˈmeθəd/
-
-**Chinese meaning:** 四線式量測法
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-A four-wire method is used to reduce lead-resistance error.
-
-四線式量測法用於降低導線電阻造成的誤差。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-The four-wire method is suitable for low-resistance bond measurements.
-
-四線式量測法適合低電阻接合量測。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-## 586. verification requirement
-
-**Pronunciation:** /ˌverɪfɪˈkeɪʃən rɪˈkwaɪərmənt/
-
-**Chinese meaning:** 驗證要求
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-A verification requirement is a defined method for confirming compliance.
-
-驗證要求是確認符合性的明確方法。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-Each verification requirement is linked to the applicable bond class.
-
-每項驗證要求都會連結至適用的接合分類。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-## 587. test data sheet
-
-**Pronunciation:** /test ˈdeɪtə ʃiːt/
-
-**Chinese meaning:** 測試資料表
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 3
-
-**Example 1**
-
-A test data sheet is a record of measured bond values.
-
-測試資料表是接合量測值的紀錄。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-The test data sheet is retained as objective evidence of verification.
-
-測試資料表會保留作為驗證的客觀證據。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-## 588. workmanship
-
-**Pronunciation:** /ˈwɜːrkmənʃɪp/
-
-**Chinese meaning:** 工藝品質；施工品質
-
-**Category:** Manufacturing
-
-**Difficulty:** 3
-
-**Example 1**
-
-Resistance measurement can verify workmanship quality.
-
-電阻量測可驗證施工品質。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-Poor workmanship may create an intermittent connection.
-
-施工品質不良可能造成間歇性連接。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-## 589. workmanship resistance measurement
-
-**Pronunciation:** /ˈwərkmənˌʃɪp rɪˈzɪstəns ˈmɛʒərmənt/
-
-**Chinese meaning:** 工藝電阻量測
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The verification plan includes the workmanship resistance measurement.
-
-驗證計畫會納入工藝電阻量測。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-The engineering team reviews "workmanship resistance measurement" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「工藝電阻量測」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-## 590. mounted equipment
-
-**Pronunciation:** /ˈmaʊnɪd ɪkˈwɪpmənt/
-
-**Chinese meaning:** 已安裝設備
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The verification plan includes the mounted equipment.
-
-驗證計畫會納入已安裝設備。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-**Example 2**
-
-The engineering team reviews "mounted equipment" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「已安裝設備」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-## 591. structural joint
-
-**Pronunciation:** /ˈstrəkʧərəl ʤɔɪnt/
-
-**Chinese meaning:** 結構接頭
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The verification plan includes the structural joint.
-
-驗證計畫會納入結構接頭。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-**Example 2**
-
-The engineering team reviews "structural joint" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「結構接頭」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-## 592. ground strap measurement
-
-**Pronunciation:** /graʊnd stræp ˈmɛʒərmənt/
-
-**Chinese meaning:** 接地帶量測
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The verification plan includes the ground strap measurement.
-
-驗證計畫會納入接地帶量測。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-**Example 2**
-
-The engineering team reviews "ground strap measurement" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「接地帶量測」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-## 593. MLI attach point
-
-**Pronunciation:** /em el aɪ əˈtæʧ pɔɪnt/
-
-**Chinese meaning:** 多層絕熱材固定點
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The verification plan includes the MLI attach point.
-
-驗證計畫會納入多層絕熱材固定點。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-**Example 2**
-
-The engineering team reviews "MLI attach point" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「多層絕熱材固定點」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-## 594. connector body
-
-**Pronunciation:** /kəˈnɛktər ˈbɑdi/
-
-**Chinese meaning:** 連接器本體
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The verification plan includes the connector body.
-
-驗證計畫會納入連接器本體。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-**Example 2**
-
-The engineering team reviews "connector body" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「連接器本體」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-## 595. adjacent metal part
-
-**Pronunciation:** /əˈʤeɪsənt ˈmɛtəl pɑrt/
-
-**Chinese meaning:** 相鄰金屬零件
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The verification plan includes the adjacent metal part.
-
-驗證計畫會納入相鄰金屬零件。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-**Example 2**
-
-The engineering team reviews "adjacent metal part" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「相鄰金屬零件」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
-
-## 596. implementation
-
-**Pronunciation:** /ˌɪmplɪmenˈteɪʃən/
-
-**Chinese meaning:** 實作；落實；執行
-
-**Category:** Requirements & Process
-
-**Difficulty:** 3
-
-**Example 1**
-
-The implementation must be shown on the engineering drawing.
-
-實作方式必須呈現在工程圖面上。
-
-**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 14
-
-**Example 2**
-
-Good implementation makes the design easier to verify.
-
-良好的落實方式會讓設計更容易驗證。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
-
-## 597. surface preparation
-
-**Pronunciation:** /ˈsɜːrfɪs ˌprepəˈreɪʃən/
-
-**Chinese meaning:** 表面準備；表面處理前準備
-
-**Category:** Manufacturing
-
-**Difficulty:** 3
-
-**Example 1**
-
-Surface preparation must be defined before manufacturing.
-
-表面準備必須在製造前定義清楚。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-The drawing should specify the required surface preparation.
-
-圖面應指定所需的表面準備。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
-
-## 598. engineering drawing
-
-**Pronunciation:** /ˌendʒɪˈnɪrɪŋ ˈdrɔːɪŋ/
-
-**Chinese meaning:** 工程圖面
-
-**Category:** Drawing & Documentation
-
-**Difficulty:** 3
-
-**Example 1**
-
-The engineering drawing must identify each bonded area.
-
-工程圖面必須標示每個接合區域。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-Manufacturing follows the notes on the engineering drawing.
-
-製造單位依照工程圖面上的註記執行。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 599. fabrication drawing
-
-**Pronunciation:** /ˌfæbrɪˈkeɪʃən ˈdrɔːɪŋ/
-
-**Chinese meaning:** 製造圖
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 3
-
-**Example 1**
-
-A fabrication drawing is used to communicate bonding details for a part.
-
-製造圖用於傳達零件的接合細節。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-A fabrication drawing is prepared with the required materials and finishes.
-
-製造圖會標示所需材料與表面處理。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 600. assembly drawing
-
-**Pronunciation:** /əˈsembli ˈdrɔːɪŋ/
-
-**Chinese meaning:** 組裝圖
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 3
-
-**Example 1**
-
-An assembly drawing is used to show bonding between joined parts.
-
-組裝圖用於顯示相接零件之間的接合。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-An assembly drawing is prepared with local or flag notes where necessary.
-
-必要時，組裝圖會加入局部註記或旗標註記。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 601. bonding symbol
-
-**Pronunciation:** /ˈbɑːndɪŋ ˈsɪmbəl/
-
-**Chinese meaning:** 接合符號
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 3
-
-**Example 1**
-
-A bonding symbol is used to identify a required bonding location.
-
-接合符號用於識別必要的接合位置。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-A bonding symbol is placed near the applicable drawing note.
-
-接合符號會放在適用的圖面註記附近。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 602. production inspection
-
-**Pronunciation:** /prəˈdʌkʃən ɪnˈspekʃən/
-
-**Chinese meaning:** 生產檢驗
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-Production inspection is used to confirm that bonding details are correctly built.
-
-生產檢驗用於確認接合細節已正確製作。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-A clear drawing note is important for repeatable production inspection.
-
-清楚的圖面註記對可重複的生產檢驗很重要。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 603. area to be bonded
-
-**Pronunciation:** /ˈɛriə tɪ bi ˈbɑndɪd/
-
-**Chinese meaning:** 待接合區域
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the area to be bonded before releasing the drawing.
-
-圖面發行前，審查人員會檢查待接合區域。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-The engineering team reviews "area to be bonded" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「待接合區域」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 604. class of bond
-
-**Pronunciation:** /klæs əv bɑnd/
-
-**Chinese meaning:** 接合等級
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the class of bond before releasing the drawing.
-
-圖面發行前，審查人員會檢查接合等級。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-The engineering team reviews "class of bond" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「接合等級」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 605. strap dimension
-
-**Pronunciation:** /stræp dɪˈmɛnʃən/
-
-**Chinese meaning:** 接合帶尺寸
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the strap dimension before releasing the drawing.
-
-圖面發行前，審查人員會檢查接合帶尺寸。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-The engineering team reviews "strap dimension" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「接合帶尺寸」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 606. strap location
-
-**Pronunciation:** /stræp loʊˈkeɪʃən/
-
-**Chinese meaning:** 接合帶位置
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the strap location before releasing the drawing.
-
-圖面發行前，審查人員會檢查接合帶位置。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-The engineering team reviews "strap location" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「接合帶位置」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 607. fastener torque
-
-**Pronunciation:** /ˈfæsənər tɔrk/
-
-**Chinese meaning:** 緊固件扭矩
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the fastener torque before releasing the drawing.
-
-圖面發行前，審查人員會檢查緊固件扭矩。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-The engineering team reviews "fastener torque" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「緊固件扭矩」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 608. critical bond path
-
-**Pronunciation:** /ˈkrɪtɪkəl bɑnd pæθ/
-
-**Chinese meaning:** 關鍵接合路徑
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the critical bond path before releasing the drawing.
-
-圖面發行前，審查人員會檢查關鍵接合路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-The engineering team reviews "critical bond path" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「關鍵接合路徑」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 609. drawing release
-
-**Pronunciation:** /drɔɪŋ riˈlis/
-
-**Chinese meaning:** 圖面發行
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The drawing release follows approval of the bonding details.
-
-圖面發行會在接合細節獲核准後進行。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-**Example 2**
-
-The engineering team reviews "drawing release" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「圖面發行」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
-
-## 610. bonding note
-
-**Pronunciation:** /ˈbɑːndɪŋ noʊt/
-
-**Chinese meaning:** 接合註記
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 3
-
-**Example 1**
-
-A bonding note is a drawing instruction for preparing or verifying a bond.
-
-接合註記是用於處理或驗證接合的圖面指示。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 44
-
-**Example 2**
-
-A bonding note is placed where manufacturing personnel can apply it correctly.
-
-接合註記會放在製造人員能正確執行的位置。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 44
-
-## 611. title block
-
-**Pronunciation:** /ˈtaɪtəl blɑk/
-
-**Chinese meaning:** 圖框標題欄
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the title block before releasing the drawing.
-
-圖面發行前，審查人員會檢查圖框標題欄。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
-
-**Example 2**
-
-The engineering team reviews "title block" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「圖框標題欄」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
-
-## 612. drawing leader
-
-**Pronunciation:** /drɔɪŋ ˈlidər/
-
-**Chinese meaning:** 圖面引線
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the drawing leader before releasing the drawing.
-
-圖面發行前，審查人員會檢查圖面引線。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
-
-**Example 2**
-
-The engineering team reviews "drawing leader" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「圖面引線」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
-
-## 613. surface finish callout
-
-**Pronunciation:** /ˈsərfəs ˈfɪnɪʃ ˈkɔːlaʊt/
-
-**Chinese meaning:** 表面處理註記
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the surface finish callout before releasing the drawing.
-
-圖面發行前，審查人員會檢查表面處理註記。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
-
-**Example 2**
-
-The engineering team reviews "surface finish callout" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「表面處理註記」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
-
-## 614. drawing note
-
-**Pronunciation:** /ˈdrɔːɪŋ noʊt/
-
-**Chinese meaning:** 圖面註記
-
-**Category:** Drawing & Documentation
-
-**Difficulty:** 3
-
-**Example 1**
-
-A drawing note should specify cleaning and resistance requirements.
-
-圖面註記應指定清潔與電阻要求。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
-
-**Example 2**
-
-Use a local drawing note for a special bonding location.
-
-對特殊接合位置使用局部圖面註記。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.2 LOCAL AND FLAG NOTES，p. 45
-
-## 615. general note
-
-**Pronunciation:** /ˈdʒenrəl noʊt/
-
-**Chinese meaning:** 一般註記
-
-**Category:** Drawing & Documentation
-
-**Difficulty:** 2
-
-**Example 1**
-
-A general note applies to the entire drawing.
-
-一般註記適用於整張圖面。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
-
-**Example 2**
-
-The general note can define the default cleaning requirement.
-
-一般註記可定義預設清潔要求。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
-
-## 616. flag note
-
-**Pronunciation:** /flæɡ noʊt/
-
-**Chinese meaning:** 旗標註記；符號註記
-
-**Category:** Drawing & Documentation
-
-**Difficulty:** 3
-
-**Example 1**
-
-A flag note can be reused at multiple drawing locations.
-
-旗標註記可重複用於圖面多個位置。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.2 LOCAL AND FLAG NOTES，p. 45
-
-**Example 2**
-
-The flag note identifies surfaces that require preparation.
-
-旗標註記可標示需要表面準備的位置。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
-
-## 617. faying surface
-
-**Pronunciation:** /ˈfeɪɪŋ ˈsɜːrfɪs/
-
-**Chinese meaning:** 接合面；貼合面
-
-**Category:** Mechanical Integration
-
-**Difficulty:** 4
-
-**Example 1**
-
-The faying surface must be cleaned before assembly.
-
-接合面在組裝前必須清潔。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
-
-**Example 2**
-
-Paint on the faying surface will degrade the electrical connection.
-
-接合面上的油漆會降低電氣連接品質。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 Aluminum to Aluminum Faying Surfaces，p. 47
-
-## 618. anodize
-
-**Pronunciation:** /ˈænədaɪz/
-
-**Chinese meaning:** 陽極處理；陽極氧化
-
-**Category:** Materials & Surface
-
-**Difficulty:** 3
-
-**Example 1**
-
-Anodize is usually nonconductive and must be removed from bonding areas.
-
-陽極處理通常不導電，必須從接合區域移除。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
-
-**Example 2**
-
-The drawing should mask the contact area before anodize.
-
-圖面應要求在陽極處理前遮蔽接觸區域。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
-
-## 619. work instruction
-
-**Pronunciation:** /wɜːrk ɪnˈstrʌkʃən/
-
-**Chinese meaning:** 作業指導書；工作指令
-
-**Category:** Manufacturing
-
-**Difficulty:** 3
-
-**Example 1**
-
-The work instruction should describe how to prepare the surface.
-
-作業指導書應說明如何進行表面準備。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，7 Mobile ship/ground defense 1000，p. 92
-
-**Example 2**
-
-Do not leave critical bonding steps only in the presentation.
-
-不要只把關鍵接合步驟留在簡報中。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，7 Mobile ship/ground defense 1000，p. 92
-
-## 620. local note
-
-**Pronunciation:** /ˈloʊkəl noʊt/
-
-**Chinese meaning:** 局部註記
-
-**Category:** Drawing & Documentation
-
-**Difficulty:** 2
-
-**Example 1**
-
-A local note applies only to a specific location.
-
-局部註記只適用於特定位置。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
-
-**Example 2**
-
-Use a local note when one joint has a different resistance limit.
-
-當某個接點有不同電阻限制時，使用局部註記。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
-
-## 621. electrically conductive surface
-
-**Pronunciation:** /ɪˈlɛktrɪkəli kənˈdəktɪv ˈsərfəs/
-
-**Chinese meaning:** 導電表面
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the electrically conductive surface before releasing the drawing.
-
-圖面發行前，審查人員會檢查導電表面。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
-
-**Example 2**
-
-The engineering team reviews "electrically conductive surface" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「導電表面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
-
-## 622. masking requirement
-
-**Pronunciation:** /ˈmæskɪŋ rɪkˈwaɪrmənt/
-
-**Chinese meaning:** 遮蔽要求
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the masking requirement before releasing the drawing.
-
-圖面發行前，審查人員會檢查遮蔽要求。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
-
-**Example 2**
-
-The engineering team reviews "masking requirement" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「遮蔽要求」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
-
-## 623. chemical film treatment
-
-**Pronunciation:** /ˈkɛmɪkəl fɪlm ˈtritmənt/
-
-**Chinese meaning:** 化學膜處理
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the chemical film treatment before releasing the drawing.
-
-圖面發行前，審查人員會檢查化學膜處理。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
-
-**Example 2**
-
-The engineering team reviews "chemical film treatment" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「化學膜處理」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
-
-## 624. electroless nickel plate
-
-**Pronunciation:** /ɪˈlɛktrələs ˈnɪkəl pleɪt/
-
-**Chinese meaning:** 化學鎳鍍層
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the electroless nickel plate before releasing the drawing.
-
-圖面發行前，審查人員會檢查化學鎳鍍層。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.3.2 ALUMINUM TO STAINLESS STEEL TITANIUM OR INCONEL，p. 48
-
-**Example 2**
-
-The engineering team reviews "electroless nickel plate" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「化學鎳鍍層」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.2 ALUMINUM TO STAINLESS STEEL TITANIUM OR INCONEL，p. 48
-
-## 625. free iron contamination
-
-**Pronunciation:** /fri aɪərn kənˌtæməˈneɪʃən/
-
-**Chinese meaning:** 游離鐵污染
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the free iron contamination before releasing the drawing.
-
-圖面發行前，審查人員會檢查游離鐵污染。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.3.3 STAINLESS STEEL INTERFACES，p. 48
-
-**Example 2**
-
-The engineering team reviews "free iron contamination" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「游離鐵污染」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.3 STAINLESS STEEL INTERFACES，p. 48
-
-## 626. corrosion inhibiting compound
-
-**Pronunciation:** /kərˈoʊʒən ˌɪnˈhɪbətɪŋ ˈkɑmpaʊnd/
-
-**Chinese meaning:** 防蝕保護劑
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the corrosion inhibiting compound before releasing the drawing.
-
-圖面發行前，審查人員會檢查防蝕保護劑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
-
-**Example 2**
-
-The engineering team reviews "corrosion inhibiting compound" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「防蝕保護劑」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
-
-## 627. strippable plastic coating
-
-**Pronunciation:** /ˈstrɪpəbəl ˈplæstɪk ˈkoʊtɪŋ/
-
-**Chinese meaning:** 可剝式塑膠塗層
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the strippable plastic coating before releasing the drawing.
-
-圖面發行前，審查人員會檢查可剝式塑膠塗層。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
-
-**Example 2**
-
-The engineering team reviews "strippable plastic coating" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「可剝式塑膠塗層」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
-
-## 628. exposed surface
-
-**Pronunciation:** /ɪkˈspoʊzd ˈsərfəs/
-
-**Chinese meaning:** 外露表面
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the exposed surface before releasing the drawing.
-
-圖面發行前，審查人員會檢查外露表面。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
-
-**Example 2**
-
-The engineering team reviews "exposed surface" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「外露表面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
-
-## 629. oxidation prevention
-
-**Pronunciation:** /ˌɑksəˈdeɪʃən priˈvɛnʃən/
-
-**Chinese meaning:** 防止氧化
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the oxidation prevention before releasing the drawing.
-
-圖面發行前，審查人員會檢查防止氧化。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
-
-**Example 2**
-
-The engineering team reviews "oxidation prevention" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「防止氧化」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
-
-## 630. connector panel drawing
-
-**Pronunciation:** /kəˈnɛktər ˈpænəl drɔɪŋ/
-
-**Chinese meaning:** 連接器面板圖
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the connector panel drawing before releasing the drawing.
-
-圖面發行前，審查人員會檢查連接器面板圖。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
-
-**Example 2**
-
-The engineering team reviews "connector panel drawing" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「連接器面板圖」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
-
-## 631. equipment installation drawing
-
-**Pronunciation:** /ɪkˈwɪpmənt ˌɪnstəˈleɪʃən drɔɪŋ/
-
-**Chinese meaning:** 設備安裝圖
-
-**Category:** Verification & Drawings
-
-**Difficulty:** 4
-
-**Example 1**
-
-The reviewer checks the equipment installation drawing before releasing the drawing.
-
-圖面發行前，審查人員會檢查設備安裝圖。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
-
-**Example 2**
-
-The engineering team reviews "equipment installation drawing" before releasing the drawing.
-
-工程團隊會在圖面發行前審查「設備安裝圖」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
-
-## 632. bonding checklist
-
-**Pronunciation:** /ˈbɑːndɪŋ ˈtʃeklɪst/
-
-**Chinese meaning:** 電氣接合檢查表
-
-**Category:** Design Review
-
-**Difficulty:** 3
-
-**Example 1**
-
-A bonding checklist is used to review the design before release.
-
-電氣接合檢查表用於設計發布前的審查。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The bonding checklist is organized by design and verification topics.
-
-電氣接合檢查表會依設計與驗證主題編排。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 633. inspection access
-
-**Pronunciation:** /ɪnˈspekʃən ˈækses/
-
-**Chinese meaning:** 檢查可達性
-
-**Category:** Design Review
-
-**Difficulty:** 4
-
-**Example 1**
-
-Inspection access is necessary for examining a completed bond.
-
-檢查可達性對檢視完成的接合是必要的。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-Adequate inspection access is considered during mechanical layout.
-
-機構配置時會考量足夠的檢查可達性。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 634. installation sequence
-
-**Pronunciation:** /ˌɪnstəˈleɪʃən ˈsiːkwəns/
-
-**Chinese meaning:** 安裝順序
-
-**Category:** Design Review
-
-**Difficulty:** 4
-
-**Example 1**
-
-An installation sequence is planned so bonding surfaces remain clean.
-
-安裝順序會經過規劃，使接合面保持清潔。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The installation sequence is included in the work instructions when needed.
-
-必要時，安裝順序會納入工作指示。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 635. environmental exposure
-
-**Pronunciation:** /ɪnˌvaɪrənˈmentəl ɪkˈspoʊʒər/
-
-**Chinese meaning:** 環境暴露
-
-**Category:** Design Review
-
-**Difficulty:** 4
-
-**Example 1**
-
-Environmental exposure is considered when selecting corrosion protection.
-
-選擇防蝕措施時會考量環境暴露。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-Expected environmental exposure is reviewed for each bonding location.
-
-每個接合位置都會審查預期的環境暴露。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 636. checklist item
-
-**Pronunciation:** /ˈtʃeklɪst ˈaɪtəm/
-
-**Chinese meaning:** 檢查表項目
-
-**Category:** Design Review
-
-**Difficulty:** 3
-
-**Example 1**
-
-A checklist item is a single design or verification question that requires review.
-
-檢查表項目是需要審查的單一設計或驗證問題。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-Each checklist item is closed before the bonding design is released.
-
-接合設計發布前，每個檢查表項目都會完成確認。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 637. designated bond area
-
-**Pronunciation:** /ˈdɛzɪgˌneɪtɪd bɑnd ˈɛriə/
-
-**Chinese meaning:** 指定接合區域
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "designated bond area" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「指定接合區域」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "designated bond area" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「指定接合區域」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 638. clean mating surface
-
-**Pronunciation:** /klin ˈmeɪtɪŋ ˈsərfəs/
-
-**Chinese meaning:** 清潔的配合面
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "clean mating surface" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「清潔的配合面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "clean mating surface" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「清潔的配合面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 639. oil-free surface
-
-**Pronunciation:** /ɔɪl fri ˈsərfəs/
-
-**Chinese meaning:** 無油表面
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "oil-free surface" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「無油表面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "oil-free surface" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「無油表面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 640. oxide-free surface
-
-**Pronunciation:** /ˈɑkˌsaɪd fri ˈsərfəs/
-
-**Chinese meaning:** 無氧化物表面
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "oxide-free surface" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「無氧化物表面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "oxide-free surface" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「無氧化物表面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 641. corrosive agent
-
-**Pronunciation:** /kərˈoʊsɪv ˈeɪʤənt/
-
-**Chinese meaning:** 腐蝕性介質
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "corrosive agent" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「腐蝕性介質」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "corrosive agent" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「腐蝕性介質」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 642. electrolytic path
-
-**Pronunciation:** /ˌɪˌlɛktrəˈlɪtɪk pæθ/
-
-**Chinese meaning:** 電解路徑
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "electrolytic path" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「電解路徑」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "electrolytic path" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「電解路徑」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 643. solid contaminant
-
-**Pronunciation:** /ˈsɑləd kənˈtæmənənt/
-
-**Chinese meaning:** 固體污染物
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "solid contaminant" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「固體污染物」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "solid contaminant" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「固體污染物」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 644. low-resistance interface
-
-**Pronunciation:** /loʊ rɪˈzɪstəns ˈɪnərˌfeɪs/
-
-**Chinese meaning:** 低電阻介面
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "low-resistance interface" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「低電阻介面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "low-resistance interface" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「低電阻介面」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 645. finish restoration
-
-**Pronunciation:** /ˈfɪnɪʃ ˌrɛstərˈeɪʃən/
-
-**Chinese meaning:** 表面處理復原
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "finish restoration" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「表面處理復原」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "finish restoration" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「表面處理復原」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 646. compatible material
-
-**Pronunciation:** /kəmˈpætəbəl məˈtɪriəl/
-
-**Chinese meaning:** 相容材料
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "compatible material" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「相容材料」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "compatible material" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「相容材料」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 647. high-current capability
-
-**Pronunciation:** /haɪ ˈkɑrənt ˌkeɪpəˈbɪləti/
-
-**Chinese meaning:** 高電流承載能力
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "high-current capability" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「高電流承載能力」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "high-current capability" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「高電流承載能力」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 648. hostile environment
-
-**Pronunciation:** /ˈhɑstəl ɪnˈvaɪrənmənt/
-
-**Chinese meaning:** 惡劣環境
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "hostile environment" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「惡劣環境」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "hostile environment" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「惡劣環境」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 649. accessible location
-
-**Pronunciation:** /ækˈsɛsəbəl loʊˈkeɪʃən/
-
-**Chinese meaning:** 可接近位置
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "accessible location" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「可接近位置」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "accessible location" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「可接近位置」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 650. replacement access
-
-**Pronunciation:** /rɪˈpleɪsmənt ˈækˌsɛs/
-
-**Chinese meaning:** 更換作業空間
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "replacement access" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「更換作業空間」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "replacement access" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「更換作業空間」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 651. direct joining
-
-**Pronunciation:** /dɪˈrɛkt ˈʤɔɪnɪŋ/
-
-**Chinese meaning:** 直接連接
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "direct joining" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「直接連接」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "direct joining" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「直接連接」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 652. adjacent finish
-
-**Pronunciation:** /əˈʤeɪsənt ˈfɪnɪʃ/
-
-**Chinese meaning:** 鄰近表面處理
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "adjacent finish" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「鄰近表面處理」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "adjacent finish" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「鄰近表面處理」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 653. drawing designation
-
-**Pronunciation:** /drɔɪŋ ˌdɛzɪgˈneɪʃən/
-
-**Chinese meaning:** 圖面標示
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "drawing designation" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「圖面標示」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "drawing designation" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「圖面標示」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 654. inspection criterion
-
-**Pronunciation:** /ˌɪnˈspɛkʃən kraɪˈtɪriən/
-
-**Chinese meaning:** 檢查準則
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "inspection criterion" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「檢查準則」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "inspection criterion" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「檢查準則」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 655. acceptance criterion
-
-**Pronunciation:** /əkˈsɛptəns kraɪˈtɪriən/
-
-**Chinese meaning:** 驗收準則
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "acceptance criterion" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「驗收準則」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "acceptance criterion" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「驗收準則」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 656. nonconformance
-
-**Pronunciation:** /ˌnɑːnkənˈfɔːrməns/
-
-**Chinese meaning:** 不符合事項
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "nonconformance" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「不符合事項」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "nonconformance" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「不符合事項」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 657. inspection finding
-
-**Pronunciation:** /ˌɪnˈspɛkʃən ˈfaɪndɪŋ/
-
-**Chinese meaning:** 檢查發現事項
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "inspection finding" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「檢查發現事項」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "inspection finding" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「檢查發現事項」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 658. process control
-
-**Pronunciation:** /ˈprɔˌsɛs kənˈtroʊl/
-
-**Chinese meaning:** 製程管制
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "process control" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「製程管制」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "process control" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「製程管制」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 659. bond integrity
-
-**Pronunciation:** /bɑnd ˌɪnˈtɛgrəti/
-
-**Chinese meaning:** 接合完整性
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "bond integrity" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「接合完整性」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-**Example 2**
-
-The reviewer records the result for "bond integrity" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「接合完整性」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
-
-## 660. measurement point
-
-**Pronunciation:** /ˈmeʒərmənt pɔɪnt/
-
-**Chinese meaning:** 量測點
-
-**Category:** Design Review
-
-**Difficulty:** 3
-
-**Example 1**
-
-A measurement point is a defined location for checking bond resistance.
-
-量測點是檢查接合電阻的明確位置。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-Each measurement point is accessible to the verification technician.
-
-每個量測點都能讓驗證技術人員接近。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 661. test lead
-
-**Pronunciation:** /test liːd/
-
-**Chinese meaning:** 測試導線
-
-**Category:** Design Review
-
-**Difficulty:** 3
-
-**Example 1**
-
-A test lead is a conductor that connects the meter to the bond.
-
-測試導線是連接儀表與接合處的導體。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-A short test lead is useful for reducing measurement error.
-
-較短的測試導線有助於降低量測誤差。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 662. bond resistance limit
-
-**Pronunciation:** /bɑːnd rɪˈzɪstəns ˈlɪmɪt/
-
-**Chinese meaning:** 接合電阻限值
-
-**Category:** Design Review
-
-**Difficulty:** 4
-
-**Example 1**
-
-A bond resistance limit is the maximum acceptable measured resistance.
-
-接合電阻限值是可接受量測電阻的最大值。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-The bond resistance limit is selected for the applicable bond class.
-
-接合電阻限值會依適用的接合分類選定。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 663. compliance evidence
-
-**Pronunciation:** /kəmˈplaɪəns ˈevɪdəns/
-
-**Chinese meaning:** 符合性證據
-
-**Category:** Design Review
-
-**Difficulty:** 4
-
-**Example 1**
-
-Compliance evidence is information that demonstrates a requirement is satisfied.
-
-符合性證據是證明需求已滿足的資訊。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-Recorded test data is retained as compliance evidence.
-
-已記錄的測試資料會保留作為符合性證據。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 664. corrective action
-
-**Pronunciation:** /kəˈrektɪv ˈækʃən/
-
-**Chinese meaning:** 矯正措施
-
-**Category:** Design Review
-
-**Difficulty:** 4
-
-**Example 1**
-
-A corrective action is a change that resolves an identified bonding problem.
-
-矯正措施是解決已識別接合問題的變更。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-A corrective action is recorded when inspection finds an unacceptable bond.
-
-檢驗發現不合格接合時會記錄矯正措施。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 665. strap sizing
-
-**Pronunciation:** /stræp ˈsaɪzɪŋ/
-
-**Chinese meaning:** 接合帶尺寸選定
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "strap sizing" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「接合帶尺寸選定」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-The reviewer records the result for "strap sizing" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「接合帶尺寸選定」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 666. conductive clamp
-
-**Pronunciation:** /kənˈdəktɪv klæmp/
-
-**Chinese meaning:** 導電夾具
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "conductive clamp" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「導電夾具」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-The reviewer records the result for "conductive clamp" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「導電夾具」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 667. clamp tang
-
-**Pronunciation:** /klæmp tɑŋ/
-
-**Chinese meaning:** 夾具耳片
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "clamp tang" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「夾具耳片」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-The reviewer records the result for "clamp tang" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「夾具耳片」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 668. movement allowance
-
-**Pronunciation:** /ˈmuvmənt əˈlaʊəns/
-
-**Chinese meaning:** 位移裕度
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "movement allowance" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「位移裕度」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-The reviewer records the result for "movement allowance" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「位移裕度」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 669. checklist closure
-
-**Pronunciation:** /ˈʧɛˌklɪst ˈkloʊʒər/
-
-**Chinese meaning:** 檢查表結案
-
-**Category:** Bonding Checklist
-
-**Difficulty:** 4
-
-**Example 1**
-
-The checklist reviewer examines "checklist closure" before the bonding design is accepted.
-
-接合設計獲得接受前會檢查「檢查表結案」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-**Example 2**
-
-The reviewer records the result for "checklist closure" during the checklist review.
-
-審查人員會在檢查表審查期間記錄「檢查表結案」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
-
-## 670. capacitive reactance
-
-**Pronunciation:** /kəˈpæsətɪv riˈæktəns/
-
-**Chinese meaning:** 容抗
-
-**Category:** Glossary
-
-**Difficulty:** 5
-
-**Example 1**
-
-Capacitive reactance is the opposition of a capacitor to alternating current.
-
-容抗是電容器對交流電所呈現的阻礙。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
-
-**Example 2**
-
-Capacitive reactance is dependent on frequency and capacitance.
-
-容抗取決於頻率與電容量。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
-
-## 671. inductive reactance
-
-**Pronunciation:** /ɪnˈdʌktɪv riˈæktəns/
-
-**Chinese meaning:** 感抗
-
-**Category:** Glossary
-
-**Difficulty:** 5
-
-**Example 1**
-
-Inductive reactance is the opposition of an inductor to alternating current.
-
-感抗是電感器對交流電所呈現的阻礙。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
-
-**Example 2**
-
-Inductive reactance is greater when frequency or inductance increases.
-
-當頻率或電感增加時，感抗會變大。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
-
-## 672. conductance
-
-**Pronunciation:** /kənˈdʌktəns/
-
-**Chinese meaning:** 電導
-
-**Category:** Glossary
-
-**Difficulty:** 4
-
-**Example 1**
-
-Conductance is the reciprocal of electrical resistance.
-
-電導是電阻的倒數。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
-
-**Example 2**
-
-Conductance is expressed in siemens.
-
-電導以西門子為單位表示。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
-
-## 673. phase angle
-
-**Pronunciation:** /feɪz ˈæŋgəl/
-
-**Chinese meaning:** 相位角
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The phase angle changes as the bond impedance changes with frequency.
-
-接合阻抗隨頻率變化時，相位角也會改變。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
-
-**Example 2**
-
-The engineer records the phase angle with the impedance measurement.
-
-工程師會將相位角與阻抗量測結果一起記錄。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
-
-## 674. complex quantity
-
-**Pronunciation:** /ˈkɑmplɛks kˈwɑntəti/
-
-**Chinese meaning:** 複數量
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-Impedance is a complex quantity with magnitude and phase.
-
-阻抗是具有大小與相位的複數量。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
-
-**Example 2**
-
-The engineer records the complex quantity in the test report.
-
-工程師會在測試報告中記錄複數量。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
-
-## 675. imaginary part
-
-**Pronunciation:** /ˌɪˈmæʤəˌnɛri pɑrt/
-
-**Chinese meaning:** 虛部
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The imaginary part of impedance changes with frequency.
-
-阻抗的虛部會隨頻率改變。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
-
-**Example 2**
-
-The engineer plots the imaginary part beside the real part.
-
-工程師會將虛部與實部一起繪圖。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
-
-## 676. surface resistance
-
-**Pronunciation:** /ˈsɜːrfɪs rɪˈzɪstəns/
-
-**Chinese meaning:** 表面電阻
-
-**Category:** Glossary
-
-**Difficulty:** 4
-
-**Example 1**
-
-Surface resistance is measured along the surface of a material.
-
-表面電阻是沿材料表面量測的電阻。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
-
-**Example 2**
-
-Surface resistance is important when evaluating static-charge dissipation.
-
-評估靜電荷消散時，表面電阻很重要。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
-
-## 677. bulk resistivity
-
-**Pronunciation:** /bʌlk ˌriːzɪˈstɪvəti/
-
-**Chinese meaning:** 體積電阻率
-
-**Category:** Glossary
-
-**Difficulty:** 5
-
-**Example 1**
-
-Bulk resistivity is an intrinsic electrical property of a material.
-
-體積電阻率是材料本身的電氣特性。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
-
-**Example 2**
-
-Bulk resistivity is used to compare conductive and insulating materials.
-
-體積電阻率用於比較導電與絕緣材料。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
-
-## 678. electrostatic charge
-
-**Pronunciation:** /ɪˌlektroʊˈstætɪk tʃɑːrdʒ/
-
-**Chinese meaning:** 靜電荷
-
-**Category:** Glossary
-
-**Difficulty:** 4
-
-**Example 1**
-
-Electrostatic charge is an imbalance of electric charge on an item.
-
-靜電荷是物件上電荷不平衡的狀態。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
-
-**Example 2**
-
-Electrostatic charge is dissipated through a suitable bonding path.
-
-靜電荷會經由適當的接合路徑消散。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
-
-## 679. reference plane
-
-**Pronunciation:** /ˈrefərəns pleɪn/
-
-**Chinese meaning:** 參考平面
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 4
-
-**Example 1**
-
-The copper layer acts as a local reference plane.
-
-銅層可作為局部參考平面。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
-
-**Example 2**
-
-All critical shields should return to the reference plane.
-
-所有關鍵屏蔽都應回到參考平面。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
-
-## 680. zero reference potential
-
-**Pronunciation:** /ˈziroʊ ˈrɛfərəns pəˈtɛnʃəl/
-
-**Chinese meaning:** 零參考電位
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The circuit model defines a zero reference potential.
-
-電路模型會定義零參考電位。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-**Example 2**
-
-The engineer measures voltage relative to the zero reference potential.
-
-工程師會相對於零參考電位量測電壓。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-## 681. primary structure
-
-**Pronunciation:** /ˈpraɪˌmɛri ˈstrəkʧər/
-
-**Chinese meaning:** 主結構
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The primary structure carries the main vehicle loads.
-
-主結構承受載具的主要載荷。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-**Example 2**
-
-The bonding path connects the equipment to the primary structure.
-
-接合路徑會將設備連接至主結構。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-## 682. secondary structure
-
-**Pronunciation:** /ˈsɛkənˌdɛri ˈstrəkʧər/
-
-**Chinese meaning:** 次結構
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The secondary structure supports the equipment panel.
-
-次結構支撐設備面板。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-**Example 2**
-
-The engineer checks the bond to the secondary structure.
-
-工程師會檢查與次結構的接合。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-## 683. tertiary structure
-
-**Pronunciation:** /ˈtərʃəri ˈstrəkʧər/
-
-**Chinese meaning:** 第三級結構
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The tertiary structure supports local hardware.
-
-第三級結構支撐局部硬體。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-**Example 2**
-
-The drawing identifies the bond to the tertiary structure.
-
-圖面會標示與第三級結構的接合。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-## 684. to fay
-
-**Pronunciation:** /tɪ feɪ/
-
-**Chinese meaning:** 緊密配合；接合
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The two metal surfaces need to fay closely before the fasteners are tightened.
-
-在緊固件鎖緊前，兩個金屬表面須緊密貼合。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-**Example 2**
-
-The installer prepares the mating surfaces to fay without a visible gap.
-
-安裝人員會準備配合面，使其接合時沒有可見間隙。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
-
-## 685. degreasing
-
-**Pronunciation:** /diːˈɡriːsɪŋ/
-
-**Chinese meaning:** 除油
-
-**Category:** Cleaning Methods
-
-**Difficulty:** 3
-
-**Example 1**
-
-Degreasing is a cleaning process that removes oil and grease.
-
-除油是移除油與油脂的清潔程序。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-Degreasing is completed before a bonding surface is prepared.
-
-接合面處理前會先完成除油。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 686. solvent cleaning
-
-**Pronunciation:** /ˈsɑːlvənt ˈkliːnɪŋ/
-
-**Chinese meaning:** 溶劑清潔
-
-**Category:** Cleaning Methods
-
-**Difficulty:** 3
-
-**Example 1**
-
-Solvent cleaning is a method for removing oil and loose contamination.
-
-溶劑清潔是移除油污與鬆散污染物的方法。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-Solvent cleaning is completed with a material compatible with the base metal.
-
-溶劑清潔會使用與基材金屬相容的材料完成。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 687. alkaline cleaning
-
-**Pronunciation:** /ˈælkəˌlaɪn ˈklinɪŋ/
-
-**Chinese meaning:** 鹼洗
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates alkaline cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估鹼洗。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-The technician reviews "alkaline cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「鹼洗」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 688. electrolytic cleaning
-
-**Pronunciation:** /ˌɪˌlɛktrəˈlɪtɪk ˈklinɪŋ/
-
-**Chinese meaning:** 電解清洗
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates electrolytic cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估電解清洗。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-The technician reviews "electrolytic cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「電解清洗」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 689. anodic cleaning
-
-**Pronunciation:** /əˈnɑːdɪk ˈklinɪŋ/
-
-**Chinese meaning:** 陽極清洗
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates anodic cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估陽極清洗。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-The technician reviews "anodic cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「陽極清洗」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 690. cathodic cleaning
-
-**Pronunciation:** /kəˈθɑːdɪk ˈklinɪŋ/
-
-**Chinese meaning:** 陰極清洗
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates cathodic cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估陰極清洗。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-The technician reviews "cathodic cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「陰極清洗」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 691. emulsion cleaning
-
-**Pronunciation:** /ɪˈməlʃən ˈklinɪŋ/
-
-**Chinese meaning:** 乳化清洗
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates emulsion cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估乳化清洗。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-The technician reviews "emulsion cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「乳化清洗」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 692. hydrocarbon solvent
-
-**Pronunciation:** /ˌhaɪdroʊˈkɑrbən ˈsɑlvənt/
-
-**Chinese meaning:** 碳氫溶劑
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates hydrocarbon solvent before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估碳氫溶劑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-The technician reviews "hydrocarbon solvent" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「碳氫溶劑」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 693. vapor degreasing
-
-**Pronunciation:** /ˈveɪpər diːˈɡriːsɪŋ/
-
-**Chinese meaning:** 蒸氣脫脂
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates vapor degreasing before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估蒸氣脫脂。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-The technician reviews "vapor degreasing" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「蒸氣脫脂」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 694. acid cleaning
-
-**Pronunciation:** /ˈæsəd ˈklinɪŋ/
-
-**Chinese meaning:** 酸洗
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates acid cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估酸洗。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-**Example 2**
-
-The technician reviews "acid cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「酸洗」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
-
-## 695. oxide film
-
-**Pronunciation:** /ˈɑːksaɪd fɪlm/
-
-**Chinese meaning:** 氧化膜
-
-**Category:** Cleaning Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-An oxide film is a surface layer formed by reaction with oxygen.
-
-氧化膜是與氧反應後形成的表面層。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-An excessive oxide film is removed before an electrical bond is assembled.
-
-組裝電氣接合前會移除過厚的氧化膜。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 696. mineral acid
-
-**Pronunciation:** /ˈmɪnərəl ˈæsəd/
-
-**Chinese meaning:** 無機酸
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates mineral acid before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估無機酸。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "mineral acid" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「無機酸」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 697. organic acid
-
-**Pronunciation:** /ɔrˈgænɪk ˈæsəd/
-
-**Chinese meaning:** 有機酸
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates organic acid before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估有機酸。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "organic acid" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「有機酸」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 698. pickling
-
-**Pronunciation:** /ˈpɪklɪŋ/
-
-**Chinese meaning:** 酸浸處理
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates pickling before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估酸浸處理。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "pickling" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「酸浸處理」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 699. scale removal
-
-**Pronunciation:** /skeɪl rɪˈmuvəl/
-
-**Chinese meaning:** 氧化皮去除
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates scale removal before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估氧化皮去除。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "scale removal" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「氧化皮去除」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 700. abrasive medium
-
-**Pronunciation:** /əˈbreɪsɪv ˈmidiəm/
-
-**Chinese meaning:** 磨料介質
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates abrasive medium before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估磨料介質。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "abrasive medium" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「磨料介質」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 701. hydrogen embrittlement
-
-**Pronunciation:** /ˈhaɪdrəʤən ɪmˈbrɪtəlmənt/
-
-**Chinese meaning:** 氫脆
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates hydrogen embrittlement before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估氫脆。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "hydrogen embrittlement" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「氫脆」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 702. molten salt bath cleaning
-
-**Pronunciation:** /ˈmoʊltən sɔlt bæθ ˈklinɪŋ/
-
-**Chinese meaning:** 熔鹽浴清洗
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates molten salt bath cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估熔鹽浴清洗。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "molten salt bath cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「熔鹽浴清洗」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 703. saponification
-
-**Pronunciation:** /səˌpɑnəfəˈkeɪʃən/
-
-**Chinese meaning:** 皂化反應
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates saponification before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估皂化反應。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "saponification" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「皂化反應」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 704. base-induced hydrolysis
-
-**Pronunciation:** /beɪs ˌɪnˈdust haɪˈdrɑləsəs/
-
-**Chinese meaning:** 鹼誘導水解
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates base-induced hydrolysis before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估鹼誘導水解。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "base-induced hydrolysis" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「鹼誘導水解」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 705. ultrasonic cleaning
-
-**Pronunciation:** /ˌəltrəˈsɑnɪk ˈklinɪŋ/
-
-**Chinese meaning:** 超音波清洗
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates ultrasonic cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估超音波清洗。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-**Example 2**
-
-The technician reviews "ultrasonic cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「超音波清洗」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
-
-## 706. abrasive blasting
-
-**Pronunciation:** /əˈbreɪsɪv ˈblæstɪŋ/
-
-**Chinese meaning:** 磨料噴砂
-
-**Category:** Cleaning Methods
-
-**Difficulty:** 4
-
-**Example 1**
-
-Abrasive blasting is a process that cleans or roughens a metal surface.
-
-磨料噴砂是清潔或粗化金屬表面的程序。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
-
-**Example 2**
-
-Abrasive blasting is controlled to avoid excessive material removal.
-
-磨料噴砂會受到控制，以避免移除過多材料。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
-
-## 707. hand cleaning
-
-**Pronunciation:** /hænd ˈklinɪŋ/
-
-**Chinese meaning:** 手工清潔
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates hand cleaning before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估手工清潔。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
-
-**Example 2**
-
-The technician reviews "hand cleaning" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「手工清潔」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
-
-## 708. lint-free cloth
-
-**Pronunciation:** /lɪnt fri klɔθ/
-
-**Chinese meaning:** 無絨布
-
-**Category:** Glossary & Cleaning
-
-**Difficulty:** 4
-
-**Example 1**
-
-The technician evaluates lint-free cloth before cleaning the bond surface.
-
-技術人員在清潔接合表面前會評估無絨布。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
-
-**Example 2**
-
-The technician reviews "lint-free cloth" when preparing a bonding surface.
-
-技術人員在準備接合表面時會考量「無絨布」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
-
-## 709. circumferential
-
-**Pronunciation:** /sərˌkʌmfəˈrenʃəl/
-
-**Chinese meaning:** 環向的；沿圓周的
-
-**Category:** Mechanical / Electromagnetic Compatibility (EMC)
-
-**Difficulty:** 4
-
-**Example 1**
-
-A circumferential reference ring is installed along the inner wall.
-
-環向參考環安裝在內壁周圍。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 21
-
-**Example 2**
-
-The circumferential path reduces the return loop area.
-
-環向路徑可降低回流迴路面積。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 21
-
-## 710. structural element
-
-**Pronunciation:** /ˈstrʌktʃərəl ˈelɪmənt/
-
-**Chinese meaning:** 結構元件
-
-**Category:** Mechanical / Electromagnetic Compatibility (EMC)
-
-**Difficulty:** 3
-
-**Example 1**
-
-Each structural element should be part of the controlled reference network.
-
-每個結構元件都應納入受控參考網路。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
-
-**Example 2**
-
-An isolated structural element may become a noise source.
-
-孤立的結構元件可能變成雜訊源。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 40
-
-## 711. continuous
-
-**Pronunciation:** /kənˈtɪnjuəs/
-
-**Chinese meaning:** 連續的
-
-**Category:** Design Requirement
-
-**Difficulty:** 2
-
-**Example 1**
-
-The metal layer should be continuous around the ring.
-
-金屬層應沿著環形結構連續一圈。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
-
-**Example 2**
-
-A continuous path is better than several isolated metal strips.
-
-連續路徑比數段孤立金屬條更好。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
-
-## 712. uniform
-
-**Pronunciation:** /ˈjuːnɪfɔːrm/
-
-**Chinese meaning:** 均勻的；一致的
-
-**Category:** Design Requirement
-
-**Difficulty:** 3
-
-**Example 1**
-
-The bonding network should have uniform low impedance.
-
-搭接網路應具有均勻的低阻抗。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 19
-
-**Example 2**
-
-A uniform reference helps reduce unexpected current paths.
-
-一致的參考面有助於降低非預期電流路徑。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 19
-
-## 713. open-ended
-
-**Pronunciation:** /ˌoʊpən ˈendɪd/
-
-**Chinese meaning:** 開口的；非封閉的
-
-**Category:** Mechanical Structure
-
-**Difficulty:** 3
-
-**Example 1**
-
-The A1 ring is open-ended at the top and bottom.
-
-A1 航電環上下兩端是開口的。
-
-**Source:** 改寫自｜Report_June 26.docx，Consultant recommendation，p. 12
-
-**Example 2**
-
-An open-ended structure cannot be treated as a fully enclosed shield.
-
-開口結構不能視為完整封閉屏蔽體。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 714. low-impedance
-
-**Pronunciation:** /loʊ ɪmˈpiːdəns/
-
-**Chinese meaning:** 低阻抗的
-
-**Category:** Electromagnetic Compatibility (EMC) / Electrical
-
-**Difficulty:** 3
-
-**Example 1**
-
-The reference ring should provide a low-impedance path.
-
-參考環應提供低阻抗路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
-
-**Example 2**
-
-A low-impedance connection is essential for RF return current.
-
-低阻抗連接對 RF 回流電流很重要。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
-
-## 715. low-inductance
-
-**Pronunciation:** /loʊ ɪnˈdʌktəns/
-
-**Chinese meaning:** 低電感的
-
-**Category:** Electromagnetic Compatibility (EMC) / Electrical
-
-**Difficulty:** 4
-
-**Example 1**
-
-Use short and wide conductors to create a low-inductance path.
-
-使用短而寬的導體建立低電感路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-**Example 2**
-
-A low-inductance path is more important than DC resistance at high frequency.
-
-在高頻時，低電感路徑比 DC 電阻更重要。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
-
-## 716. resonance
-
-**Pronunciation:** /ˈrezənəns/
-
-**Chinese meaning:** 共振
-
-**Category:** Electromagnetic Compatibility (EMC) / RF
-
-**Difficulty:** 4
-
-**Example 1**
-
-The bonding path should avoid unwanted resonance.
-
-搭接路徑應避免不必要的共振。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-**Example 2**
-
-A long strap may resonate at certain frequencies.
-
-很長的搭接帶可能在特定頻率產生共振。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
-
-## 717. joint
-
-**Pronunciation:** /dʒɔɪnt/
-
-**Chinese meaning:** 接合點；搭接點
-
-**Category:** Mechanical / Verification
-
-**Difficulty:** 3
-
-**Example 1**
-
-Each joint should be inspected and measured.
-
-每個接合點都應檢查與量測。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
-
-**Example 2**
-
-A loose joint can increase resistance and noise.
-
-鬆動的接合點會增加電阻與雜訊。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
-
-## 718. vehicle structure
-
-**Pronunciation:** /ˈviːəkəl ˈstrʌktʃər/
-
-**Chinese meaning:** 載具結構；火箭結構
-
-**Category:** Avionics Structure
-
-**Difficulty:** 3
-
-**Example 1**
-
-The equipment case should be connected to the vehicle structure.
-
-設備外殼應連接到載具結構。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 139
-
-**Example 2**
-
-In a non-conductive ring, the vehicle structure must be defined carefully.
-
-在非導電航電環中，必須謹慎定義載具結構參考。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 139
-
-## 719. interconnected
-
-**Pronunciation:** /ˌɪntərkəˈnektɪd/
-
-**Chinese meaning:** 互相連接的
-
-**Category:** Electromagnetic Compatibility (EMC) / Bonding
-
-**Difficulty:** 3
-
-**Example 1**
-
-The A1 and A4 reference rings should be interconnected.
-
-A1 與 A4 的參考環應互相連接。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
-
-**Example 2**
-
-Interconnected metal paths reduce potential differences.
-
-互連的金屬路徑可降低電位差。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
-
-## 720. dedicated return
-
-**Pronunciation:** /ˈdedɪkeɪtɪd rɪˈtɜːrn/
-
-**Chinese meaning:** 專用回流線；專用回流路徑
-
-**Category:** Power / Electromagnetic Compatibility (EMC)
-
-**Difficulty:** 4
-
-**Example 1**
-
-The 28 V supply should use a dedicated return conductor.
-
-28 V 電源應使用專用回流導體。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
-
-**Example 2**
-
-A dedicated return keeps load current out of the reference ring.
-
-專用回流可避免負載電流流入參考環。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
-
-## 721. backbone
-
-**Pronunciation:** /ˈbækboʊn/
-
-**Chinese meaning:** 主幹；骨幹路徑
-
-**Category:** Electromagnetic Compatibility (EMC) / Architecture
-
-**Difficulty:** 3
-
-**Example 1**
-
-A metal cable tray can serve as the bonding backbone.
-
-金屬線槽可作為搭接主幹。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
-
-**Example 2**
-
-The backbone should follow the main cable route.
-
-主幹路徑應沿著主要電纜路徑配置。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 722. parallel path
-
-**Pronunciation:** /ˈpærəlel pæθ/
-
-**Chinese meaning:** 並聯路徑
-
-**Category:** Electromagnetic Compatibility (EMC) / Architecture
-
-**Difficulty:** 3
-
-**Example 1**
-
-Multiple parallel paths reduce the impedance between A1 and A4.
-
-多條並聯路徑可降低 A1 與 A4 之間的阻抗。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
-
-**Example 2**
-
-A single path is less robust than several parallel paths.
-
-單一路徑不如多條並聯路徑可靠。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
-
-## 723. controlled interconnection
-
-**Pronunciation:** /kənˈtroʊld ˌɪntərkəˈnekʃən/
-
-**Chinese meaning:** 受控互連
-
-**Category:** Electromagnetic Compatibility (EMC) / Architecture
-
-**Difficulty:** 4
-
-**Example 1**
-
-A1 and A4 need a controlled interconnection between reference rings.
-
-A1 與 A4 的參考環之間需要受控互連。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
-
-**Example 2**
-
-Controlled interconnection prevents accidental current paths.
-
-受控互連可避免非預期電流路徑。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 13
-
-## 724. radial bus
-
-**Pronunciation:** /ˈreɪdiəl bʌs/
-
-**Chinese meaning:** 徑向匯流路徑；徑向母線
-
-**Category:** Electromagnetic Compatibility (EMC) / Architecture
-
-**Difficulty:** 3
-
-**Example 1**
-
-A radial bus connects the center hub to the reference ring.
-
-徑向母線將中心集線點連到參考環。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-Three radial buses can match the 120-degree panel layout.
-
-三條徑向母線可配合 120 度的板件配置。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 725. chassis reference
-
-**Pronunciation:** /ˈʃæsi ˈrefərəns/
-
-**Chinese meaning:** 機殼參考點；底盤參考
-
-**Category:** Electromagnetic Compatibility (EMC) / Architecture
-
-**Difficulty:** 3
-
-**Example 1**
-
-The chassis reference should be defined before cable routing.
-
-在電纜佈線前應先定義機殼參考點。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
-
-**Example 2**
-
-A stable chassis reference improves Electromagnetic Interference (EMI) repeatability.
-
-穩定的機殼參考可改善 EMI 測試重複性。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
-
-## 726. cable tray
-
-**Pronunciation:** /ˈkeɪbəl treɪ/
-
-**Chinese meaning:** 電纜托盤；線槽
-
-**Category:** Cable Routing
-
-**Difficulty:** 3
-
-**Example 1**
-
-A metal cable tray can provide a controlled return path.
-
-金屬電纜托盤可提供受控回流路徑。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
-
-**Example 2**
-
-The cable tray should be connected to both reference rings.
-
-電纜托盤應連接到兩個參考環。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
-
-## 727. conduit
-
-**Pronunciation:** /ˈkɑːnduɪt/
-
-**Chinese meaning:** 導管；線管
-
-**Category:** Cable Routing
-
-**Difficulty:** 3
-
-**Example 1**
-
-A metal conduit can improve shielding along the cable route.
-
-金屬導管可改善電纜路徑上的屏蔽效果。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 136
-
-**Example 2**
-
-The conduit must be electrically connected at both ends.
-
-導管兩端必須做電氣連接。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
-
-## 728. local chassis
-
-**Pronunciation:** /ˈloʊkəl ˈʃæsi/
-
-**Chinese meaning:** 局部機殼；本地底盤
-
-**Category:** Electromagnetic Compatibility (EMC) / Hardware
-
-**Difficulty:** 3
-
-**Example 1**
-
-The shield should terminate to the local chassis.
-
-屏蔽層應端接到局部機殼。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-Local chassis bonding reduces cable shield current loops.
-
-局部機殼搭接可降低電纜屏蔽層電流迴路。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 12
-
-## 729. fault protection
-
-**Pronunciation:** /fɔːlt prəˈtekʃən/
-
-**Chinese meaning:** 故障保護
-
-**Category:** Safety / Power
-
-**Difficulty:** 3
-
-**Example 1**
-
-Fault protection prevents overheating during a short circuit.
-
-故障保護可避免短路時過熱。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.3 Shock and Fault Protection (Class H)，p. 39
-
-**Example 2**
-
-Bonding for fault protection is different from RF bonding.
-
-故障保護用搭接與 RF 搭接不同。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN 11，p. 4
-
-## 730. overload current
-
-**Pronunciation:** /ˈoʊvərloʊd ˈkɜːrənt/
-
-**Chinese meaning:** 過載電流
-
-**Category:** Safety / Power
-
-**Difficulty:** 4
-
-**Example 1**
-
-The path should survive the specified overload current.
-
-該路徑應能承受規定的過載電流。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
-
-**Example 2**
-
-Overload current may heat a narrow conductor quickly.
-
-過載電流可能快速加熱狹窄導體。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
-
-## 731. current-carrying capability
-
-**Pronunciation:** /ˈkɜːrənt ˈkæriɪŋ ˌkeɪpəˈbɪləti/
-
-**Chinese meaning:** 載流能力
-
-**Category:** Verification / Power
-
-**Difficulty:** 4
-
-**Example 1**
-
-The current-carrying capability of the bonding path must be verified.
-
-必須驗證搭接路徑的載流能力。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
-
-**Example 2**
-
-A wide conductor has better current-carrying capability.
-
-較寬的導體具有較好的載流能力。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 8
-
-## 732. return loop
-
-**Pronunciation:** /rɪˈtɜːrn luːp/
-
-**Chinese meaning:** 回流迴路
-
-**Category:** Electromagnetic Compatibility (EMC) / Layout
-
-**Difficulty:** 4
-
-**Example 1**
-
-The cable and reference path should form a small return loop.
-
-電纜與參考路徑應形成小的回流迴路。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4 GENERAL REQUIREMENTS，p. 15
-
-**Example 2**
-
-A large return loop can radiate more noise.
-
-大型回流迴路可能輻射更多雜訊。
-
-**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 137
-
-## 733. loop area
-
-**Pronunciation:** /luːp ˈeriə/
-
-**Chinese meaning:** 迴路面積
-
-**Category:** Electromagnetic Compatibility (EMC) / Layout
-
-**Difficulty:** 4
-
-**Example 1**
-
-Reducing loop area lowers magnetic coupling.
-
-降低迴路面積可減少磁場耦合。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-Keep the bonding path close to the harness to minimize loop area.
-
-讓搭接路徑靠近線束，以最小化迴路面積。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
-
-## 734. termination strategy
-
-**Pronunciation:** /ˌtɜːrmɪˈneɪʃən ˈstrætədʒi/
-
-**Chinese meaning:** 端接策略
-
-**Category:** Electromagnetic Compatibility (EMC) / Cable Design
-
-**Difficulty:** 4
-
-**Example 1**
-
-The shield termination strategy depends on the signal type.
-
-屏蔽端接策略取決於訊號類型。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
-
-**Example 2**
-
-A clear termination strategy is required before harness design.
-
-線束設計前需要明確的端接策略。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 735. DC resistance
-
-**Pronunciation:** /ˌdiː ˈsiː rɪˈzɪstəns/
-
-**Chinese meaning:** 直流電阻
-
-**Category:** Verification
-
-**Difficulty:** 3
-
-**Example 1**
-
-DC resistance alone does not prove good RF performance.
-
-僅有直流電阻無法證明良好的 RF 性能。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
-
-**Example 2**
-
-Use a four-wire meter for low DC resistance measurements.
-
-使用四線式電表量測低直流電阻。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
-
-## 736. end-to-end resistance
-
-**Pronunciation:** /end tuː end rɪˈzɪstəns/
-
-**Chinese meaning:** 端到端電阻
-
-**Category:** Verification
-
-**Difficulty:** 3
-
-**Example 1**
-
-Measure the end-to-end resistance from the A1 ring to the A4 ring.
-
-量測 A1 參考環到 A4 參考環的端到端電阻。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
-
-**Example 2**
-
-End-to-end resistance is different from single-joint resistance.
-
-端到端電阻不同於單一接合點電阻。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
-
-## 737. surface conductivity
-
-**Pronunciation:** /ˈsɜːrfɪs ˌkɑːndʌkˈtɪvəti/
-
-**Chinese meaning:** 表面導電性
-
-**Category:** Material / ESD
-
-**Difficulty:** 4
-
-**Example 1**
-
-Surface conductivity must be verified on the coated composite panel.
-
-必須驗證塗層複材板的表面導電性。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 29
-
-**Example 2**
-
-Poor surface conductivity can create local charge buildup.
-
-表面導電性不佳會造成局部電荷累積。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic Discharge (Class S)，p. 22
-
-## 738. conductive coating
-
-**Pronunciation:** /kənˈdʌktɪv ˈkoʊtɪŋ/
-
-**Chinese meaning:** 導電塗層
-
-**Category:** Material / ESD
-
-**Difficulty:** 3
-
-**Example 1**
-
-The conductive coating must not be left floating.
-
-導電塗層不能處於浮接狀態。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
-
-**Example 2**
-
-Conductive coating can help control static charge on a composite surface.
-
-導電塗層可協助控制複材表面的靜電荷。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8 Electrostatic charge control，p. 116
-
-## 739. floating conductor
-
-**Pronunciation:** /ˈfloʊtɪŋ kənˈdʌktər/
-
-**Chinese meaning:** 浮接導體
-
-**Category:** Electromagnetic Compatibility (EMC) / Risk
-
-**Difficulty:** 4
-
-**Example 1**
-
-A floating conductor can behave like an unintended antenna.
-
-浮接導體可能像非預期天線一樣作用。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-**Example 2**
-
-Copper pieces on the panel should not become floating conductors.
-
-板上的銅片不應變成浮接導體。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 740. re-radiator
-
-**Pronunciation:** /ˌriːˈreɪdieɪtər/
-
-**Chinese meaning:** 再輻射體；二次輻射源
-
-**Category:** Electromagnetic Compatibility (EMC) / Risk
-
-**Difficulty:** 4
-
-**Example 1**
-
-An isolated metal plate may become a re-radiator.
-
-孤立金屬板可能變成再輻射體。
-
-**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 40
-
-**Example 2**
-
-Bonding the panel reduces the chance of re-radiation.
-
-將板件搭接可降低再輻射的機會。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 741. metallized layer
-
-**Pronunciation:** /ˈmetəlaɪzd ˈleɪər/
-
-**Chinese meaning:** 金屬化層
-
-**Category:** Material / Electromagnetic Compatibility (EMC)
-
-**Difficulty:** 4
-
-**Example 1**
-
-The metallized layer should connect to the reference ring.
-
-金屬化層應連接到參考環。
-
-**Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，3.2 Definitions，p. 13
-
-**Example 2**
-
-A metallized layer can improve shielding if it is properly terminated.
-
-若端接正確，金屬化層可改善屏蔽效果。
-
-**Source:** 自編例句｜自編例句，無對應工程參考文件章節
-
-## 742. lightning indirect effect
-
-**Pronunciation:** /ˈlaɪtnɪŋ ˌɪndəˈrekt ɪˈfekt/
-
-**Chinese meaning:** 雷擊間接效應
-
-**Category:** System Electromagnetic Environmental Effects (E3)
-
-**Difficulty:** 4
-
-**Example 1**
-
-Lightning indirect effects can couple into long cables.
-
-雷擊間接效應可能耦合到長電纜中。
-
-**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
-
-**Example 2**
-
-Reference rings help control some lightning indirect effects, but they are not enough alone.
-
-參考環有助於控制部分雷擊間接效應，但單靠它們並不足夠。
-
-**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.1 Margins，p. 59
-
-## 743. electrostatic discharge prevention
-
-**Pronunciation:** /ˌɪˌlɛktroʊˈstætɪk ˈdɪsˌʧɑrʤ priˈvɛnʃən/
-
-**Chinese meaning:** 靜電放電預防
-
-**Category:** Bonding Classes
-
-**Difficulty:** 4
-
-**Example 1**
-
-The electrical engineer evaluates the electrostatic discharge prevention while designing the bond path.
-
-電氣工程師在設計接合路徑時會評估靜電放電預防。
-
-**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-**Example 2**
-
-The designer reviews "electrostatic discharge prevention" before selecting a bonding class.
-
-設計人員會在選擇接合等級前評估「靜電放電預防」。
-
-**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
-
-## 744. dictate
+## 282. dictate
 
 **Pronunciation:** /dɪkˈteɪt/
 
@@ -19346,7 +7334,7 @@ The specification may dictate the required test method.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.4 Performance Requirements，p. 18
 
-## 745. derived requirement
+## 283. derived requirement
 
 **Pronunciation:** /dɪˈraɪvd rɪˈkwaɪərmənt/
 
@@ -19372,7 +7360,7 @@ Each derived requirement is part of the allocated baseline.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
 
-## 746. resonance
+## 284. resonance
 
 **Pronunciation:** /ˈrezənəns/
 
@@ -19398,7 +7386,7 @@ A long strap may resonate at certain frequencies.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
 
-## 747. procurement
+## 285. procurement
 
 **Pronunciation:** /prəˈkjʊrmənt/ | https://youglish.com/pronounce/procurement/english
 
@@ -19424,7 +7412,7 @@ The procurement quantity should include expected cutting loss.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 748. briefing document
+## 286. briefing document
 
 **Pronunciation:** /ˈbriːfɪŋ ˈdɑːkjumənt/
 
@@ -19450,7 +7438,7 @@ The briefing document summarizes the current grounding concept.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，A.2.1.1 Specifications, standards, and handbooks，p. 41
 
-## 749. supporting explanation
+## 287. supporting explanation
 
 **Pronunciation:** /səˈpɔːrtɪŋ ˌekspləˈneɪʃən/
 
@@ -19476,7 +7464,7 @@ A supporting explanation is provided for the proposed bonding method.
 
 **Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 14
 
-## 750. specific
+## 288. specific
 
 **Pronunciation:** /spəˈsɪfɪk/
 
@@ -19502,7 +7490,7 @@ Program documents may include requirements for a specific project.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
 
-## 751. disturb
+## 289. disturb
 
 **Pronunciation:** /dɪˈstɝːb/
 
@@ -19528,7 +7516,7 @@ Switching noise may disturb the Data Acquisition (DAQ) channels.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 752. parasitic capacitance
+## 290. parasitic capacitance
 
 **Pronunciation:** /ˌpærəˈsɪtɪk kəˈpæsɪtəns/ | https://youglish.com/pronounce/parasitic%20capacitance/english
 
@@ -19554,7 +7542,7 @@ A conductive reference surface helps control parasitic capacitance paths.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 753. contamination
+## 291. contamination
 
 **Pronunciation:** /kənˌtæm.əˈneɪ.ʃən/
 
@@ -19580,7 +7568,7 @@ Inspection should identify contamination before assembly.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
 
-## 754. precipitation static
+## 292. precipitation static
 
 **Pronunciation:** /prɪˌsɪpɪˈteɪʃn ˈstætɪk/ | https://youglish.com/pronounce/precipitation%20static/english
 
@@ -19606,7 +7594,7 @@ The avionics ring needs a controlled discharge path for precipitation static.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8 Electrostatic charge control，p. 115
 
-## 755. practical implementation
+## 293. practical implementation
 
 **Pronunciation:** /ˈpræk.tɪ.kəl ˌɪm.plə.menˈteɪ.ʃən/
 
@@ -19632,7 +7620,7 @@ The consultant should recommend practical implementation methods for composite s
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.2 CORROSION CONTROL，p. 46
 
-## 756. incorporate
+## 294. incorporate
 
 **Pronunciation:** /ɪnˈkɔːrpəreɪt/
 
@@ -19658,7 +7646,7 @@ The panel design should incorporate dedicated bonding points.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
 
-## 757. particularly
+## 295. particularly
 
 **Pronunciation:** /pərˈtɪkjələrli/
 
@@ -19684,7 +7672,7 @@ R 類搭接對 搭接帶 長度特別敏感。
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
 
-## 758. proper
+## 296. proper
 
 **Pronunciation:** /ˈprɑː.pɚ/
 
@@ -19710,7 +7698,7 @@ A proper bonding path should be short and low impedance.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.1 Power current return path，p. 142
 
-## 759. intra-system Electromagnetic Compatibility (EMC)
+## 297. intra-system Electromagnetic Compatibility (EMC)
 
 **Pronunciation:** /ˈɪntrə ˈsɪstəm ˌiː em ˈsiː/ | https://youglish.com/pronounce/intra-system%20EMC/english
 
@@ -19736,7 +7724,7 @@ JetVane 動作是 DAQ 監測的重要系統內 EMC 情境。
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，5.2 Intra-system electromagnetic compatibility (EMC)，p. 18
 
-## 760. regarding
+## 298. regarding
 
 **Pronunciation:** /rɪˈɡɑːr.dɪŋ/
 
@@ -19762,7 +7750,7 @@ The attached file includes discussion topics regarding MIL-STD-464 compliance.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 53
 
-## 761. concise
+## 299. concise
 
 **Pronunciation:** /kənˈsaɪs/
 
@@ -19788,7 +7776,7 @@ A concise summary helps the consultant understand the main issue quickly.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 762. challenge
+## 300. challenge
 
 **Pronunciation:** /ˈtʃæl.ɪndʒ/
 
@@ -19814,7 +7802,7 @@ Cable shield termination is a major challenge in this design.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9 Faying Surfaces, Joints, and Seams，p. 30
 
-## 763. arranged at
+## 301. arranged at
 
 **Pronunciation:** /əˈreɪndʒd æt/
 
@@ -19840,7 +7828,7 @@ The bonding points should be arranged at regular intervals around the ring.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 85
 
-## 764. Mercedes-star
+## 302. Mercedes-star
 
 **Pronunciation:** /mɚˈseɪ.diːz stɑːr/
 
@@ -19866,7 +7854,7 @@ The Mercedes-star layout provides three vertical mounting surfaces inside the ri
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 765. experience
+## 303. experience
 
 **Pronunciation:** /ɪkˈspɪr.i.əns/
 
@@ -19892,7 +7880,7 @@ Practical experience is important for grounding and shielding implementation.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 103
 
-## 766. diagram
+## 304. diagram
 
 **Pronunciation:** /ˈdaɪ.ə.ɡræm/
 
@@ -19918,7 +7906,7 @@ A clear diagram will help the consultant understand the installation concept.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.11 Verification，p. 46
 
-## 767. purposed
+## 305. purposed
 
 **Pronunciation:** /ˈpɝː.pəst/
 
@@ -19944,7 +7932,7 @@ In most technical writing, use 'intended' or 'designed' instead of 'purposed'.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 768. proposed
+## 306. proposed
 
 **Pronunciation:** /prəˈpoʊzd/
 
@@ -19970,7 +7958,7 @@ We need to review the proposed grounding concept before implementation.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，6.5 International standardization agreement implementation，p. 38
 
-## 769. constraint
+## 307. constraint
 
 **Pronunciation:** /kənˈstreɪnt/
 
@@ -19996,7 +7984,7 @@ Each constraint should be linked to a safety or Electromagnetic Compatibility (E
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
 
-## 770. concern
+## 308. concern
 
 **Pronunciation:** /kənˈsɝːn/
 
@@ -20022,7 +8010,7 @@ The consultant should understand our system-level Electromagnetic Compatibility 
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 110
 
-## 771. ineffective
+## 309. ineffective
 
 **Pronunciation:** /ˌɪn.əˈfek.tɪv/
 
@@ -20048,7 +8036,7 @@ Shielding can be ineffective without a proper termination reference.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7.1 Non-developmental items (NDI) and commercial items，p. 112
 
-## 772. react to
+## 310. react to
 
 **Pronunciation:** /riˈækt tuː/
 
@@ -20074,7 +8062,7 @@ DAQ 系統可能會對電源線上的傳導雜訊產生反應。
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 773. effectiveness
+## 311. effectiveness
 
 **Pronunciation:** /ɪˈfek.tɪv.nəs/
 
@@ -20100,7 +8088,7 @@ We need to verify the effectiveness of the bonding network.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
 
-## 774. although
+## 312. although
 
 **Pronunciation:** /ɔːlˈðoʊ/
 
@@ -20126,7 +8114,7 @@ Although the ring is lightweight, it does not provide a natural conductive refer
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
 
-## 775. approximately
+## 313. approximately
 
 **Pronunciation:** /əˈprɑːk.sə.mət.li/
 
@@ -20152,7 +8140,7 @@ Each composite panel is approximately 50 cm by 40 cm.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2.4 Induced levels at antenna ports of antenna-connected receivers，p. 75
 
-## 776. sufficient
+## 314. sufficient
 
 **Pronunciation:** /səˈfɪʃ.ənt/
 
@@ -20178,7 +8166,7 @@ We need sufficient bonding points around the avionics ring.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 777. wire segregation
+## 315. wire segregation
 
 **Pronunciation:** /waɪr ˌseɡ.rəˈɡeɪ.ʃən/
 
@@ -20204,7 +8192,7 @@ Power, RF, and low-level analog wires need proper wire segregation.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11.1 Power current return path，p. 142
 
-## 778. susceptibility
+## 316. susceptibility
 
 **Pronunciation:** /səˌsep.təˈbɪl.ə.ti/
 
@@ -20230,7 +8218,7 @@ Poor shielding increases system susceptibility.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 105
 
-## 779. edge lifting
+## 317. edge lifting
 
 **Pronunciation:** /edʒ ˈlɪftɪŋ/ | https://youglish.com/pronounce/edge%20lifting/english
 
@@ -20256,7 +8244,7 @@ Edge lifting can create unreliable electrical contact.
 
 **Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
 
-## 780. surface treatment
+## 318. surface treatment
 
 **Pronunciation:** /ˈsɜːrfɪs ˈtriːtmənt/ | https://youglish.com/pronounce/surface%20treatment/english
 
@@ -20282,7 +8270,7 @@ Copper, aluminum, and stainless steel may require different surface treatments.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 27
 
-## 781. adhesive
+## 319. adhesive
 
 **Pronunciation:** /ədˈhiːsɪv/ | https://youglish.com/pronounce/adhesive/english
 
@@ -20308,7 +8296,7 @@ The adhesive process must prevent copper foil edges from lifting.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
 
-## 782. weight estimate
+## 320. weight estimate
 
 **Pronunciation:** /weɪt ˈestɪmət/ | https://youglish.com/pronounce/weight%20estimate/english
 
@@ -20334,7 +8322,7 @@ This weight estimate does not include adhesive or installation loss.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 783. circumference
+## 321. circumference
 
 **Pronunciation:** /sərˈkʌmfərəns/ | https://youglish.com/pronounce/circumference/english
 
@@ -20360,7 +8348,7 @@ The circumference is calculated from the ring diameter.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 784. flight article
+## 322. flight article
 
 **Pronunciation:** /flaɪt ˈɑːrtɪkəl/ | https://youglish.com/pronounce/flight%20article/english
 
@@ -20386,7 +8374,7 @@ Prototype weights may differ from the flight article weight.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 785. subject to final confirmation
+## 323. subject to final confirmation
 
 **Pronunciation:** /ˈsʌbdʒekt tuː ˈfaɪnəl ˌkɑːnfərˈmeɪʃən/
 
@@ -20412,7 +8400,7 @@ The bonding method is subject to final confirmation by the structural team.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
 
-## 786. functional degradation
+## 324. functional degradation
 
 **Pronunciation:** /ˈfʌŋkʃənl ˌdeɡrəˈdeɪʃn/ | https://youglish.com/pronounce/functional%20degradation/english
 
@@ -20438,7 +8426,7 @@ Mission-critical functions should have no functional degradation during Electrom
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
 
-## 787. stitching
+## 325. stitching
 
 **Pronunciation:** /ˈstɪtʃɪŋ/ | https://youglish.com/pronounce/stitching/english
 
@@ -20464,7 +8452,7 @@ RF 敏感區應使用較短的 縫合搭接 間距。
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 788. preliminary assumption
+## 326. preliminary assumption
 
 **Pronunciation:** /prɪˈlɪməneri əˈsʌmpʃən/
 
@@ -20490,7 +8478,7 @@ This grounding layout is based on a preliminary assumption.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 125
 
-## 789. preliminarily
+## 327. preliminarily
 
 **Pronunciation:** /prɪˌlɪməˈnerəli/
 
@@ -20516,7 +8504,7 @@ The acceptance values were preliminarily defined for discussion.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 790. self-compatibility
+## 328. self-compatibility
 
 **Pronunciation:** /self kəmˌpæt̬.əˈbɪl.ə.t̬i/
 
@@ -20542,7 +8530,7 @@ Self-compatibility problems often appear when multiple radios operate together.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 791. tinned copper
+## 329. tinned copper
 
 **Pronunciation:** /tɪnd ˈkɑːpər/ | https://youglish.com/pronounce/tinned%20copper/english
 
@@ -20568,7 +8556,7 @@ Tinned copper can improve corrosion resistance compared with bare copper.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 792. inspection
+## 330. inspection
 
 **Pronunciation:** /ɪnˈspek.ʃən/
 
@@ -20594,7 +8582,7 @@ Visual inspection alone is not sufficient for bonding verification.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 135
 
-## 793. acceptance criteria
+## 331. acceptance criteria
 
 **Pronunciation:** /əkˈsep.təns kraɪˈtɪr.i.ə/
 
@@ -20620,7 +8608,7 @@ Bonding resistance limits should be part of the acceptance criteria.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 794. coax shield
+## 332. coax shield
 
 **Pronunciation:** /ˈkoʊ.æks ʃiːld/
 
@@ -20646,7 +8634,7 @@ Poor coax shield bonding may cause RF leakage.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 141
 
-## 795. conductive chassis
+## 333. conductive chassis
 
 **Pronunciation:** /kənˈdʌk.tɪv ˈʃæs.i/
 
@@ -20672,7 +8660,7 @@ Without a conductive chassis, shield termination becomes more difficult.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 136
 
-## 796. enclosure
+## 334. enclosure
 
 **Pronunciation:** /ɪnˈkloʊ.ʒɚ/
 
@@ -20698,7 +8686,7 @@ A floating enclosure may increase radiated emissions.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.4 Shock, fault, and ignitable vapor protection，p. 148
 
-## 797. umbilical transient
+## 335. umbilical transient
 
 **Pronunciation:** /ʌmˈbɪl.ɪ.kəl ˈtræn.zi.ənt/
 
@@ -20724,7 +8712,7 @@ The avionics power input must tolerate umbilical transients.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 798. applicable standards
+## 336. applicable standards
 
 **Pronunciation:** /ˈæp.lɪ.kə.bəl ˈstæn.dɚdz/
 
@@ -20750,7 +8738,7 @@ Applicable standards should be listed before test planning begins.
 
 **Source:** 主題參考｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 109
 
-## 799. compliance
+## 337. compliance
 
 **Pronunciation:** /kəmˈplaɪ.əns/
 
@@ -20776,7 +8764,7 @@ Box-level compliance does not guarantee system-level compliance.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.7 Subsystems and equipment electromagnetic interference (EMI)，p. 108
 
-## 800. geometry
+## 338. geometry
 
 **Pronunciation:** /dʒiˈɑːmətri/ | https://youglish.com/pronounce/geometry/english
 
@@ -20801,6 +8789,12018 @@ Incorrect geometry will lead to an incorrect weight estimate.
 幾何尺寸錯誤會導致重量估算錯誤。
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
+
+## 339. dictate
+
+**Pronunciation:** /dɪkˈteɪt/
+
+**Chinese meaning:** 規定；命令；指定
+
+**Category:** Requirements & Process
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The designer does not need to dictate how manufacturing performs the bonding task.
+
+設計師不需要規定製造單位如何執行 搭接 作業。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The specification may dictate the required test method.
+
+規範可能會指定所需的測試方法。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.4 Performance Requirements，p. 18
+
+## 340. entail
+
+**Pronunciation:** /ɪnˈteɪl/
+
+**Chinese meaning:** 涉及；包含；需要
+
+**Category:** Requirements & Process
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The engineer should understand what the task entails.
+
+工程師應了解這項任務包含哪些工作。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+This design change may entail additional verification.
+
+這項設計變更可能需要額外驗證。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，6 Electrically initiated devices (EID). Yes，p. 64
+
+## 341. preferred method
+
+**Pronunciation:** /prɪˈfɜːrd ˈmeθəd/
+
+**Chinese meaning:** 優先採用的方法
+
+**Category:** Requirements & Process
+
+**Difficulty:** 3
+
+**Example 1**
+
+A preferred method is the selected option when several methods are acceptable.
+
+優先採用的方法是在多種可接受方法中選定的方式。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The preferred method is noted on the design when one option is better.
+
+當某個選項較佳時，優先採用的方法會註記在設計中。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+## 342. mechanical designer
+
+**Pronunciation:** /məˈkænɪkəl dɪˈzaɪnər/
+
+**Chinese meaning:** 機械設計人員
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the mechanical designer during requirements development.
+
+設計團隊在需求開發期間會考量機械設計人員。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The design team reviews "mechanical designer" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「機械設計人員」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+## 343. electrical bonding requirement
+
+**Pronunciation:** /ɪˈlɛktrɪkəl ˈbɑndɪŋ rɪkˈwaɪrmənt/
+
+**Chinese meaning:** 電氣接合要求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the electrical bonding requirement during requirements development.
+
+設計團隊在需求開發期間會考量電氣接合要求。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The design team reviews "electrical bonding requirement" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「電氣接合要求」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+## 344. space vehicle
+
+**Pronunciation:** /speɪs ˈviɪkəl/
+
+**Chinese meaning:** 太空載具
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the space vehicle during requirements development.
+
+設計團隊在需求開發期間會考量太空載具。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The design team reviews "space vehicle" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「太空載具」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+## 345. manufacturing organization
+
+**Pronunciation:** /ˌmænjəˈfækʧərɪŋ ˌɔrgənəˈzeɪʃən/
+
+**Chinese meaning:** 製造組織
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the manufacturing organization during requirements development.
+
+設計團隊在需求開發期間會考量製造組織。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The design team reviews "manufacturing organization" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「製造組織」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+## 346. design preference
+
+**Pronunciation:** /dɪˈzaɪn ˈprɛfərəns/
+
+**Chinese meaning:** 設計偏好
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the design preference during requirements development.
+
+設計團隊在需求開發期間會考量設計偏好。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The design team reviews "design preference" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「設計偏好」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+## 347. design option
+
+**Pronunciation:** /dɪˈzaɪn ˈɔpʃən/
+
+**Chinese meaning:** 設計選項
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the design option during requirements development.
+
+設計團隊在需求開發期間會考量設計選項。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The design team reviews "design option" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「設計選項」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+## 348. applicable requirement
+
+**Pronunciation:** /ˈæpləkəbəl rɪkˈwaɪrmənt/
+
+**Chinese meaning:** 適用要求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the applicable requirement during requirements development.
+
+設計團隊在需求開發期間會考量適用要求。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+**Example 2**
+
+The design team reviews "applicable requirement" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「適用要求」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.1 PURPOSE，p. 7
+
+## 349. bonding road map
+
+**Pronunciation:** /ˈbɑndɪŋ roʊd mæp/
+
+**Chinese meaning:** 接合設計路線圖
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the bonding road map during requirements development.
+
+設計團隊在需求開發期間會考量接合設計路線圖。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
+
+**Example 2**
+
+The design team reviews "bonding road map" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「接合設計路線圖」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
+
+## 350. mechanical design
+
+**Pronunciation:** /məˈkænɪkəl dɪˈzaɪn/
+
+**Chinese meaning:** 機械設計
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the mechanical design during requirements development.
+
+設計團隊在需求開發期間會考量機械設計。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
+
+**Example 2**
+
+The design team reviews "mechanical design" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「機械設計」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.2 ORGANIZATION，p. 7
+
+## 351. assumption
+
+**Pronunciation:** /əˈsʌmpʃən/
+
+**Chinese meaning:** 假設
+
+**Category:** Engineering General
+
+**Difficulty:** 2
+
+**Example 1**
+
+The table values are assumptions, not final acceptance limits.
+
+表格數值是假設，不是最終驗收限制。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.2 Hazards of electromagnetic radiation to fuel (HERF)，p. 127
+
+**Example 2**
+
+Every design assumption should be reviewed with the consultant.
+
+每個設計假設都應與顧問確認。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 125
+
+## 352. requirements flowdown
+
+**Pronunciation:** /rɪˈkwaɪərmənts ˈfloʊdaʊn/
+
+**Chinese meaning:** 需求逐層分解與下達
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+Requirements flowdown is an iterative process across system levels.
+
+需求逐層分解與下達是在各系統層級間反覆進行的流程。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+**Example 2**
+
+Clear requirements flowdown is important for every design team.
+
+清楚的需求逐層下達對每個設計團隊都很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+## 353. iterative process
+
+**Pronunciation:** /ˈɪtərˌeɪtɪv ˈprɔˌsɛs/
+
+**Chinese meaning:** 反覆迭代流程
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the iterative process during requirements development.
+
+設計團隊在需求開發期間會考量反覆迭代流程。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+**Example 2**
+
+The design team reviews "iterative process" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「反覆迭代流程」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+## 354. requirement validation
+
+**Pronunciation:** /rɪkˈwaɪrmənt ˌvæləˈdeɪʃən/
+
+**Chinese meaning:** 需求驗證
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the requirement validation during requirements development.
+
+設計團隊在需求開發期間會考量需求驗證。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+**Example 2**
+
+The design team reviews "requirement validation" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「需求驗證」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+## 355. requirements analysis
+
+**Pronunciation:** /rɪkˈwaɪrmənts æˈnælɪsɪs/
+
+**Chinese meaning:** 需求分析
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the requirements analysis during requirements development.
+
+設計團隊在需求開發期間會考量需求分析。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+**Example 2**
+
+The design team reviews "requirements analysis" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「需求分析」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+## 356. requirement adjustment
+
+**Pronunciation:** /rɪkˈwaɪrmənt əˈʤəstmənt/
+
+**Chinese meaning:** 需求調整
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the requirement adjustment during requirements development.
+
+設計團隊在需求開發期間會考量需求調整。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+**Example 2**
+
+The design team reviews "requirement adjustment" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「需求調整」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+## 357. design progress
+
+**Pronunciation:** /dɪˈzaɪn ˈprɑˌgrɛs/
+
+**Chinese meaning:** 設計進展
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the design progress during requirements development.
+
+設計團隊在需求開發期間會考量設計進展。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+**Example 2**
+
+The design team reviews "design progress" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「設計進展」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3 REQUIREMENTS DEVELOPMENT AND FLOWDOWN，p. 7
+
+## 358. mission requirement
+
+**Pronunciation:** /ˈmɪʃən rɪˈkwaɪərmənt/
+
+**Chinese meaning:** 任務需求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 3
+
+**Example 1**
+
+A mission requirement is usually defined at the highest level.
+
+任務需求通常在最高層級定義。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
+
+**Example 2**
+
+The mission requirement drives the system-level Electromagnetic Compatibility (EMC) design.
+
+任務需求會推動系統層級的 EMC 設計。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 163
+
+## 359. mission objective
+
+**Pronunciation:** /ˈmɪʃən əˈbʤɛktɪv/
+
+**Chinese meaning:** 任務目標
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the mission objective during requirements development.
+
+設計團隊在需求開發期間會考量任務目標。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.1 MISSION REQUIREMENTS，p. 7
+
+**Example 2**
+
+The design team reviews "mission objective" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「任務目標」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.1 MISSION REQUIREMENTS，p. 7
+
+## 360. system requirement
+
+**Pronunciation:** /ˈsɪstəm rɪˈkwaɪərmənt/
+
+**Chinese meaning:** 系統需求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 3
+
+**Example 1**
+
+The system requirement must be traceable to the mission objective.
+
+系統需求必須能追溯到任務目標。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 161
+
+**Example 2**
+
+A clear system requirement prevents different teams from using different assumptions.
+
+清楚的系統需求可避免不同團隊使用不同假設。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 54
+
+## 361. system requirements review
+
+**Pronunciation:** /ˈsɪstəm rɪkˈwaɪrmənts ˌrivˈju/
+
+**Chinese meaning:** 系統需求審查
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the system requirements review during requirements development.
+
+設計團隊在需求開發期間會考量系統需求審查。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
+
+**Example 2**
+
+The design team reviews "system requirements review" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「系統需求審查」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
+
+## 362. requirements baseline
+
+**Pronunciation:** /rɪkˈwaɪrmənts ˈbeɪsˌlaɪn/
+
+**Chinese meaning:** 需求基準
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the requirements baseline during requirements development.
+
+設計團隊在需求開發期間會考量需求基準。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
+
+**Example 2**
+
+The design team reviews "requirements baseline" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「需求基準」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.2 SYSTEM REQUIREMENTS，p. 7
+
+## 363. derived requirement
+
+**Pronunciation:** /dɪˈraɪvd rɪˈkwaɪərmənt/
+
+**Chinese meaning:** 衍生需求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+A derived requirement is created from system analysis and interfaces.
+
+衍生需求是由系統分析與介面關係所產生。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+Each derived requirement is part of the allocated baseline.
+
+每項衍生需求都是分配基準的一部分。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 364. producibility
+
+**Pronunciation:** /prəˌduːsəˈbɪləti/
+
+**Chinese meaning:** 可製造性
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+Producibility is the ability to manufacture a design consistently.
+
+可製造性是以一致方式製造設計的能力。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+Producibility is included when the allocated baseline is developed.
+
+建立分配基準時會納入可製造性。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 365. reliability
+
+**Pronunciation:** /rɪˌlaɪəˈbɪləti/
+
+**Chinese meaning:** 可靠度
+
+**Category:** Requirements & Process
+
+**Difficulty:** 3
+
+**Example 1**
+
+Reliability is the ability of a system to perform as intended.
+
+可靠度是系統依預期執行功能的能力。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+Reliability is considered with other derived requirements.
+
+可靠度會與其他衍生需求一併考量。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 366. supportability
+
+**Pronunciation:** /səˌpɔːrtəˈbɪləti/
+
+**Chinese meaning:** 支援性；維護支援能力
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+Supportability is the ability to maintain and support a system.
+
+支援性是維護與支援系統的能力。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+Supportability is part of the allocated design baseline.
+
+支援性是分配設計基準的一部分。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 367. physical hierarchy
+
+**Pronunciation:** /ˈfɪzɪkəl ˈhaɪərɑːrki/
+
+**Chinese meaning:** 實體階層
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+A physical hierarchy is an ordered structure of systems and components.
+
+實體階層是系統與元件的有序結構。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The lowest level of the physical hierarchy is assigned to a design team.
+
+實體階層的最底層會分配給設計團隊負責。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 368. design-to requirement
+
+**Pronunciation:** /dɪˈzaɪn tuː rɪˈkwaɪərmənt/
+
+**Chinese meaning:** 設計必須符合的需求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+A design-to requirement is a requirement that directly controls the design.
+
+設計必須符合的需求會直接約束設計。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+Each design-to requirement is defined in the allocated baseline.
+
+每項設計必須符合的需求都定義於分配基準中。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 369. requirement allocation
+
+**Pronunciation:** /rɪˈkwaɪərmənt ˌæləˈkeɪʃən/
+
+**Chinese meaning:** 需求分配
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+Requirement allocation is the process of assigning requirements to system elements.
+
+需求分配是將需求指派給系統元素的流程。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+Clear requirement allocation is necessary before detailed design begins.
+
+開始詳細設計前，清楚的需求分配是必要的。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 370. design responsibility
+
+**Pronunciation:** /dɪˈzaɪn rɪˌspɑːnsəˈbɪləti/
+
+**Chinese meaning:** 設計責任
+
+**Category:** Requirements & Process
+
+**Difficulty:** 3
+
+**Example 1**
+
+Design responsibility is assigned to the team that develops each component.
+
+設計責任會指派給負責開發各元件的團隊。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+Each design responsibility is defined at the bottom of the physical hierarchy.
+
+每項設計責任都會在實體階層的最底層定義。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER，p. 8
+
+## 371. allocated baseline
+
+**Pronunciation:** /ˈæləkeɪtɪd ˈbeɪslaɪn/
+
+**Chinese meaning:** 分配基準；配置基準
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The allocated baseline defines the design-to requirements.
+
+分配基準定義了設計所需符合的要求。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
+
+**Example 2**
+
+Each subsystem should follow the allocated baseline.
+
+每個子系統都應遵循分配基準。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 4
+
+## 372. functional analysis
+
+**Pronunciation:** /ˈfʌŋkʃənəl əˈnæləsɪs/
+
+**Chinese meaning:** 功能分析
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+Functional analysis breaks a high-level requirement into detailed functions.
+
+功能分析會把高層級需求拆成詳細功能。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
+
+**Example 2**
+
+The team used functional analysis to define bonding interfaces.
+
+團隊使用功能分析來定義接合介面。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
+
+## 373. interface constraint
+
+**Pronunciation:** /ˈɪntərfeɪs kənˈstreɪnt/
+
+**Chinese meaning:** 介面限制；介面約束
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The interface constraint defines how the equipment is mounted and connected.
+
+介面限制定義設備如何安裝與連接。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
+
+**Example 2**
+
+Bonding points should be included as interface constraints.
+
+接合點應納入介面限制中。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
+
+## 374. traceable
+
+**Pronunciation:** /ˈtreɪsəbəl/
+
+**Chinese meaning:** 可追溯的
+
+**Category:** Requirements & Process
+
+**Difficulty:** 3
+
+**Example 1**
+
+Each measurement result should be traceable to a specific joint.
+
+每個量測結果都應可追溯到特定接點。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.11 Verification，p. 46
+
+**Example 2**
+
+Requirements should be traceable from system level to design drawings.
+
+要求應可從系統層級追溯到設計圖面。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT & SUBELEMENT DESIGNER (The，p. 8
+
+## 375. system technical requirement
+
+**Pronunciation:** /ˈsɪstəm ˈtɛknɪkəl rɪkˈwaɪrmənt/
+
+**Chinese meaning:** 系統技術要求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the system technical requirement during requirements development.
+
+設計團隊在需求開發期間會考量系統技術要求。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "system technical requirement" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「系統技術要求」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 376. functional architecture
+
+**Pronunciation:** /ˈfəŋkʃənəl ˈɑrkəˌtɛkʧər/
+
+**Chinese meaning:** 功能架構
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the functional architecture during requirements development.
+
+設計團隊在需求開發期間會考量功能架構。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "functional architecture" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「功能架構」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 377. product technical requirement
+
+**Pronunciation:** /ˈprɑdəkt ˈtɛknɪkəl rɪkˈwaɪrmənt/
+
+**Chinese meaning:** 產品技術要求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the product technical requirement during requirements development.
+
+設計團隊在需求開發期間會考量產品技術要求。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "product technical requirement" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「產品技術要求」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 378. technical constraint
+
+**Pronunciation:** /ˈtɛknɪkəl kənˈstreɪnt/
+
+**Chinese meaning:** 技術限制條件
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the technical constraint during requirements development.
+
+設計團隊在需求開發期間會考量技術限制條件。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "technical constraint" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「技術限制條件」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 379. design team
+
+**Pronunciation:** /dɪˈzaɪn tim/
+
+**Chinese meaning:** 設計團隊
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the design team during requirements development.
+
+設計團隊在需求開發期間會考量設計團隊。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "design team" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「設計團隊」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 380. subcontractor
+
+**Pronunciation:** /səbˈkɑnˌtræktər/
+
+**Chinese meaning:** 分包商
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the subcontractor during requirements development.
+
+設計團隊在需求開發期間會考量分包商。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "subcontractor" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「分包商」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 381. component development
+
+**Pronunciation:** /kəmˈpoʊnənt dɪˈvɛləpmənt/
+
+**Chinese meaning:** 元件開發
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the component development during requirements development.
+
+設計團隊在需求開發期間會考量元件開發。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "component development" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「元件開發」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 382. allocation process
+
+**Pronunciation:** /ˌæləˈkeɪʃən ˈprɔˌsɛs/
+
+**Chinese meaning:** 分配流程
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the allocation process during requirements development.
+
+設計團隊在需求開發期間會考量分配流程。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "allocation process" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「分配流程」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 383. system element
+
+**Pronunciation:** /ˈsɪstəm ˈɛləmənt/
+
+**Chinese meaning:** 系統元素
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the system element during requirements development.
+
+設計團隊在需求開發期間會考量系統元素。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+**Example 2**
+
+The design team reviews "system element" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「系統元素」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.3.3 REQUIREMENTS FOR THE ELEMENT AND SUBELEMENT DESIGNER，p. 8
+
+## 384. electromagnetic environment
+
+**Pronunciation:** /ɪˌlektroʊmæɡˈnetɪk ɪnˈvaɪrənmənt/
+
+**Chinese meaning:** 電磁環境
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 4
+
+**Example 1**
+
+The launch vehicle is exposed to a severe electromagnetic environment.
+
+運載火箭會暴露在嚴苛的電磁環境中。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.2.1.1 Specifications, standards, and handbooks，p. 42
+
+**Example 2**
+
+The electromagnetic environment includes onboard and external sources.
+
+電磁環境包含機載與外部來源。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 62
+
+## 385. onboard
+
+**Pronunciation:** /ˈɑːnbɔːrd/
+
+**Chinese meaning:** 機載的；機上的
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 3
+
+**Example 1**
+
+Onboard electronics can generate unintentional RF noise.
+
+機載電子設備可能產生非預期 RF 雜訊。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.14.1 Emission control (EMCON)，p. 156
+
+**Example 2**
+
+The onboard power system must not disturb sensitive receivers.
+
+機載電源系統不應干擾敏感接收器。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
+
+## 386. external source
+
+**Pronunciation:** /ɪkˈstɜːrnəl sɔːrs/
+
+**Chinese meaning:** 外部來源
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 3
+
+**Example 1**
+
+An external source may couple RF energy into the vehicle harness.
+
+外部來源可能把 RF 能量耦合進載具線路。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.2 Hazards of electromagnetic radiation to fuel (HERF)，p. 126
+
+**Example 2**
+
+Pad RF transmitters are one possible external source.
+
+發射場 RF 發射機是一種可能的外部來源。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 76
+
+## 387. essential
+
+**Pronunciation:** /ɪˈsenʃəl/
+
+**Chinese meaning:** 必要的；不可或缺的
+
+**Category:** General Engineering
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Electrical continuity is essential across mechanical joints.
+
+機械接合處的電氣連續性是必要的。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+**Example 2**
+
+A low-impedance path is essential for RF bonding.
+
+低阻抗路徑對 RF 搭接 是必要的。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+## 388. equipotential
+
+**Pronunciation:** /ˌiːkwɪpəˈtenʃəl/
+
+**Chinese meaning:** 等電位的
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 4
+
+**Example 1**
+
+The goal is to make the structure as equipotential as practical.
+
+目標是讓結構盡可能接近等電位。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+**Example 2**
+
+An equipotential reference reduces unwanted voltage differences.
+
+等電位參考可減少非預期電位差。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+## 389. inadvertently
+
+**Pronunciation:** /ˌɪnədˈvɜːrtəntli/
+
+**Chinese meaning:** 無意地；不慎地
+
+**Category:** Safety & Fault Protection
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+Primary power may be inadvertently shorted to the enclosure.
+
+主電源可能不慎短路到外殼。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+**Example 2**
+
+Do not place the strap where it can be inadvertently damaged.
+
+不要將 搭接帶 放在可能被不慎損壞的位置。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.4 Electrical and electronic subsystems，p. 123
+
+## 390. interference
+
+**Pronunciation:** /ˌɪntərˈfɪrəns/
+
+**Chinese meaning:** 干擾
+
+**Category:** Electromagnetic Compatibility (EMC) / Electromagnetic Interference (EMI)
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+High currents can create electromagnetic interference.
+
+高電流可能產生電磁干擾。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+**Example 2**
+
+Shielding reduces interference coupled into sensitive equipment.
+
+屏蔽 可降低耦合進敏感設備的干擾。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
+
+## 391. subassembly
+
+**Pronunciation:** /ˌsʌbəˈsembli/
+
+**Chinese meaning:** 次組件；子組裝件
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+Every subassembly should have electrical continuity to the next higher assembly.
+
+每個次組件都應與上一層組件具有電氣連續性。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+**Example 2**
+
+The avionics panel is treated as a subassembly of the ring.
+
+航電板可視為航電環的一個次組件。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+## 392. plumbing
+
+**Pronunciation:** /ˈplʌmɪŋ/
+
+**Chinese meaning:** 管路；管線系統
+
+**Category:** Vehicle Structure & Systems
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Metallic plumbing can carry lightning current.
+
+金屬管路可能承載雷擊電流。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+**Example 2**
+
+The fuel plumbing must be reviewed for bonding continuity.
+
+燃料管路必須審查 搭接 連續性。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+## 393. program requirement
+
+**Pronunciation:** /ˈproʊˌgræm rɪkˈwaɪrmənt/
+
+**Chinese meaning:** 計畫要求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the program requirement during requirements development.
+
+設計團隊在需求開發期間會考量計畫要求。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
+
+**Example 2**
+
+The design team reviews "program requirement" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「計畫要求」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
+
+## 394. project requirement
+
+**Pronunciation:** /ˈprɑʤɛkt rɪkˈwaɪrmənt/
+
+**Chinese meaning:** 專案要求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the project requirement during requirements development.
+
+設計團隊在需求開發期間會考量專案要求。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
+
+**Example 2**
+
+The design team reviews "project requirement" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「專案要求」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
+
+## 395. generic requirement
+
+**Pronunciation:** /ʤəˈnɛrɪk rɪkˈwaɪrmənt/
+
+**Chinese meaning:** 通用要求
+
+**Category:** Requirements & Process
+
+**Difficulty:** 4
+
+**Example 1**
+
+The design team considers the generic requirement during requirements development.
+
+設計團隊在需求開發期間會考量通用要求。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
+
+**Example 2**
+
+The design team reviews "generic requirement" before the bonding requirement is released.
+
+設計團隊會在電氣接合要求發行前考量「通用要求」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
+
+## 396. specific
+
+**Pronunciation:** /spəˈsɪfɪk/
+
+**Chinese meaning:** 特定的；明確的
+
+**Category:** Requirements & Process
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Specific bonding requirements apply to each hardware item.
+
+每項硬體都適用特定的接合要求。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11.3 Mechanical interfaces，p. 145
+
+**Example 2**
+
+Program documents may include requirements for a specific project.
+
+計畫文件可能包含特定專案的要求。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1.5 GENERAL REQUIREMENTS，p. 9
+
+## 397. incorporate
+
+**Pronunciation:** /ɪnˈkɔːrpəreɪt/
+
+**Chinese meaning:** 納入；整合；包含
+
+**Category:** Design Integration
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The designer must incorporate mechanical and thermal requirements.
+
+設計師必須納入機械與熱要求。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
+
+**Example 2**
+
+The panel design should incorporate dedicated bonding points.
+
+板件設計應納入專用 搭接 點。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
+
+## 398. electrical bond
+
+**Pronunciation:** /ɪˈlektrɪkəl bɑːnd/
+
+**Chinese meaning:** 電氣接合
+
+**Category:** Bonding Design
+
+**Difficulty:** 3
+
+**Example 1**
+
+An electrical bond is a conductive connection between two items.
+
+電氣接合是兩個物件之間的導電連接。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
+
+**Example 2**
+
+A reliable electrical bond is necessary for current return and protection.
+
+可靠的電氣接合對電流回路與防護很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
+
+## 399. bond classification
+
+**Pronunciation:** /bɑːnd ˌklæsɪfɪˈkeɪʃən/
+
+**Chinese meaning:** 接合分類
+
+**Category:** Bonding Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+A bond classification is based on the purpose of the electrical bond.
+
+接合分類是依電氣接合的用途決定。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
+
+**Example 2**
+
+Each bond classification is associated with different electrical characteristics.
+
+每種接合分類都對應不同的電氣特性。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 11
+
+## 400. characteristics
+
+**Pronunciation:** /ˌkærəktəˈrɪstɪks/
+
+**Chinese meaning:** 特性；特徵
+
+**Category:** General Engineering
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Each bond class has different characteristics.
+
+每一種搭接類別 都有不同特性。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.3 External RF EME，p. 77
+
+**Example 2**
+
+Material characteristics affect bonding performance.
+
+材料特性會影響 搭接 性能。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，5.1 Margins，p. 18
+
+## 401. shock hazard
+
+**Pronunciation:** /ʃɑːk ˈhæzərd/
+
+**Chinese meaning:** 電擊危害；觸電風險
+
+**Category:** Safety & Fault Protection
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+A floating chassis can become a shock hazard.
+
+浮接 機殼 可能變成電擊危害。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11.4 Shock, fault, and ignitable vapor protection，p. 148
+
+**Example 2**
+
+Class H bonding reduces the shock hazard during a fault.
+
+H 類搭接 可降低故障時的電擊危害。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 12
+
+## 402. current return path
+
+**Pronunciation:** /ˈkɜːrənt rɪˈtɜːrn pæθ/
+
+**Chinese meaning:** 電流回流路徑
+
+**Category:** Electrical Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+A dedicated current return path is preferred for power circuits.
+
+電源電路最好使用專用的電流回流路徑。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
+
+**Example 2**
+
+Do not rely on the composite panel as the current return path.
+
+不要依賴複材板作為電流回流路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
+
+## 403. dedicated
+
+**Pronunciation:** /ˈdedɪkeɪtɪd/
+
+**Chinese meaning:** 專用的；專門的
+
+**Category:** Power & Return Path
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Use a dedicated power return instead of relying on structure.
+
+使用專用電源回流，而不是依賴結構。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
+
+**Example 2**
+
+A dedicated bonding pad simplifies inspection.
+
+專用 搭接墊 可簡化檢查。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
+
+## 404. coordination
+
+**Pronunciation:** /koʊˌɔːrdɪˈneɪʃən/
+
+**Chinese meaning:** 協調；協同作業
+
+**Category:** Team Coordination
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Coordination with the power distribution designer may be required.
+
+可能需要與電源分配設計工程師協調。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
+
+**Example 2**
+
+Good coordination between Electromagnetic Compatibility (EMC) and structural teams reduces rework.
+
+EMC 與結構團隊良好協調可減少重工。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.15 EM spectrum compatibility，p. 163
+
+## 405. especially
+
+**Pronunciation:** /ɪˈspeʃəli/
+
+**Chinese meaning:** 尤其；特別是
+
+**Category:** General English
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Large systems, especially those with Electromagnetic Interference (EMI) concerns, need a dedicated return.
+
+大型系統，尤其是有 EMI 疑慮者，需要專用回流。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
+
+**Example 2**
+
+This is especially important near fuel systems.
+
+這在燃料系統附近尤其重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 12
+
+## 406. voltage drop
+
+**Pronunciation:** /ˈvoʊltɪdʒ drɑːp/
+
+**Chinese meaning:** 壓降
+
+**Category:** Electrical Design
+
+**Difficulty:** 3
+
+**Example 1**
+
+The voltage drop must be controlled in the power return path.
+
+電源回流路徑中的壓降必須受到控制。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.2 Power Current Return，p. 30
+
+**Example 2**
+
+Excessive voltage drop may reduce equipment margin.
+
+過大的壓降可能降低設備裕度。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
+
+## 407. rely on
+
+**Pronunciation:** /rɪˈlaɪ ɑːn/
+
+**Chinese meaning:** 依賴；仰賴
+
+**Category:** Power & Return Path
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Do not rely on the vehicle structure as the primary power return.
+
+不要依賴載具結構作為主要電源回流路徑。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic，p. 35
+
+**Example 2**
+
+Bonding jumpers should not rely on adjacent parts for their connection.
+
+搭接跨接線 不應依賴相鄰零件形成連接。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.1.2 Bond Straps，p. 25
+
+## 408. power current return
+
+**Pronunciation:** /paʊər ˈkɑrənt rɪˈtərn/
+
+**Chinese meaning:** 電源電流回流
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the power current return while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估電源電流回流。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
+
+**Example 2**
+
+The designer reviews "power current return" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「電源電流回流」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
+
+## 409. intentional current
+
+**Pronunciation:** /ˌɪnˈtɛnʃənəl ˈkɑrənt/
+
+**Chinese meaning:** 預期電流
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the intentional current while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估預期電流。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
+
+**Example 2**
+
+The designer reviews "intentional current" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「預期電流」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
+
+## 410. dedicated power return
+
+**Pronunciation:** /ˈdɛdəkeɪtəd paʊər rɪˈtərn/
+
+**Chinese meaning:** 專用電源回流
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the dedicated power return while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估專用電源回流。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
+
+**Example 2**
+
+The designer reviews "dedicated power return" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「專用電源回流」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH BONDING，p. 12
+
+## 411. vapor
+
+**Pronunciation:** /ˈveɪpər/
+
+**Chinese meaning:** 蒸氣
+
+**Category:** Safety & Hazardous Areas
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Fuel vapors can ignite if sparks occur.
+
+若產生火花，燃料蒸氣可能被點燃。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 98
+
+**Example 2**
+
+Joints near vapors require special attention.
+
+靠近蒸氣的接合處需要特別注意。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 138
+
+## 412. DC bond resistance
+
+**Pronunciation:** /ˌdiː ˈsiː bɑːnd rɪˈzɪstəns/
+
+**Chinese meaning:** 直流接合電阻
+
+**Category:** Bonding Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+DC bond resistance is measured across an electrical joint.
+
+直流接合電阻是在電氣接點兩端量測。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，TABLE I SUMMARY OF ELECTRICAL BONDING CLASSES，p. 12
+
+**Example 2**
+
+The allowed DC bond resistance is different for each bond class.
+
+各接合分類允許的直流接合電阻不同。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，TABLE I SUMMARY OF ELECTRICAL BONDING CLASSES，p. 12
+
+## 413. power return bond
+
+**Pronunciation:** /ˈpaʊər rɪˈtɜːrn bɑːnd/
+
+**Chinese meaning:** 電源回流接合
+
+**Category:** Bonding Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+A power return bond is used to carry intentional current through structure.
+
+電源回流接合用於讓預定電流經結構回流。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATHS (CLASS C) BONDING，p. 13
+
+**Example 2**
+
+A power return bond is sized for current and voltage-drop limits.
+
+電源回流接合會依電流與壓降限制決定尺寸。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATHS (CLASS C) BONDING，p. 13
+
+## 414. achieve
+
+**Pronunciation:** /əˈtʃiːv/
+
+**Chinese meaning:** 達成；實現
+
+**Category:** Requirements & Process
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Proper bonding helps achieve the shielding objective.
+
+適當的 搭接 有助於達成 屏蔽 目標。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2.4 Induced levels at antenna ports of antenna-connected receivers，p. 74
+
+**Example 2**
+
+To achieve low resistance, remove nonconductive coatings from the faying surface.
+
+為達成低電阻，需移除接合面的非導電塗層。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
+
+## 415. intent of
+
+**Pronunciation:** /ɪnˈtent əv/
+
+**Chinese meaning:** ……的目的；……的意圖
+
+**Category:** Requirements & Process
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The intent of a Class H bond is to prevent shock hazards.
+
+H 類搭接 的目的在於防止電擊危害。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
+
+**Example 2**
+
+Understand the intent of the requirement before selecting a method.
+
+選擇方法前，要先理解要求的目的。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.1 Margins，p. 56
+
+## 416. fault current
+
+**Pronunciation:** /fɔːlt ˈkɜːrənt/
+
+**Chinese meaning:** 故障電流
+
+**Category:** Electrical Safety
+
+**Difficulty:** 4
+
+**Example 1**
+
+The structure must carry fault current until the protection device opens.
+
+結構必須承載故障電流，直到保護裝置動作斷開。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
+
+**Example 2**
+
+A small contact area may overheat under fault current.
+
+接觸面積太小可能在故障電流下過熱。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
+
+## 417. shock-hazard bond
+
+**Pronunciation:** /ˈʃɑːk ˌhæzərd bɑːnd/
+
+**Chinese meaning:** 觸電危害防護接合
+
+**Category:** Bonding Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+A shock-hazard bond is used to protect personnel from exposed voltage.
+
+觸電危害防護接合用於保護人員免受外露電壓危害。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
+
+**Example 2**
+
+A shock-hazard bond is required to carry fault current safely.
+
+觸電危害防護接合必須能安全承載故障電流。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
+
+## 418. chassis
+
+**Pronunciation:** /ˈʃæsi/
+
+**Chinese meaning:** 機殼；底盤
+
+**Category:** Electrical Safety
+
+**Difficulty:** 3
+
+**Example 1**
+
+The chassis should be connected to the reference plane.
+
+機殼應連接到參考平面。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION (CLASS H) BONDING，p. 13
+
+**Example 2**
+
+A powered chassis must have a safe fault-current path.
+
+有供電的機殼必須具有安全的故障電流路徑。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
+
+## 419. accidental
+
+**Pronunciation:** /ˌæksɪˈdentəl/
+
+**Chinese meaning:** 意外的；非預期的
+
+**Category:** Safety & Fault Protection
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+An accidental fault may place primary power on the equipment enclosure.
+
+意外故障可能使設備外殼帶有主電源電壓。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 149
+
+**Example 2**
+
+Proper bonding provides a safe path for accidental current.
+
+適當的 搭接 可為意外電流提供安全路徑。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.3 Hazards of electromagnetic radiation to ordnance (HERO)，p. 129
+
+## 420. protective device
+
+**Pronunciation:** /prəˈtɛktɪv dɪˈvaɪs/
+
+**Chinese meaning:** 保護裝置
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the protective device while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估保護裝置。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "protective device" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「保護裝置」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+## 421. upstream protective device
+
+**Pronunciation:** /ˈəpˈstrim prəˈtɛktɪv dɪˈvaɪs/
+
+**Chinese meaning:** 上游保護裝置
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the upstream protective device while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估上游保護裝置。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "upstream protective device" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「上游保護裝置」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+## 422. exposed case
+
+**Pronunciation:** /ɪkˈspoʊzd keɪs/
+
+**Chinese meaning:** 外露機殼
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the exposed case while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估外露機殼。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "exposed case" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「外露機殼」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+## 423. fire hazard
+
+**Pronunciation:** /faɪər ˈhæzərd/
+
+**Chinese meaning:** 火災危害
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the fire hazard while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估火災危害。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "fire hazard" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「火災危害」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+## 424. shock protection
+
+**Pronunciation:** /ʃɑk prəˈtɛkʃən/
+
+**Chinese meaning:** 電擊防護
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the shock protection while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估電擊防護。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "shock protection" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「電擊防護」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.2 SHOCK AND FAULT PROTECTION BONDING，p. 13
+
+## 425. RF impedance
+
+**Pronunciation:** /ˌɑːr ˈef ɪmˈpiːdəns/
+
+**Chinese meaning:** RF 阻抗；射頻阻抗
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 4
+
+**Example 1**
+
+RF impedance is more important than DC resistance for high-frequency bonding.
+
+對高頻接合而言，RF 阻抗比直流電阻更重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+The reference ring should minimize RF impedance.
+
+參考環應盡量降低 RF 阻抗。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 426. radio-frequency bond
+
+**Pronunciation:** /ˈreɪdioʊ ˈfriːkwənsi bɑːnd/
+
+**Chinese meaning:** 射頻接合
+
+**Category:** Bonding Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+A radio-frequency bond is designed for low impedance at high frequency.
+
+射頻接合是針對高頻低阻抗所設計。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+A radio-frequency bond is important for shields and filters.
+
+射頻接合對屏蔽與濾波器很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 427. low-inductance path
+
+**Pronunciation:** /loʊ ɪnˈdʌktəns pæθ/
+
+**Chinese meaning:** 低電感路徑
+
+**Category:** Bonding Design
+
+**Difficulty:** 5
+
+**Example 1**
+
+A low-inductance path is necessary for rapidly changing current.
+
+快速變化的電流需要低電感路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+A short and wide bond is a low-inductance path at high frequency.
+
+短而寬的接合在高頻下是低電感路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 428. nonconductive coating
+
+**Pronunciation:** /ˌnɑːnkənˈdʌktɪv ˈkoʊtɪŋ/
+
+**Chinese meaning:** 非導電塗層
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Nonconductive coating must be removed from the bonding area.
+
+非導電塗層必須從接合區域移除。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 Removal of Nonconductive Films or Finishes，p. 31
+
+**Example 2**
+
+A thin nonconductive coating can make a good joint electrically poor.
+
+薄薄的非導電塗層可能讓良好的機械接合變成差的電氣接合。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 429. foreign matter
+
+**Pronunciation:** /ˈfɔːrən ˈmætər/
+
+**Chinese meaning:** 異物；外來物
+
+**Category:** Manufacturing
+
+**Difficulty:** 3
+
+**Example 1**
+
+Foreign matter on the contact area can increase resistance.
+
+接觸區域上的異物會增加電阻。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+Remove all chips, dust, and foreign matter before assembly.
+
+組裝前應移除所有切屑、灰塵與異物。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 25
+
+## 430. micro-ohmmeter
+
+**Pronunciation:** /ˈmaɪkroʊ ˈoʊmˌmiːtər/
+
+**Chinese meaning:** 微歐姆計
+
+**Category:** Verification
+
+**Difficulty:** 4
+
+**Example 1**
+
+A micro-ohmmeter is used to measure very low bonding resistance.
+
+微歐姆計用於量測很低的接合電阻。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+Use a four-wire method with the micro-ohmmeter.
+
+使用微歐姆計時應採用四線式量測。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 431. historically
+
+**Pronunciation:** /hɪˈstɔːrɪkəli/
+
+**Chinese meaning:** 歷史上；過去以來
+
+**Category:** Technical Writing
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Historically, Class R bonding has been associated with 2.5 milliohms.
+
+歷史上，R 類搭接 通常與 2.5 mΩ 相關。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+Historically, DC resistance was used as a workmanship indicator.
+
+過去以來，DC 電阻常被用作品質指標。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 432. associated
+
+**Pronunciation:** /əˈsoʊʃieɪtɪd/
+
+**Chinese meaning:** 相關聯的；伴隨的
+
+**Category:** Technical Writing
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Class R bonding is associated with RF suppression performance.
+
+R 類搭接 與 RF 抑制性能相關。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+The risk is associated with high current and fast rise time.
+
+此風險與高電流及快速上升時間相關。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 95
+
+## 433. unfortunately
+
+**Pronunciation:** /ʌnˈfɔːrtʃənətli/
+
+**Chinese meaning:** 不幸的是；可惜的是
+
+**Category:** Technical Writing
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Unfortunately, low DC resistance does not guarantee low RF impedance.
+
+可惜的是，低 DC 電阻不保證低 RF 阻抗。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+Unfortunately, long straps can behave poorly at high frequency.
+
+可惜的是，長 搭接帶 在高頻下表現可能很差。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 434. relatively easy with
+
+**Pronunciation:** /ˈrelətɪvli ˈiːzi wɪð/
+
+**Chinese meaning:** 使用……相對容易
+
+**Category:** Technical Writing
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Measuring DC resistance is relatively easy with a micro-ohmmeter.
+
+使用 微歐姆計 量測 DC 電阻相對容易。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+Bond inspection is relatively easy with clear drawing notes.
+
+有清楚圖面註記時，搭接 檢查相對容易。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 435. realistically
+
+**Pronunciation:** /ˌriːəˈlɪstɪkli/
+
+**Chinese meaning:** 實際上；務實地
+
+**Category:** Design Feasibility
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+A direct RF bond may not be realistically obtained with shock mounts.
+
+使用 隔振座 時，直接 RF 搭接 可能實際上無法達成。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+Choose a method that can be realistically manufactured and inspected.
+
+選擇能實際製造與檢查的方法。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+## 436. radio frequency current
+
+**Pronunciation:** /ˈreɪdiˌoʊ ˈfrikwənsi ˈkɑrənt/
+
+**Chinese meaning:** 射頻電流
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the radio frequency current while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估射頻電流。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "radio frequency current" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「射頻電流」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
+
+## 437. shielding effectiveness
+
+**Pronunciation:** /ˈʃildɪŋ ˈifɛktɪvnəs/
+
+**Chinese meaning:** 屏蔽效能
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the shielding effectiveness while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估屏蔽效能。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "shielding effectiveness" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「屏蔽效能」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
+
+## 438. frequency of interest
+
+**Pronunciation:** /ˈfrikwənsi əv ˈɪntəˌrɛst/
+
+**Chinese meaning:** 關注頻率
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the frequency of interest while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估關注頻率。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "frequency of interest" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「關注頻率」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY BONDING，p. 13
+
+## 439. strike
+
+**Pronunciation:** /straɪk/
+
+**Chinese meaning:** 擊中；雷擊；打擊
+
+**Category:** Lightning & Transients
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Lightning strikes can induce large currents in the structure.
+
+雷擊可能在結構中感應大電流。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 97
+
+**Example 2**
+
+A strike path should stay outside the vehicle.
+
+雷擊路徑應盡量保持在載具外部。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 13
+
+## 440. extremity
+
+**Pronunciation:** /ɪkˈstreməti/
+
+**Chinese meaning:** 端部；末端
+
+**Category:** Lightning & Transients
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+Lightning current may enter one extremity of the vehicle.
+
+雷擊電流可能從載具一端進入。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 13
+
+**Example 2**
+
+Bonding should provide a current path from one extremity to another.
+
+搭接 應提供從一端到另一端的電流路徑。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.5 Lightning Protection (Class L)，p. 42
+
+## 441. lightning current
+
+**Pronunciation:** /ˈlaɪtnɪŋ ˈkɑrənt/
+
+**Chinese meaning:** 雷擊電流
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the lightning current while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估雷擊電流。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 13
+
+**Example 2**
+
+The designer reviews "lightning current" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「雷擊電流」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 13
+
+## 442. margin
+
+**Pronunciation:** /ˈmɑːrdʒɪn/
+
+**Chinese meaning:** 裕度；安全餘裕
+
+**Category:** Engineering General
+
+**Difficulty:** 2
+
+**Example 1**
+
+The design should keep enough electrical and thermal margin.
+
+設計應保留足夠的電氣與熱裕度。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+A poor bonding path can reduce Electromagnetic Compatibility (EMC) margin.
+
+不良接合路徑可能降低 EMC 裕度。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
+
+## 443. soldered terminals
+
+**Pronunciation:** /ˈsɑːdərd ˈtɜːrmɪnəlz/
+
+**Chinese meaning:** 焊接端子
+
+**Category:** Lightning & Transients
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Do not use soldered terminals for lightning current paths.
+
+雷擊電流路徑不要使用焊接端子。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+Soldered terminals may fail under high-current transients.
+
+焊接端子可能在高電流暫態下失效。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 444. ignition
+
+**Pronunciation:** /ɪɡˈnɪʃən/
+
+**Chinese meaning:** 點燃；著火
+
+**Category:** Lightning & Transients
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+Fuel and pyrotechnics should be enclosed by a Faraday cage to provide an adequate margin against ignition.
+
+燃料與火工品應由 法拉第籠 包覆，以提供足夠的防點燃裕度。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+A bond must carry lightning current without heating enough to become an ignition hazard.
+
+搭接 必須能承載雷擊電流，且不得因過熱而形成點燃危害。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 445. around fuel
+
+**Pronunciation:** /əˈraʊnd ˈfjuːəl/
+
+**Chinese meaning:** 在燃料周圍；燃料附近
+
+**Category:** Safety & Hazardous Areas
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Bonding near areas around fuel requires special attention.
+
+燃料周圍區域的 搭接 需要特別注意。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+Avoid sparks around fuel during fault or lightning conditions.
+
+在故障或雷擊條件下，應避免燃料周圍產生火花。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 446. flammable liquids
+
+**Pronunciation:** /ˈflæməbəl ˈlɪkwɪdz/
+
+**Chinese meaning:** 易燃液體
+
+**Category:** Safety & Hazardous Areas
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Joints near flammable liquids are considered hazardous.
+
+靠近易燃液體的接合處被視為危險。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+Bonding near flammable liquids must be reviewed carefully.
+
+易燃液體附近的 搭接 必須仔細審查。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 447. perforation
+
+**Pronunciation:** /ˌpɜːrfəˈreɪʃən/
+
+**Chinese meaning:** 穿孔；孔洞形成
+
+**Category:** Lightning & Damage Effects
+
+**Difficulty:** Advanced
+
+**Example 1**
+
+Sparking between panels may cause perforation of the vehicle skin.
+
+面板間火花可能造成載具外殼穿孔。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+Inspect the panel for perforation after a high-current event.
+
+高電流事件後應檢查面板是否穿孔。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 448. lightning bond
+
+**Pronunciation:** /ˈlaɪtnɪŋ bɑːnd/
+
+**Chinese meaning:** 雷擊電流接合
+
+**Category:** Bonding Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+A lightning bond is designed to carry large transient currents.
+
+雷擊電流接合是為承載大型暫態電流而設計。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+A lightning bond is kept short to reduce series inductance.
+
+雷擊電流接合會保持短路徑以降低串聯電感。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 449. crimped
+
+**Pronunciation:** /krɪmpt/
+
+**Chinese meaning:** 壓接的
+
+**Category:** Manufacturing & Assembly
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Most crimped connectors are satisfactory for bonding jumpers.
+
+大多數壓接式接頭可用於 搭接跨接線。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+Use a qualified crimped terminal for the strap.
+
+搭接帶 應使用合格的壓接端子。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION (MLI)，p. 39
+
+## 450. pyrotechnics
+
+**Pronunciation:** /ˌpaɪroʊˈteknɪks/
+
+**Chinese meaning:** 火工品；爆炸螺栓等火工裝置
+
+**Category:** System Safety
+
+**Difficulty:** 4
+
+**Example 1**
+
+Pyrotechnics require special attention to prevent accidental ignition.
+
+火工品需要特別注意，以避免意外點燃。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+Wires to pyrotechnics should be carefully shielded and terminated.
+
+連到火工品的線路應仔細屏蔽並妥善終端處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 451. satisfactory
+
+**Pronunciation:** /ˌsætɪsˈfæktəri/
+
+**Chinese meaning:** 可接受的；令人滿意的
+
+**Category:** Quality & Verification
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Most crimped connectors are satisfactory for this application.
+
+大多數壓接式接頭對此應用是可接受的。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+A low resistance reading is a satisfactory workmanship indicator.
+
+低電阻讀值是可接受的作業品質指標。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 40
+
+## 452. adequate
+
+**Pronunciation:** /ˈædɪkwət/
+
+**Chinese meaning:** 足夠的；適當的
+
+**Category:** General Engineering
+
+**Difficulty:** Basic
+
+**Example 1**
+
+The design must provide an adequate margin against ignition.
+
+設計必須提供足夠的防點燃裕度。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+The contact area must be adequate for the expected current.
+
+接觸面積必須足以承載預期電流。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
+
+## 453. particularly
+
+**Pronunciation:** /pərˈtɪkjələrli/
+
+**Chinese meaning:** 特別地；尤其
+
+**Category:** General English
+
+**Difficulty:** Basic
+
+**Example 1**
+
+This is particularly important around fuel and pyrotechnics.
+
+這在燃料與火工品周圍特別重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+Class R bonding is particularly sensitive to strap length.
+
+R 類搭接對 搭接帶 長度特別敏感。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
+
+## 454. against
+
+**Pronunciation:** /əˈɡenst/
+
+**Chinese meaning:** 防止；對抗；針對
+
+**Category:** General English
+
+**Difficulty:** Basic
+
+**Example 1**
+
+The Faraday cage provides protection against ignition.
+
+法拉第籠 提供防止點燃的保護。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+The bonding path should protect against arcing at joints.
+
+搭接路徑 應防止接合點電弧。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.5 Lightning Protection (Class L)，p. 42
+
+## 455. aperture
+
+**Pronunciation:** /ˈæpərtʃər/
+
+**Chinese meaning:** 孔洞；開口；電磁洩漏開口
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 4
+
+**Example 1**
+
+An unbonded seam can become an RF aperture.
+
+未良好接合的接縫可能形成 RF 開口。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 136
+
+**Example 2**
+
+Reducing aperture size improves enclosure performance.
+
+縮小開口尺寸可改善外殼性能。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
+
+## 456. spark
+
+**Pronunciation:** /spɑːrk/
+
+**Chinese meaning:** 火花；產生火花
+
+**Category:** Lightning & Transients
+
+**Difficulty:** Basic
+
+**Example 1**
+
+A poor joint can create a spark during a lightning event.
+
+不良接合可能在雷擊事件中產生火花。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.5 Lightning，p. 97
+
+**Example 2**
+
+Sparks must not jump between metallic structures near fuel.
+
+火花不得在燃料附近的金屬結構間跳躍。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.2 Hazards of electromagnetic radiation to fuel (HERF)，p. 126
+
+## 457. fast rise time
+
+**Pronunciation:** /fæst raɪz taɪm/
+
+**Chinese meaning:** 快速上升時間
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the fast rise time while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估快速上升時間。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "fast rise time" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「快速上升時間」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+## 458. magnetic force
+
+**Pronunciation:** /mægˈnɛtɪk fɔrs/
+
+**Chinese meaning:** 磁力
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the magnetic force while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估磁力。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "magnetic force" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「磁力」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+## 459. vehicle skin
+
+**Pronunciation:** /ˈviɪkəl skɪn/
+
+**Chinese meaning:** 載具外殼蒙皮
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the vehicle skin while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估載具外殼蒙皮。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "vehicle skin" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「載具外殼蒙皮」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+## 460. conductive material
+
+**Pronunciation:** /kənˈdəktɪv məˈtɪriəl/
+
+**Chinese meaning:** 導電材料
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the conductive material while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估導電材料。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "conductive material" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「導電材料」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+## 461. ignition hazard
+
+**Pronunciation:** /ˌɪgˈnɪʃən ˈhæzərd/
+
+**Chinese meaning:** 點火危害
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the ignition hazard while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估點火危害。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "ignition hazard" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「點火危害」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+## 462. series inductance
+
+**Pronunciation:** /ˈsɪriz ˌɪnˈdəktəns/
+
+**Chinese meaning:** 串聯電感
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the series inductance while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估串聯電感。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "series inductance" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「串聯電感」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+## 463. bond discontinuity
+
+**Pronunciation:** /bɑnd dɪˌskɑntɪˈnuɪti/
+
+**Chinese meaning:** 接合不連續處
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the bond discontinuity while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估接合不連續處。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "bond discontinuity" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「接合不連續處」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+## 464. large-current capacity
+
+**Pronunciation:** /lɑrʤ ˈkɑrənt kəˈpæsɪti/
+
+**Chinese meaning:** 大電流承載能力
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the large-current capacity while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估大電流承載能力。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "large-current capacity" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「大電流承載能力」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION BONDING，p. 14
+
+## 465. electrostatic discharge prevention
+
+**Pronunciation:** /ˌɪˌlɛktroʊˈstætɪk ˈdɪsˌʧɑrʤ priˈvɛnʃən/
+
+**Chinese meaning:** 靜電放電預防
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the electrostatic discharge prevention while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估靜電放電預防。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "electrostatic discharge prevention" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「靜電放電預防」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+## 466. charge imbalance
+
+**Pronunciation:** /ʧɑrʤ ɪmˈbæləns/
+
+**Chinese meaning:** 電荷不平衡
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the charge imbalance while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估電荷不平衡。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "charge imbalance" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「電荷不平衡」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+## 467. potential difference
+
+**Pronunciation:** /pəˈtɛnʃəl ˈdɪfərəns/
+
+**Chinese meaning:** 電位差
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the potential difference while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估電位差。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "potential difference" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「電位差」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+## 468. dielectric breakdown
+
+**Pronunciation:** /ˌdaɪəˈlɛktrɪk ˈbreɪkˌdaʊn/
+
+**Chinese meaning:** 介電崩潰
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the dielectric breakdown while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估介電崩潰。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "dielectric breakdown" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「介電崩潰」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+## 469. static charge buildup
+
+**Pronunciation:** /ˈstætɪk ʧɑrʤ ˈbɪlˌdəp/
+
+**Chinese meaning:** 靜電荷累積
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the static charge buildup while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估靜電荷累積。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+**Example 2**
+
+The designer reviews "static charge buildup" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「靜電荷累積」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 14
+
+## 470. electrostatic-charge bond
+
+**Pronunciation:** /ɪˌlektroʊˈstætɪk tʃɑːrdʒ bɑːnd/
+
+**Chinese meaning:** 靜電荷接合
+
+**Category:** Bonding Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+An electrostatic-charge bond is used to dissipate stored charge.
+
+靜電荷接合用於消散儲存的電荷。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
+
+**Example 2**
+
+An electrostatic-charge bond is applied to items subject to charging.
+
+靜電荷接合會用於可能累積電荷的物件。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
+
+## 471. stored energy
+
+**Pronunciation:** /stɔːrd ˈenərdʒi/
+
+**Chinese meaning:** 儲存能量
+
+**Category:** Bonding Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+Stored energy is the energy retained by an electrostatically charged item.
+
+儲存能量是靜電帶電物件所保留的能量。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
+
+**Example 2**
+
+The allowed bond resistance is dependent on the stored energy of the item.
+
+允許的接合電阻取決於物件的儲存能量。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE (CLASS S) BONDING，p. 15
+
+## 472. conductive item
+
+**Pronunciation:** /kənˈdəktɪv ˈaɪtəm/
+
+**Chinese meaning:** 導電物件
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the conductive item while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估導電物件。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
+
+**Example 2**
+
+The designer reviews "conductive item" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「導電物件」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
+
+## 473. active antenna element
+
+**Pronunciation:** /ˈæktɪv ænˈtɛnə ˈɛləmənt/
+
+**Chinese meaning:** 主動天線元件
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the active antenna element while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估主動天線元件。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
+
+**Example 2**
+
+The designer reviews "active antenna element" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「主動天線元件」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
+
+## 474. performance analysis
+
+**Pronunciation:** /pərˈfɔrməns æˈnælɪsɪs/
+
+**Chinese meaning:** 性能分析
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The electrical engineer evaluates the performance analysis while designing the bond path.
+
+電氣工程師在設計接合路徑時會評估性能分析。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
+
+**Example 2**
+
+The designer reviews "performance analysis" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「性能分析」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.5 ELECTROSTATIC DISCHARGE PREVENTION BONDING，p. 15
+
+## 475. permanent joint
+
+**Pronunciation:** /ˈpɜːrmənənt dʒɔɪnt/
+
+**Chinese meaning:** 永久接頭
+
+**Category:** Bonding Methods
+
+**Difficulty:** 3
+
+**Example 1**
+
+A permanent joint is formed when mating surfaces become one piece of metal.
+
+永久接頭是在配合面結合成一體金屬時形成。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
+
+**Example 2**
+
+A welded or brazed joint is considered a permanent joint.
+
+焊接或硬銲接頭被視為永久接頭。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
+
+## 476. semi-permanent joint
+
+**Pronunciation:** /ˌsemi ˈpɜːrmənənt dʒɔɪnt/
+
+**Chinese meaning:** 半永久接頭
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+A semi-permanent joint is held together by removable fasteners.
+
+半永久接頭是以可拆式緊固件固定。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
+
+**Example 2**
+
+A bolted or riveted assembly is considered a semi-permanent joint.
+
+螺栓或鉚接組件被視為半永久接頭。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
+
+## 477. brazed joint
+
+**Pronunciation:** /breɪzd dʒɔɪnt/
+
+**Chinese meaning:** 硬銲接頭
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+A brazed joint is a permanent metallic connection formed with filler metal.
+
+硬銲接頭是利用填料金屬形成的永久金屬連接。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
+
+**Example 2**
+
+A properly brazed joint is considered inherently bonded.
+
+正確製作的硬銲接頭被視為本質上已接合。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS，p. 15
+
+## 478. metal-to-metal contact
+
+**Pronunciation:** /ˈmetəl tə ˈmetəl ˈkɑːntækt/
+
+**Chinese meaning:** 金屬對金屬接觸
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+Metal-to-metal contact is preferred for RF performance.
+
+金屬對金屬接觸對 RF 性能較佳。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
+
+**Example 2**
+
+A gasket may be needed when metal-to-metal contact is not reliable.
+
+當金屬對金屬接觸不可靠時，可能需要墊片。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 139
+
+## 479. surface area
+
+**Pronunciation:** /ˈsɜːrfɪs ˈeriə/
+
+**Chinese meaning:** 表面積；接觸面積
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+Larger surface area improves current carrying capability.
+
+較大的表面積可改善載流能力。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
+
+**Example 2**
+
+The design should maximize surface area at RF joints.
+
+設計應最大化 RF 接點的接觸面積。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
+
+## 480. direct bonding
+
+**Pronunciation:** /dəˈrekt ˈbɑːndɪŋ/
+
+**Chinese meaning:** 直接接合
+
+**Category:** Bonding Methods
+
+**Difficulty:** 3
+
+**Example 1**
+
+Direct bonding is metal-to-metal contact between joined members.
+
+直接接合是相接構件之間的金屬對金屬接觸。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
+
+**Example 2**
+
+Direct bonding is preferred when the mating surfaces are accessible.
+
+當配合面可接近時，直接接合是優先方法。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
+
+## 481. threaded fastener
+
+**Pronunciation:** /ˈθredɪd ˈfæsənər/
+
+**Chinese meaning:** 螺紋緊固件
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 4
+
+**Example 1**
+
+A threaded fastener should not be the only current path.
+
+螺紋緊固件不應成為唯一的電流路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，1 TORQUE THREADED FASTENER PER MSFC-STD-486，p. 50
+
+**Example 2**
+
+The threaded fastener mainly provides mechanical preload.
+
+螺紋緊固件主要提供機械預緊力。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.2 Fasteners，p. 30
+
+## 482. preload
+
+**Pronunciation:** /ˈpriːloʊd/
+
+**Chinese meaning:** 預緊力；預載
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 4
+
+**Example 1**
+
+Proper preload keeps the joint stable under vibration.
+
+適當的預緊力可讓接點在振動下保持穩定。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+Loss of preload may increase contact resistance.
+
+預緊力喪失可能增加接觸電阻。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 483. contact pressure
+
+**Pronunciation:** /ˈkɑːntækt ˈpreʃər/
+
+**Chinese meaning:** 接觸壓力
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+Contact pressure is necessary to maintain a stable conductive interface.
+
+接觸壓力對維持穩定導電介面是必要的。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+Adequate contact pressure is maintained by fasteners on the faying surfaces.
+
+配合面上的緊固件會維持足夠的接觸壓力。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 484. multiple fasteners
+
+**Pronunciation:** /ˈmʌltəpəl ˈfæsənərz/
+
+**Chinese meaning:** 多個緊固件
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+Multiple fasteners are useful on large mating flanges.
+
+多個緊固件適用於大型配合法蘭。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+The use of multiple fasteners is analyzed as part of the bond path.
+
+多個緊固件的使用會作為接合路徑的一部分進行分析。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 485. high-strength steel bolt
+
+**Pronunciation:** /haɪ strɛŋθ stil boʊlt/
+
+**Chinese meaning:** 高強度鋼螺栓
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the high-strength steel bolt before completing the bond joint.
+
+安裝人員在完成接合處前會檢查高強度鋼螺栓。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+The installer reviews "high-strength steel bolt" before completing the joint.
+
+安裝人員會在完成接頭前檢查「高強度鋼螺栓」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 486. alloying material
+
+**Pronunciation:** /əˈlɔɪɪŋ məˈtɪriəl/
+
+**Chinese meaning:** 合金材料
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the alloying material before completing the bond joint.
+
+安裝人員在完成接合處前會檢查合金材料。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+The installer reviews "alloying material" before completing the joint.
+
+安裝人員會在完成接頭前檢查「合金材料」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 487. mating flange
+
+**Pronunciation:** /ˈmeɪtɪŋ flænʤ/
+
+**Chinese meaning:** 配合法蘭
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the mating flange before completing the bond joint.
+
+安裝人員在完成接合處前會檢查配合法蘭。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+The installer reviews "mating flange" before completing the joint.
+
+安裝人員會在完成接頭前檢查「配合法蘭」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 488. spring nut
+
+**Pronunciation:** /spərɪŋ nət/
+
+**Chinese meaning:** 彈簧螺帽
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the spring nut before completing the bond joint.
+
+安裝人員在完成接合處前會檢查彈簧螺帽。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+The installer reviews "spring nut" before completing the joint.
+
+安裝人員會在完成接頭前檢查「彈簧螺帽」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 489. self-tapping screw
+
+**Pronunciation:** /sɛlf ˈtæpɪŋ skru/
+
+**Chinese meaning:** 自攻螺絲
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the self-tapping screw before completing the bond joint.
+
+安裝人員在完成接合處前會檢查自攻螺絲。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+The installer reviews "self-tapping screw" before completing the joint.
+
+安裝人員會在完成接頭前檢查「自攻螺絲」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 490. locking feature
+
+**Pronunciation:** /ˈlɑkɪŋ ˈfiʧər/
+
+**Chinese meaning:** 防鬆特徵
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the locking feature before completing the bond joint.
+
+安裝人員在完成接合處前會檢查防鬆特徵。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+The installer reviews "locking feature" before completing the joint.
+
+安裝人員會在完成接頭前檢查「防鬆特徵」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 491. preload-critical joint
+
+**Pronunciation:** /ˈpriːloʊd ˈkrɪtɪkəl ʤɔɪnt/
+
+**Chinese meaning:** 預緊力關鍵接頭
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the preload-critical joint before completing the bond joint.
+
+安裝人員在完成接合處前會檢查預緊力關鍵接頭。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+The installer reviews "preload-critical joint" before completing the joint.
+
+安裝人員會在完成接頭前檢查「預緊力關鍵接頭」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 492. dynamic environment
+
+**Pronunciation:** /daɪˈnæmɪk ɪnˈvaɪrənmənt/
+
+**Chinese meaning:** 動態環境
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+The joint must maintain contact in a dynamic environment.
+
+接點必須在動態環境下維持接觸。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+**Example 2**
+
+Vibration and shock are part of the dynamic environment.
+
+振動與衝擊是動態環境的一部分。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1 THREADED FASTENERS，p. 16
+
+## 493. flat washer
+
+**Pronunciation:** /flæt ˈwɑʃər/
+
+**Chinese meaning:** 平墊圈
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the flat washer before completing the bond joint.
+
+安裝人員在完成接合處前會檢查平墊圈。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+**Example 2**
+
+The installer reviews "flat washer" before completing the joint.
+
+安裝人員會在完成接頭前檢查「平墊圈」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+## 494. conical washer
+
+**Pronunciation:** /ˈkɑnɪkəl ˈwɑʃər/
+
+**Chinese meaning:** 錐形墊圈
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the conical washer before completing the bond joint.
+
+安裝人員在完成接合處前會檢查錐形墊圈。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+**Example 2**
+
+The installer reviews "conical washer" before completing the joint.
+
+安裝人員會在完成接頭前檢查「錐形墊圈」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+## 495. helical-spring washer
+
+**Pronunciation:** /ˈhɛlɪkəl spərɪŋ ˈwɑʃər/
+
+**Chinese meaning:** 螺旋彈簧墊圈
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the helical-spring washer before completing the bond joint.
+
+安裝人員在完成接合處前會檢查螺旋彈簧墊圈。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+**Example 2**
+
+The installer reviews "helical-spring washer" before completing the joint.
+
+安裝人員會在完成接頭前檢查「螺旋彈簧墊圈」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+## 496. lock washer
+
+**Pronunciation:** /lɑk ˈwɑʃər/
+
+**Chinese meaning:** 防鬆墊圈
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the lock washer before completing the bond joint.
+
+安裝人員在完成接合處前會檢查防鬆墊圈。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+**Example 2**
+
+The installer reviews "lock washer" before completing the joint.
+
+安裝人員會在完成接頭前檢查「防鬆墊圈」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+## 497. foreign object debris
+
+**Pronunciation:** /ˈfɔrən ˈɑbʤɛkt dəˈbri/
+
+**Chinese meaning:** 外來物碎屑
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the foreign object debris before completing the bond joint.
+
+安裝人員在完成接合處前會檢查外來物碎屑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+**Example 2**
+
+The installer reviews "foreign object debris" before completing the joint.
+
+安裝人員會在完成接頭前檢查「外來物碎屑」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 WASHERS，p. 16
+
+## 498. rivet
+
+**Pronunciation:** /ˈrɪvɪt/
+
+**Chinese meaning:** 鉚釘
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+Rivets can provide good contact when installed correctly.
+
+鉚釘若正確安裝，可提供良好接觸。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+**Example 2**
+
+At least three rivets are often recommended for one junction.
+
+一個接合點通常建議至少使用三個鉚釘。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+## 499. match-drilled hole
+
+**Pronunciation:** /mæʧ drɪld hoʊl/
+
+**Chinese meaning:** 配鑽孔
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the match-drilled hole before completing the bond joint.
+
+安裝人員在完成接合處前會檢查配鑽孔。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+**Example 2**
+
+The installer reviews "match-drilled hole" before completing the joint.
+
+安裝人員會在完成接頭前檢查「配鑽孔」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+## 500. countersinking
+
+**Pronunciation:** /ˈkaʊntərˌsɪŋkɪŋ/
+
+**Chinese meaning:** 埋頭孔加工
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the countersinking before completing the bond joint.
+
+安裝人員在完成接合處前會檢查埋頭孔加工。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+**Example 2**
+
+The installer reviews "countersinking" before completing the joint.
+
+安裝人員會在完成接頭前檢查「埋頭孔加工」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+## 501. dimpling
+
+**Pronunciation:** /ˈdɪmplɪŋ/
+
+**Chinese meaning:** 壓窩成形
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the dimpling before completing the bond joint.
+
+安裝人員在完成接合處前會檢查壓窩成形。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+**Example 2**
+
+The installer reviews "dimpling" before completing the joint.
+
+安裝人員會在完成接頭前檢查「壓窩成形」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+## 502. blind structural rivet
+
+**Pronunciation:** /blaɪnd ˈstrəkʧərəl ˈrɪvət/
+
+**Chinese meaning:** 盲孔結構鉚釘
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the blind structural rivet before completing the bond joint.
+
+安裝人員在完成接合處前會檢查盲孔結構鉚釘。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+**Example 2**
+
+The installer reviews "blind structural rivet" before completing the joint.
+
+安裝人員會在完成接頭前檢查「盲孔結構鉚釘」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+## 503. blind nonstructural rivet
+
+**Pronunciation:** /blaɪnd ˌnɑːnˈstrʌktʃərəl ˈrɪvət/
+
+**Chinese meaning:** 盲孔非結構鉚釘
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the blind nonstructural rivet before completing the bond joint.
+
+安裝人員在完成接合處前會檢查盲孔非結構鉚釘。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+**Example 2**
+
+The installer reviews "blind nonstructural rivet" before completing the joint.
+
+安裝人員會在完成接頭前檢查「盲孔非結構鉚釘」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.2 RIVETS，p. 17
+
+## 504. cleanliness
+
+**Pronunciation:** /ˈkliːnlinəs/
+
+**Chinese meaning:** 清潔度
+
+**Category:** Manufacturing
+
+**Difficulty:** 2
+
+**Example 1**
+
+Cleanliness is essential for reliable electrical contact.
+
+清潔度對可靠電氣接觸非常重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS 15，p. 4
+
+**Example 2**
+
+Poor cleanliness can cause unstable measurement results.
+
+清潔度不佳可能造成量測結果不穩定。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 Surface cleanliness，p. 21
+
+## 505. strap
+
+**Pronunciation:** /stræp/
+
+**Chinese meaning:** 搭接帶；編織帶
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+A flat strap usually has lower inductance than a round wire.
+
+扁平帶材通常比圓線有較低電感。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.1.2 Bond Straps，p. 25
+
+**Example 2**
+
+Keep the strap as short as possible.
+
+盡可能縮短帶材長度。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
+
+## 506. length-to-width ratio
+
+**Pronunciation:** /leŋθ tə wɪdθ ˈreɪʃiˌoʊ/
+
+**Chinese meaning:** 長寬比
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 4
+
+**Example 1**
+
+The length-to-width ratio of the strap should be kept low.
+
+帶材的長寬比應盡量低。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic，p. 35
+
+**Example 2**
+
+A high length-to-width ratio increases inductance.
+
+高長寬比會增加電感。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.1.2 Bond Straps，p. 25
+
+## 507. arc discharge
+
+**Pronunciation:** /ɑːrk ˈdɪstʃɑːrdʒ/
+
+**Chinese meaning:** 電弧放電
+
+**Category:** System Safety
+
+**Difficulty:** 4
+
+**Example 1**
+
+High impedance at a joint can cause arc discharge.
+
+接點高阻抗可能造成電弧放電。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.6 Electrostatic Discharge (Class S)，p. 43
+
+**Example 2**
+
+Arc discharge near fuel or pyrotechnics is dangerous.
+
+燃料或火工品附近的電弧放電很危險。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.6 Electrostatic Discharge (Class S)，p. 43
+
+## 508. electric-field interference
+
+**Pronunciation:** /ɪˈlɛktrɪk fild ˌɪnərˈfɪrəns/
+
+**Chinese meaning:** 電場干擾
+
+**Category:** Bonding Classes
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the electric-field interference before completing the bond joint.
+
+安裝人員在完成接合處前會檢查電場干擾。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+The designer reviews "electric-field interference" before selecting a bonding class.
+
+設計人員會在選擇接合等級前評估「電場干擾」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 509. jumper
+
+**Pronunciation:** /ˈdʒʌmpər/
+
+**Chinese meaning:** 跳接線；跨接線
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+A jumper may be used when direct contact is impractical.
+
+當直接接觸不可行時，可使用跳接線。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+The jumper should be short, wide, and easy to inspect.
+
+跳接線應該短、寬且容易檢查。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
+
+## 510. indirect bonding
+
+**Pronunciation:** /ˌɪndəˈrekt ˈbɑːndɪŋ/
+
+**Chinese meaning:** 間接接合
+
+**Category:** Bonding Methods
+
+**Difficulty:** 3
+
+**Example 1**
+
+Indirect bonding is a connection made with a conductive jumper or strap.
+
+間接接合是利用導電跨接線或接合帶形成的連接。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+Indirect bonding is used when direct metal contact is impractical.
+
+當直接金屬接觸不可行時會使用間接接合。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 511. cross-sectional area
+
+**Pronunciation:** /ˌkrɔːs ˈsekʃənəl ˈeriə/
+
+**Chinese meaning:** 截面積
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+Cross-sectional area is selected for the current carried by a conductor.
+
+截面積會依導體承載的電流選定。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+Adequate cross-sectional area is necessary for lightning bonding straps.
+
+雷擊接合帶需要足夠的截面積。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 512. fabrication tolerance
+
+**Pronunciation:** /ˌfæbrɪˈkeɪʃən ˈtɑlərəns/
+
+**Chinese meaning:** 製造公差
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the fabrication tolerance before completing the bond joint.
+
+安裝人員在完成接合處前會檢查製造公差。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+The installer reviews "fabrication tolerance" before completing the joint.
+
+安裝人員會在完成接頭前檢查「製造公差」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 513. installation tolerance
+
+**Pronunciation:** /ˌɪnstəˈleɪʃən ˈtɑlərəns/
+
+**Chinese meaning:** 安裝公差
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the installation tolerance before completing the bond joint.
+
+安裝人員在完成接合處前會檢查安裝公差。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+The installer reviews "installation tolerance" before completing the joint.
+
+安裝人員會在完成接頭前檢查「安裝公差」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 514. resonant frequency
+
+**Pronunciation:** /ˈrɛzənənt ˈfrikwənsi/
+
+**Chinese meaning:** 共振頻率
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the resonant frequency before completing the bond joint.
+
+安裝人員在完成接合處前會檢查共振頻率。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+The installer reviews "resonant frequency" before completing the joint.
+
+安裝人員會在完成接頭前檢查「共振頻率」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 515. adjacent part
+
+**Pronunciation:** /əˈʤeɪsənt pɑrt/
+
+**Chinese meaning:** 相鄰零件
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the adjacent part before completing the bond joint.
+
+安裝人員在完成接合處前會檢查相鄰零件。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+The installer reviews "adjacent part" before completing the joint.
+
+安裝人員會在完成接頭前檢查「相鄰零件」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 516. secure attachment
+
+**Pronunciation:** /sɪˈkjʊr əˈtæʧmənt/
+
+**Chinese meaning:** 牢固固定
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the secure attachment before completing the bond joint.
+
+安裝人員在完成接合處前會檢查牢固固定。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+The installer reviews "secure attachment" before completing the joint.
+
+安裝人員會在完成接頭前檢查「牢固固定」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 517. flexible connection
+
+**Pronunciation:** /ˈflɛksəbəl kəˈnɛkʃən/
+
+**Chinese meaning:** 可撓連接
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the flexible connection before completing the bond joint.
+
+安裝人員在完成接合處前會檢查可撓連接。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+The installer reviews "flexible connection" before completing the joint.
+
+安裝人員會在完成接頭前檢查「可撓連接」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 518. intermittent
+
+**Pronunciation:** /ˌɪntərˈmɪtənt/
+
+**Chinese meaning:** 間歇性的；時有時無的
+
+**Category:** Quality & Verification
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Movement of a loose bond strap can create an intermittent connection and electrical noise.
+
+鬆動 搭接帶 的移動可能造成間歇性連接與電氣雜訊。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
+
+**Example 2**
+
+An intermittent bond may cause arcing during vibration.
+
+間歇性的 搭接 可能在振動期間造成電弧。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 60
+
+## 519. round strap
+
+**Pronunciation:** /raʊnd stræp/
+
+**Chinese meaning:** 圓形接合帶
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the round strap before completing the bond joint.
+
+安裝人員在完成接合處前會檢查圓形接合帶。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
+
+**Example 2**
+
+The installer reviews "round strap" before completing the joint.
+
+安裝人員會在完成接頭前檢查「圓形接合帶」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
+
+## 520. flat strap
+
+**Pronunciation:** /flæt stræp/
+
+**Chinese meaning:** 扁平接合帶
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the flat strap before completing the bond joint.
+
+安裝人員在完成接合處前會檢查扁平接合帶。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
+
+**Example 2**
+
+The installer reviews "flat strap" before completing the joint.
+
+安裝人員會在完成接頭前檢查「扁平接合帶」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.1 BOND STRAP SHAPE，p. 18
+
+## 521. bond strap terminal
+
+**Pronunciation:** /bɑnd stræp ˈtərmənəl/
+
+**Chinese meaning:** 接合帶端子
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the bond strap terminal before completing the bond joint.
+
+安裝人員在完成接合處前會檢查接合帶端子。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
+
+**Example 2**
+
+The installer reviews "bond strap terminal" before completing the joint.
+
+安裝人員會在完成接頭前檢查「接合帶端子」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
+
+## 522. terminal stack
+
+**Pronunciation:** /ˈtərmənəl stæk/
+
+**Chinese meaning:** 端子堆疊
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the terminal stack before completing the bond joint.
+
+安裝人員在完成接合處前會檢查端子堆疊。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
+
+**Example 2**
+
+The installer reviews "terminal stack" before completing the joint.
+
+安裝人員會在完成接頭前檢查「端子堆疊」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
+
+## 523. Belleville washer
+
+**Pronunciation:** /bəlˈvɪl ˈwɑʃər/
+
+**Chinese meaning:** 碟形彈簧墊圈
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the Belleville washer before completing the bond joint.
+
+安裝人員在完成接合處前會檢查碟形彈簧墊圈。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
+
+**Example 2**
+
+The installer reviews "Belleville washer" before completing the joint.
+
+安裝人員會在完成接頭前檢查「碟形彈簧墊圈」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
+
+## 524. vibration
+
+**Pronunciation:** /vaɪˈbreɪʃən/
+
+**Chinese meaning:** 振動
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 2
+
+**Example 1**
+
+Vibration can loosen a poorly designed connection.
+
+振動可能使設計不良的連接鬆脫。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
+
+**Example 2**
+
+The strap must survive vibration without cracking.
+
+該帶材必須能承受振動而不破裂。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 18
+
+## 525. bond strap installation
+
+**Pronunciation:** /bɑːnd stræp ˌɪnstəˈleɪʃən/
+
+**Chinese meaning:** 接合帶安裝
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+Bond strap installation is controlled to prevent damage and excess inductance.
+
+接合帶安裝會受到控制，以避免損傷與過大電感。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
+
+**Example 2**
+
+Proper bond strap installation is important under vibration and motion.
+
+正確的接合帶安裝對振動與移動環境很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
+
+## 526. strain relief
+
+**Pronunciation:** /streɪn rɪˈliːf/
+
+**Chinese meaning:** 應變消除；拉力緩解
+
+**Category:** Bonding Methods
+
+**Difficulty:** 3
+
+**Example 1**
+
+Strain relief is used to prevent mechanical loads from damaging a bond strap.
+
+應變消除用於避免機械負載損傷接合帶。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
+
+**Example 2**
+
+Adequate strain relief is important when a strap moves during service.
+
+接合帶在使用中會移動時，足夠的應變消除很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 19
+
+## 527. galvanic compatibility
+
+**Pronunciation:** /gælˈvænɪk kəmˌpætəˈbɪləˌti/
+
+**Chinese meaning:** 電偶相容性
+
+**Category:** Bonding Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+The installer checks the galvanic compatibility before completing the bond joint.
+
+安裝人員在完成接合處前會檢查電偶相容性。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 20
+
+**Example 2**
+
+The installer reviews "galvanic compatibility" before completing the joint.
+
+安裝人員會在完成接頭前檢查「電偶相容性」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2.2 BOND STRAP INSTALLATION，p. 20
+
+## 528. interference frequency spectrum
+
+**Pronunciation:** /ˌɪntərˈfɪrəns ˈfriːkwənsi ˈspektrəm/
+
+**Chinese meaning:** 干擾頻率頻譜
+
+**Category:** Bond Factors
+
+**Difficulty:** 5
+
+**Example 1**
+
+The interference frequency spectrum is used to evaluate bond impedance.
+
+干擾頻率頻譜用於評估接合阻抗。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
+
+**Example 2**
+
+A broad interference frequency spectrum is important for radio-frequency bonding.
+
+寬廣的干擾頻率頻譜對射頻接合很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.2 INTERFERENCE FREQUENCY SPECTRUM，p. 21
+
+## 529. contact surface area
+
+**Pronunciation:** /ˈkɑːntækt ˈsɜːrfɪs ˈeriə/
+
+**Chinese meaning:** 接觸表面積
+
+**Category:** Bond Factors
+
+**Difficulty:** 3
+
+**Example 1**
+
+Contact surface area is selected to carry the expected current.
+
+接觸表面積會依預期承載電流選定。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.3 SURFACE AREA，p. 21
+
+**Example 2**
+
+A larger contact surface area is helpful for reducing joint impedance.
+
+較大的接觸表面積有助於降低接點阻抗。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.3 SURFACE AREA，p. 21
+
+## 530. surface condition
+
+**Pronunciation:** /ˈsɜːrfɪs kənˈdɪʃən/
+
+**Chinese meaning:** 表面狀態
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Surface condition affects contact resistance.
+
+表面狀態會影響接觸電阻。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS 15，p. 4
+
+**Example 2**
+
+Roughness and hardness are part of surface condition.
+
+粗糙度與硬度屬於表面狀態的一部分。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5 BONDING METHODS 15，p. 4
+
+## 531. surface roughness
+
+**Pronunciation:** /ˈsərfəs ˈrəfnəs/
+
+**Chinese meaning:** 表面粗糙度
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the surface roughness before preparing the bond surface.
+
+技術人員在處理接合表面前會評估表面粗糙度。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+**Example 2**
+
+The team reviews "surface roughness" before sealing the bond joint.
+
+團隊會在密封接合處前評估「表面粗糙度」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+## 532. real contact area
+
+**Pronunciation:** /ril ˈkɑnˌtækt ˈɛriə/
+
+**Chinese meaning:** 實際接觸面積
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the real contact area before preparing the bond surface.
+
+技術人員在處理接合表面前會評估實際接觸面積。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+**Example 2**
+
+The team reviews "real contact area" before sealing the bond joint.
+
+團隊會在密封接合處前評估「實際接觸面積」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+## 533. apparent contact area
+
+**Pronunciation:** /əˈpɛrənt ˈkɑnˌtækt ˈɛriə/
+
+**Chinese meaning:** 表觀接觸面積
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the apparent contact area before preparing the bond surface.
+
+技術人員在處理接合表面前會評估表觀接觸面積。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+**Example 2**
+
+The team reviews "apparent contact area" before sealing the bond joint.
+
+團隊會在密封接合處前評估「表觀接觸面積」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+## 534. microscopic peak
+
+**Pronunciation:** /ˌmaɪkrəˈskɑpɪk pik/
+
+**Chinese meaning:** 微觀凸峰
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the microscopic peak before preparing the bond surface.
+
+技術人員在處理接合表面前會評估微觀凸峰。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+**Example 2**
+
+The team reviews "microscopic peak" before sealing the bond joint.
+
+團隊會在密封接合處前評估「微觀凸峰」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+## 535. elastic deformation
+
+**Pronunciation:** /ɪˈlæstɪk ˌdifɔrˈmeɪʃən/
+
+**Chinese meaning:** 彈性變形
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the elastic deformation before preparing the bond surface.
+
+技術人員在處理接合表面前會評估彈性變形。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+**Example 2**
+
+The team reviews "elastic deformation" before sealing the bond joint.
+
+團隊會在密封接合處前評估「彈性變形」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+## 536. plastic deformation
+
+**Pronunciation:** /ˈplæstɪk ˌdifɔrˈmeɪʃən/
+
+**Chinese meaning:** 塑性變形
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the plastic deformation before preparing the bond surface.
+
+技術人員在處理接合表面前會評估塑性變形。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+**Example 2**
+
+The team reviews "plastic deformation" before sealing the bond joint.
+
+團隊會在密封接合處前評估「塑性變形」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.1 SURFACE SMOOTHNESS AND ROUGHNESS，p. 22
+
+## 537. surface hardness
+
+**Pronunciation:** /ˈsərfəs ˈhɑrdnəs/
+
+**Chinese meaning:** 表面硬度
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the surface hardness before preparing the bond surface.
+
+技術人員在處理接合表面前會評估表面硬度。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.4.2 SURFACE HARDNESS，p. 22
+
+**Example 2**
+
+The team reviews "surface hardness" before sealing the bond joint.
+
+團隊會在密封接合處前評估「表面硬度」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.2 SURFACE HARDNESS，p. 22
+
+## 538. mating surface
+
+**Pronunciation:** /ˈmeɪtɪŋ ˈsɜːrfɪs/
+
+**Chinese meaning:** 配合面；接觸配合面
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+Both mating surfaces must be free of nonconductive films.
+
+兩個配合面都必須沒有非導電薄膜。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+**Example 2**
+
+The connector flange and panel mating surface require preparation.
+
+連接器法蘭與面板配合面需要進行表面準備。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
+
+## 539. finishing process
+
+**Pronunciation:** /ˈfɪnɪʃɪŋ ˈprɔˌsɛs/
+
+**Chinese meaning:** 表面處理製程
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the finishing process before preparing the bond surface.
+
+技術人員在處理接合表面前會評估表面處理製程。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+**Example 2**
+
+The team reviews "finishing process" before sealing the bond joint.
+
+團隊會在密封接合處前評估「表面處理製程」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+## 540. contaminant removal
+
+**Pronunciation:** /kənˈtæmənənt rɪˈmuvəl/
+
+**Chinese meaning:** 污染物去除
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the contaminant removal before preparing the bond surface.
+
+技術人員在處理接合表面前會評估污染物去除。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+**Example 2**
+
+The team reviews "contaminant removal" before sealing the bond joint.
+
+團隊會在密封接合處前評估「污染物去除」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+## 541. dust removal
+
+**Pronunciation:** /dəst rɪˈmuvəl/
+
+**Chinese meaning:** 灰塵去除
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the dust removal before preparing the bond surface.
+
+技術人員在處理接合表面前會評估灰塵去除。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+**Example 2**
+
+The team reviews "dust removal" before sealing the bond joint.
+
+團隊會在密封接合處前評估「灰塵去除」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+## 542. grease removal
+
+**Pronunciation:** /gris rɪˈmuvəl/
+
+**Chinese meaning:** 油脂去除
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the grease removal before preparing the bond surface.
+
+技術人員在處理接合表面前會評估油脂去除。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+**Example 2**
+
+The team reviews "grease removal" before sealing the bond joint.
+
+團隊會在密封接合處前評估「油脂去除」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+## 543. oil removal
+
+**Pronunciation:** /ɔɪl rɪˈmuvəl/
+
+**Chinese meaning:** 油污去除
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the oil removal before preparing the bond surface.
+
+技術人員在處理接合表面前會評估油污去除。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+**Example 2**
+
+The team reviews "oil removal" before sealing the bond joint.
+
+團隊會在密封接合處前評估「油污去除」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+## 544. corrosion product
+
+**Pronunciation:** /kərˈoʊʒən ˈprɑdəkt/
+
+**Chinese meaning:** 腐蝕產物
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the corrosion product before preparing the bond surface.
+
+技術人員在處理接合表面前會評估腐蝕產物。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+**Example 2**
+
+The team reviews "corrosion product" before sealing the bond joint.
+
+團隊會在密封接合處前評估「腐蝕產物」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 22
+
+## 545. alkaline solution
+
+**Pronunciation:** /ˈælkəˌlaɪn səˈluʃən/
+
+**Chinese meaning:** 鹼性溶液
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the alkaline solution before preparing the bond surface.
+
+技術人員在處理接合表面前會評估鹼性溶液。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
+
+**Example 2**
+
+The team reviews "alkaline solution" before sealing the bond joint.
+
+團隊會在密封接合處前評估「鹼性溶液」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
+
+## 546. acidic material
+
+**Pronunciation:** /əˈsɪdɪk məˈtɪriəl/
+
+**Chinese meaning:** 酸性材料
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the acidic material before preparing the bond surface.
+
+技術人員在處理接合表面前會評估酸性材料。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
+
+**Example 2**
+
+The team reviews "acidic material" before sealing the bond joint.
+
+團隊會在密封接合處前評估「酸性材料」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
+
+## 547. oxidizing acid
+
+**Pronunciation:** /ˈɑksəˌdaɪzɪŋ ˈæsəd/
+
+**Chinese meaning:** 氧化性酸
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the oxidizing acid before preparing the bond surface.
+
+技術人員在處理接合表面前會評估氧化性酸。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
+
+**Example 2**
+
+The team reviews "oxidizing acid" before sealing the bond joint.
+
+團隊會在密封接合處前評估「氧化性酸」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
+
+## 548. acid fluoride
+
+**Pronunciation:** /ˈæsəd ˈflʊˌraɪd/
+
+**Chinese meaning:** 氟化酸
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the acid fluoride before preparing the bond surface.
+
+技術人員在處理接合表面前會評估氟化酸。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
+
+**Example 2**
+
+The team reviews "acid fluoride" before sealing the bond joint.
+
+團隊會在密封接合處前評估「氟化酸」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 22
+
+## 549. solvent
+
+**Pronunciation:** /ˈsɑːlvənt/
+
+**Chinese meaning:** 溶劑
+
+**Category:** Manufacturing
+
+**Difficulty:** 2
+
+**Example 1**
+
+Use an approved solvent to clean the faying surface.
+
+使用核可的溶劑清潔接合面。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 Cleaning Precautions，p. 23
+
+**Example 2**
+
+The solvent must be compatible with the hardware.
+
+溶劑必須與硬體材料相容。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
+
+## 550. chlorinated solvent
+
+**Pronunciation:** /ˈklɔrəˌneɪtəd ˈsɑlvənt/
+
+**Chinese meaning:** 含氯溶劑
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the chlorinated solvent before preparing the bond surface.
+
+技術人員在處理接合表面前會評估含氯溶劑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
+
+**Example 2**
+
+The team reviews "chlorinated solvent" before sealing the bond joint.
+
+團隊會在密封接合處前評估「含氯溶劑」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
+
+## 551. corrosion prevention and control plan
+
+**Pronunciation:** /kərˈoʊʒən priˈvɛnʃən ənd kənˈtroʊl plæn/
+
+**Chinese meaning:** 腐蝕預防與控制計畫
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the corrosion prevention and control plan before preparing the bond surface.
+
+技術人員在處理接合表面前會評估腐蝕預防與控制計畫。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
+
+**Example 2**
+
+The team reviews "corrosion prevention and control plan" before sealing the bond joint.
+
+團隊會在密封接合處前評估「腐蝕預防與控制計畫」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.1 CLEANING PRECAUTIONS，p. 23
+
+## 552. cleaning fluid
+
+**Pronunciation:** /ˈklinɪŋ fluɪd/
+
+**Chinese meaning:** 清潔液
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the cleaning fluid before preparing the bond surface.
+
+技術人員在處理接合表面前會評估清潔液。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.2 CHEMICAL CLEANERS AND SOLVENTS，p. 23
+
+**Example 2**
+
+The team reviews "cleaning fluid" before sealing the bond joint.
+
+團隊會在密封接合處前評估「清潔液」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.2 CHEMICAL CLEANERS AND SOLVENTS，p. 23
+
+## 553. metallic wool
+
+**Pronunciation:** /məˈtælɪk wʊl/
+
+**Chinese meaning:** 金屬棉
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the metallic wool before preparing the bond surface.
+
+技術人員在處理接合表面前會評估金屬棉。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.4 METALLIC WOOL，p. 23
+
+**Example 2**
+
+The team reviews "metallic wool" before sealing the bond joint.
+
+團隊會在密封接合處前評估「金屬棉」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.4 METALLIC WOOL，p. 23
+
+## 554. wire brush
+
+**Pronunciation:** /waɪər brəʃ/
+
+**Chinese meaning:** 鋼絲刷
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the wire brush before preparing the bond surface.
+
+技術人員在處理接合表面前會評估鋼絲刷。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.5 WIRE BRUSHES，p. 23
+
+**Example 2**
+
+The team reviews "wire brush" before sealing the bond joint.
+
+團隊會在密封接合處前評估「鋼絲刷」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.5 WIRE BRUSHES，p. 23
+
+## 555. fiber wool
+
+**Pronunciation:** /ˈfaɪbər wʊl/
+
+**Chinese meaning:** 纖維棉
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the fiber wool before preparing the bond surface.
+
+技術人員在處理接合表面前會評估纖維棉。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
+
+**Example 2**
+
+The team reviews "fiber wool" before sealing the bond joint.
+
+團隊會在密封接合處前評估「纖維棉」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
+
+## 556. aluminum oxide abrasive
+
+**Pronunciation:** /əˈlumənəm ˈɑkˌsaɪd əˈbreɪsɪv/
+
+**Chinese meaning:** 氧化鋁磨料
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the aluminum oxide abrasive before preparing the bond surface.
+
+技術人員在處理接合表面前會評估氧化鋁磨料。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
+
+**Example 2**
+
+The team reviews "aluminum oxide abrasive" before sealing the bond joint.
+
+團隊會在密封接合處前評估「氧化鋁磨料」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5.6 OTHER ABRASIVE MATERIALS，p. 23
+
+## 557. surface cleanliness
+
+**Pronunciation:** /ˈsɜːrfɪs ˈklenlinəs/
+
+**Chinese meaning:** 表面清潔度
+
+**Category:** Bond Factors
+
+**Difficulty:** 3
+
+**Example 1**
+
+Surface cleanliness is necessary for low-resistance metal contact.
+
+表面清潔度對低電阻金屬接觸是必要的。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 24
+
+**Example 2**
+
+Good surface cleanliness is maintained before bond assembly.
+
+接合組裝前會維持良好的表面清潔度。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.5 SURFACE CLEANLINESS，p. 24
+
+## 558. mitigation
+
+**Pronunciation:** /ˌmɪtɪˈɡeɪʃən/
+
+**Chinese meaning:** 緩解；降低風險措施
+
+**Category:** Engineering General
+
+**Difficulty:** 3
+
+**Example 1**
+
+Corrosion mitigation must be included in the design.
+
+設計中必須包含腐蝕緩解措施。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.5.1 Standard Metal Finishes，p. 25
+
+**Example 2**
+
+The copper reference ring is one mitigation for RF coupling.
+
+銅參考環是降低 RF 耦合的一項措施。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.5.1 Standard Metal Finishes，p. 25
+
+## 559. compromise
+
+**Pronunciation:** /ˈkɑːmprəmaɪz/
+
+**Chinese meaning:** 妥協；折衷；取捨
+
+**Category:** Design Tradeoff
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+The final design may require a compromise between weight and Electromagnetic Compatibility (EMC) margin.
+
+最終設計可能需要在重量和 EMC 裕度之間取捨。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+**Example 2**
+
+Avoid a compromise that weakens the fault-current path.
+
+避免做出會削弱故障電流路徑的妥協。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+## 560. dissimilar metal
+
+**Pronunciation:** /dɪˈsɪmələr ˈmetəl/
+
+**Chinese meaning:** 異種金屬
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Dissimilar metal contact should be reviewed by materials engineers.
+
+異種金屬接觸應由材料工程師審查。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+**Example 2**
+
+Use plating or sealing when dissimilar metal contact is unavoidable.
+
+當無法避免異種金屬接觸時，應使用鍍層或密封處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
+
+## 561. aqueous environment
+
+**Pronunciation:** /ˈeɪkwiəs ɪnˈvaɪrənmənt/
+
+**Chinese meaning:** 含水腐蝕環境
+
+**Category:** Bond Factors
+
+**Difficulty:** 5
+
+**Example 1**
+
+An aqueous environment is an environment that contains liquid water or condensation.
+
+含水腐蝕環境是含有液態水或凝結水的環境。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+**Example 2**
+
+An aqueous environment is considered when fasteners are sealed against corrosion.
+
+評估緊固件防蝕密封時會考量含水腐蝕環境。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+## 562. corrosion-resistant steel
+
+**Pronunciation:** /kəˈroʊʒən rɪˈzɪstənt stiːl/
+
+**Chinese meaning:** 耐蝕鋼
+
+**Category:** Bond Factors
+
+**Difficulty:** 4
+
+**Example 1**
+
+Corrosion-resistant steel is used where resistance to corrosion is required.
+
+需要抗腐蝕能力時會使用耐蝕鋼。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+**Example 2**
+
+Corrosion-resistant steel is compared with other metals in the galvanic series.
+
+耐蝕鋼會在電偶序中與其他金屬比較。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+## 563. galvanic couple
+
+**Pronunciation:** /ɡælˈvænɪk ˈkʌpəl/
+
+**Chinese meaning:** 電偶組合
+
+**Category:** Bond Factors
+
+**Difficulty:** 5
+
+**Example 1**
+
+A galvanic couple is formed when dissimilar metals are electrically connected.
+
+不同金屬電氣連接時會形成電偶組合。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+**Example 2**
+
+A galvanic couple is more active when an electrolyte is present.
+
+有電解質存在時，電偶組合的反應更明顯。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
+
+## 564. plating
+
+**Pronunciation:** /ˈpleɪtɪŋ/
+
+**Chinese meaning:** 電鍍；鍍層
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Plating can improve corrosion resistance and electrical contact.
+
+電鍍可改善耐蝕性與電氣接觸。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 29
+
+**Example 2**
+
+The plating material must be selected for galvanic compatibility.
+
+鍍層材料必須依電偶相容性選擇。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
+
+## 565. corrosion control
+
+**Pronunciation:** /kəˈroʊʒən kənˈtroʊl/
+
+**Chinese meaning:** 腐蝕控制
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Corrosion control must be considered together with electrical contact.
+
+腐蝕控制必須與電氣接觸一起考量。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
+
+**Example 2**
+
+Poor corrosion control will degrade the joint over time.
+
+腐蝕控制不佳會讓接點隨時間劣化。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12.1 Aircraft grounding jacks，p. 153
+
+## 566. galvanic series
+
+**Pronunciation:** /ɡælˈvænɪk ˈsɪriːz/
+
+**Chinese meaning:** 電偶序列；金屬電位序
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+The galvanic series helps compare material compatibility.
+
+電偶序列可用來比較材料相容性。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
+
+**Example 2**
+
+Materials far apart in the galvanic series need special protection.
+
+在電偶序列中相距很遠的材料需要特殊防護。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.3 Galvanic Corrosion of Dissimilar Materials，p. 27
+
+## 567. cathode
+
+**Pronunciation:** /ˈkæθoʊd/
+
+**Chinese meaning:** 陰極
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+Carbon-fiber composites often behave as the cathode in a galvanic couple.
+
+碳纖複材在電偶對中常表現為陰極。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
+
+**Example 2**
+
+The cathode is usually the more noble material.
+
+陰極通常是較惰性、較耐蝕的材料。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
+
+## 568. electrolyte
+
+**Pronunciation:** /ɪˈlektroʊlaɪt/
+
+**Chinese meaning:** 電解質
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+Moisture can act as an electrolyte in galvanic corrosion.
+
+濕氣可在電偶腐蝕中扮演電解質。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
+
+**Example 2**
+
+Preventing electrolyte intrusion helps prevent corrosion.
+
+防止電解質侵入有助於避免腐蝕。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
+
+## 569. tin plating
+
+**Pronunciation:** /tɪn ˈpleɪtɪŋ/
+
+**Chinese meaning:** 鍍錫
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+Tin plating is often used on copper or steel surfaces.
+
+鍍錫常用於銅或鋼表面。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
+
+**Example 2**
+
+Tin plating may require special control to prevent whisker growth.
+
+鍍錫可能需要特殊管制以避免錫鬚生長。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
+
+## 570. chemical conversion coating
+
+**Pronunciation:** /ˈkemɪkəl kənˈvɜːrʒən ˈkoʊtɪŋ/
+
+**Chinese meaning:** 化學轉化膜；化成處理
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+Chemical conversion coating can protect aluminum while maintaining conductivity.
+
+化學轉化膜可保護鋁材，同時維持導電能力。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
+
+**Example 2**
+
+The drawing may call out a Class 3 chemical conversion coating.
+
+圖面可標註 第 3 類 化學轉化膜。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 Aluminum to Aluminum Faying Surfaces，p. 47
+
+## 571. passivation
+
+**Pronunciation:** /ˌpæsɪˈveɪʃən/
+
+**Chinese meaning:** 鈍化處理
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+Passivation improves the corrosion resistance of stainless steel.
+
+鈍化處理可改善不鏽鋼的耐蝕性。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
+
+**Example 2**
+
+Passivation is not primarily an electrical bonding requirement.
+
+鈍化處理主要不是電氣接合要求。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
+
+## 572. tin whisker
+
+**Pronunciation:** /tɪn ˈwɪskər/
+
+**Chinese meaning:** 錫鬚
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+Tin whisker growth can create reliability problems.
+
+錫鬚生長可能造成可靠度問題。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
+
+**Example 2**
+
+Lead-alloyed tin may be used to reduce tin whisker risk.
+
+含鉛合金錫可用於降低錫鬚風險。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 26
+
+## 573. effective chromium
+
+**Pronunciation:** /ˈifɛktɪv ˈkroʊmiəm/
+
+**Chinese meaning:** 有效鉻含量
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the effective chromium before preparing the bond surface.
+
+技術人員在處理接合表面前會評估有效鉻含量。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
+
+**Example 2**
+
+The team reviews "effective chromium" before sealing the bond joint.
+
+團隊會在密封接合處前評估「有效鉻含量」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
+
+## 574. hexavalent chromium
+
+**Pronunciation:** /ˌhɛksəˈveɪlənt ˈkroʊmiəm/
+
+**Chinese meaning:** 六價鉻
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the hexavalent chromium before preparing the bond surface.
+
+技術人員在處理接合表面前會評估六價鉻。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
+
+**Example 2**
+
+The team reviews "hexavalent chromium" before sealing the bond joint.
+
+團隊會在密封接合處前評估「六價鉻」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
+
+## 575. trivalent chromium
+
+**Pronunciation:** /traɪˈveɪlənt ˈkroʊmiəm/
+
+**Chinese meaning:** 三價鉻
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the trivalent chromium before preparing the bond surface.
+
+技術人員在處理接合表面前會評估三價鉻。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
+
+**Example 2**
+
+The team reviews "trivalent chromium" before sealing the bond joint.
+
+團隊會在密封接合處前評估「三價鉻」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 SURFACE TREATMENT，p. 28
+
+## 576. wet faying surface sealing
+
+**Pronunciation:** /wɛt ˈfeɪɪŋ ˈsərfəs ˈsilɪŋ/
+
+**Chinese meaning:** 濕式配合面密封
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the wet faying surface sealing before preparing the bond surface.
+
+技術人員在處理接合表面前會評估濕式配合面密封。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 28
+
+**Example 2**
+
+The team reviews "wet faying surface sealing" before sealing the bond joint.
+
+團隊會在密封接合處前評估「濕式配合面密封」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 28
+
+## 577. sealant
+
+**Pronunciation:** /ˈsiːlənt/
+
+**Chinese meaning:** 密封膠；封膠
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Apply sealant around the joint to prevent moisture intrusion.
+
+在接點周圍塗佈密封膠以防止濕氣進入。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
+
+**Example 2**
+
+The sealant must not block the electrical contact area.
+
+密封膠不得阻隔電氣接觸區域。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
+
+## 578. anode
+
+**Pronunciation:** /ˈænoʊd/
+
+**Chinese meaning:** 陽極
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+The anode is the material that tends to corrode.
+
+陽極是較容易腐蝕的材料。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
+
+**Example 2**
+
+Protect the anode when dissimilar metals cannot be avoided.
+
+當無法避免異種金屬時，應保護陽極材料。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 Sealing of Bond Joints，p. 28
+
+## 579. corrosion preventive compound
+
+**Pronunciation:** /kərˈoʊʒən prɪˈvɛnɪv ˈkɑmpaʊnd/
+
+**Chinese meaning:** 防蝕化合物
+
+**Category:** Surface & Corrosion
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the corrosion preventive compound before preparing the bond surface.
+
+技術人員在處理接合表面前會評估防蝕化合物。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 29
+
+**Example 2**
+
+The team reviews "corrosion preventive compound" before sealing the bond joint.
+
+團隊會在密封接合處前評估「防蝕化合物」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.3 SEALING OF BOND JOINTS，p. 29
+
+## 580. nickel plating
+
+**Pronunciation:** /ˈnɪkəl ˈpleɪtɪŋ/
+
+**Chinese meaning:** 鍍鎳
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+Nickel plating can reduce dissimilar-metal corrosion risk.
+
+鍍鎳可降低異種金屬腐蝕風險。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
+
+**Example 2**
+
+Aluminum may be nickel-plated before mating with stainless steel.
+
+鋁件與不鏽鋼接合前可進行鍍鎳處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.4 Plated Metallic Finishes，p. 30
+
+## 581. conductive finish
+
+**Pronunciation:** /kənˈdʌktɪv ˈfɪnɪʃ/
+
+**Chinese meaning:** 導電塗層；導電表面處理
+
+**Category:** Bond Factors
+
+**Difficulty:** 4
+
+**Example 1**
+
+A conductive finish is retained on a prepared bonding surface.
+
+導電塗層會保留在已處理的接合表面上。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
+
+**Example 2**
+
+A conductive finish is cleaned rather than removed before assembly.
+
+組裝前會清潔導電塗層，而不是將其移除。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
+
+## 582. nonconductive film
+
+**Pronunciation:** /ˌnɑːnkənˈdʌktɪv fɪlm/
+
+**Chinese meaning:** 非導電薄膜
+
+**Category:** Bond Factors
+
+**Difficulty:** 4
+
+**Example 1**
+
+A nonconductive film is removed from a faying surface before bonding.
+
+接合前會從配合面移除非導電薄膜。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
+
+**Example 2**
+
+A nonconductive film is removed by the least invasive practical method.
+
+非導電薄膜會以可行且侵入性最低的方法移除。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 REMOVAL OF NONCONDUCTIVE FILMS OR FINISHES，p. 31
+
+## 583. abrasive material
+
+**Pronunciation:** /əˈbreɪsɪv məˈtɪriəl/
+
+**Chinese meaning:** 研磨材料
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Use abrasive material carefully to avoid damaging the base metal.
+
+使用研磨材料時要小心，避免損傷基材。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 Removal of Nonconductive Films or Finishes，p. 31
+
+**Example 2**
+
+The abrasive material should be compatible with the surface.
+
+研磨材料應與表面材料相容。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.5 Removal of Nonconductive Films or Finishes，p. 31
+
+## 584. protective finish
+
+**Pronunciation:** /prəˈtektɪv ˈfɪnɪʃ/
+
+**Chinese meaning:** 保護性表面處理
+
+**Category:** Bond Factors
+
+**Difficulty:** 3
+
+**Example 1**
+
+A protective finish is applied to limit corrosion and surface damage.
+
+保護性表面處理用於限制腐蝕與表面損傷。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
+
+**Example 2**
+
+The original protective finish is restored after bonding work is complete.
+
+接合作業完成後會恢復原有的保護性表面處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
+
+## 585. refinishing
+
+**Pronunciation:** /ˌriːˈfɪnɪʃɪŋ/
+
+**Chinese meaning:** 重新表面處理
+
+**Category:** Bond Factors
+
+**Difficulty:** 4
+
+**Example 1**
+
+Refinishing is the restoration of a protective finish after bonding work.
+
+重新表面處理是在接合作業後恢復保護性表面處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
+
+**Example 2**
+
+Refinishing is completed soon after the original coating is removed.
+
+移除原塗層後會儘快完成重新表面處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
+
+## 586. thin paint
+
+**Pronunciation:** /θɪn peɪnt/
+
+**Chinese meaning:** 薄漆層
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates the thin paint before preparing the bond surface.
+
+技術人員在處理接合表面前會評估薄漆層。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
+
+**Example 2**
+
+The engineering team reviews "thin paint" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「薄漆層」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.6 REFINISHING，p. 31
+
+## 587. treated like
+
+**Pronunciation:** /ˈtriːtɪd laɪk/
+
+**Chinese meaning:** 被視同；像……一樣處理
+
+**Category:** Materials & Corrosion
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Faying surfaces of bond straps should be treated like other faying surfaces.
+
+搭接帶 的接合面應像其他接合面一樣處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
+
+**Example 2**
+
+Graphite-based composites should be treated like dissimilar metal couples.
+
+石墨基複合材料應像異種金屬組合一樣處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
+
+## 588. enclosure shielding integrity
+
+**Pronunciation:** /ɪnˈkloʊʒər ˈʃiːldɪŋ ɪnˈteɡrəti/
+
+**Chinese meaning:** 機箱屏蔽完整性
+
+**Category:** Special Bonding
+
+**Difficulty:** 5
+
+**Example 1**
+
+Enclosure shielding integrity is maintained across seams and access covers.
+
+機箱屏蔽完整性會在接縫與檢修蓋處維持。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
+
+**Example 2**
+
+Good enclosure shielding integrity is dependent on low-impedance joints.
+
+良好的機箱屏蔽完整性取決於低阻抗接點。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
+
+## 589. enclosure seam
+
+**Pronunciation:** /ɪnˈkloʊʒər sim/
+
+**Chinese meaning:** 機箱接縫
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the enclosure seam.
+
+機箱設計會考量機箱接縫。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
+
+**Example 2**
+
+The integration team checks the enclosure seam during assembly.
+
+整合團隊在組裝期間會檢查機箱接縫。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 31
+
+## 590. moisture
+
+**Pronunciation:** /ˈmɔɪstʃər/
+
+**Chinese meaning:** 濕氣；水分
+
+**Category:** Materials & Surface
+
+**Difficulty:** 2
+
+**Example 1**
+
+Moisture can accelerate corrosion at the joint.
+
+濕氣會加速接點腐蝕。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.2 CORROSION CONTROL，p. 46
+
+**Example 2**
+
+Seal the joint to keep moisture out.
+
+密封接點以防止濕氣進入。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 591. gasket
+
+**Pronunciation:** /ˈɡæskɪt/
+
+**Chinese meaning:** 墊片；密封墊
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+A conductive gasket can improve seam performance.
+
+導電墊片可改善接縫性能。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The gasket must be compressed within the specified range.
+
+墊片必須壓縮在規定範圍內。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 592. compression set
+
+**Pronunciation:** /kəmˈpreʃən set/
+
+**Chinese meaning:** 壓縮永久變形
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 4
+
+**Example 1**
+
+Compression set affects whether a gasket can be reused.
+
+壓縮永久變形會影響墊片是否可重複使用。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+Low compression set is important for removable covers.
+
+低壓縮永久變形對可拆蓋板很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 593. conductive gasket
+
+**Pronunciation:** /kənˈdʌktɪv ˈɡæskɪt/
+
+**Chinese meaning:** 導電墊片
+
+**Category:** Special Bonding
+
+**Difficulty:** 4
+
+**Example 1**
+
+A conductive gasket is used to bridge irregularities along an enclosure seam.
+
+導電墊片用於跨接機箱接縫的不平整處。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+A conductive gasket is selected for compression and shielding effectiveness.
+
+導電墊片會依壓縮特性與屏蔽效能選用。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 594. resilient conductive gasket
+
+**Pronunciation:** /rɪˈzɪljənt kənˈdəktɪv ˈgæskət/
+
+**Chinese meaning:** 彈性導電墊片
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the resilient conductive gasket.
+
+機箱設計會考量彈性導電墊片。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The integration team checks the resilient conductive gasket during assembly.
+
+整合團隊在組裝期間會檢查彈性導電墊片。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 595. threat frequency
+
+**Pronunciation:** /θrɛt ˈfrikwənsi/
+
+**Chinese meaning:** 威脅頻率
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the threat frequency.
+
+機箱設計會考量威脅頻率。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The integration team checks the threat frequency during assembly.
+
+整合團隊在組裝期間會檢查威脅頻率。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 596. emission frequency
+
+**Pronunciation:** /ɪˈmɪʃən ˈfrikwənsi/
+
+**Chinese meaning:** 發射頻率
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the emission frequency.
+
+機箱設計會考量發射頻率。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The integration team checks the emission frequency during assembly.
+
+整合團隊在組裝期間會檢查發射頻率。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 597. environmental seal
+
+**Pronunciation:** /ɪnˌvaɪrənˈmɛnəl sil/
+
+**Chinese meaning:** 環境密封
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the environmental seal.
+
+機箱設計會考量環境密封。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The integration team checks the environmental seal during assembly.
+
+整合團隊在組裝期間會檢查環境密封。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 598. compression-deflection capability
+
+**Pronunciation:** /kəmˈprɛʃən dɪˈflɛkʃən ˌkeɪpəˈbɪləti/
+
+**Chinese meaning:** 壓縮變形能力
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the compression-deflection capability.
+
+機箱設計會考量壓縮變形能力。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The integration team checks the compression-deflection capability during assembly.
+
+整合團隊在組裝期間會檢查壓縮變形能力。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 599. knitted wire mesh gasket
+
+**Pronunciation:** /ˈnɪtɪd waɪər mɛʃ ˈgæskət/
+
+**Chinese meaning:** 針織金屬網墊片
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the knitted wire mesh gasket.
+
+機箱設計會考量針織金屬網墊片。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The integration team checks the knitted wire mesh gasket during assembly.
+
+整合團隊在組裝期間會檢查針織金屬網墊片。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 600. elastomeric gasket
+
+**Pronunciation:** /ɪˌlæstəˈmɛrɪk ˈgæskət/
+
+**Chinese meaning:** 彈性體墊片
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the elastomeric gasket.
+
+機箱設計會考量彈性體墊片。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The integration team checks the elastomeric gasket during assembly.
+
+整合團隊在組裝期間會檢查彈性體墊片。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 601. removable cover plate
+
+**Pronunciation:** /rɪˈmuvəbəl ˈkəvər pleɪt/
+
+**Chinese meaning:** 可拆式蓋板
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the removable cover plate.
+
+機箱設計會考量可拆式蓋板。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+**Example 2**
+
+The integration team checks the removable cover plate during assembly.
+
+整合團隊在組裝期間會檢查可拆式蓋板。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.1 BONDING FOR ENCLOSURE SHIELDING INTEGRITY，p. 32
+
+## 602. mounting surface
+
+**Pronunciation:** /ˈmaʊntɪŋ ˈsɜːrfɪs/
+
+**Chinese meaning:** 安裝面
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+The mounting surface should be prepared before the connector is installed.
+
+接頭安裝前，安裝面應先完成表面準備。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
+
+**Example 2**
+
+A painted mounting surface may isolate the chassis.
+
+有塗裝的安裝面可能會使機殼電氣隔離。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
+
+## 603. connector shell
+
+**Pronunciation:** /kəˈnɛktər ʃɛl/
+
+**Chinese meaning:** 連接器外殼
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the connector shell.
+
+機箱設計會考量連接器外殼。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
+
+**Example 2**
+
+The integration team checks the connector shell during assembly.
+
+整合團隊在組裝期間會檢查連接器外殼。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 32
+
+## 604. connector backshell
+
+**Pronunciation:** /kəˈnektər ˈbækʃel/
+
+**Chinese meaning:** 連接器後殼
+
+**Category:** Special Bonding
+
+**Difficulty:** 4
+
+**Example 1**
+
+A connector backshell is bonded to the metal enclosure.
+
+連接器後殼會與金屬機箱接合。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
+
+**Example 2**
+
+The connector backshell is important for a complete cable-shield termination.
+
+連接器後殼對完整的纜線屏蔽終端很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
+
+## 605. cable shield termination
+
+**Pronunciation:** /ˈkeɪbəl ʃiːld ˌtɜːrmɪˈneɪʃən/
+
+**Chinese meaning:** 纜線屏蔽終端
+
+**Category:** Special Bonding
+
+**Difficulty:** 5
+
+**Example 1**
+
+A cable shield termination is connected to a low-impedance enclosure surface.
+
+纜線屏蔽終端會連接至低阻抗機箱表面。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
+
+**Example 2**
+
+A complete cable shield termination is necessary for effective shielding.
+
+完整的纜線屏蔽終端對有效屏蔽是必要的。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
+
+## 606. connector flange
+
+**Pronunciation:** /kəˈnɛktər flænʤ/
+
+**Chinese meaning:** 連接器法蘭
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the connector flange.
+
+機箱設計會考量連接器法蘭。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
+
+**Example 2**
+
+The integration team checks the connector flange during assembly.
+
+整合團隊在組裝期間會檢查連接器法蘭。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.2 CONNECTORS，p. 33
+
+## 607. fluid flow
+
+**Pronunciation:** /fluɪd floʊ/
+
+**Chinese meaning:** 流體流動
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the fluid flow.
+
+機箱設計會考量流體流動。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
+
+**Example 2**
+
+The integration team checks the fluid flow during assembly.
+
+整合團隊在組裝期間會檢查流體流動。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
+
+## 608. nonconductive fluid
+
+**Pronunciation:** /ˌnɑːnkənˈdʌktɪv fluɪd/
+
+**Chinese meaning:** 非導電流體
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the nonconductive fluid.
+
+機箱設計會考量非導電流體。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
+
+**Example 2**
+
+The integration team checks the nonconductive fluid during assembly.
+
+整合團隊在組裝期間會檢查非導電流體。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
+
+## 609. conductive pipe
+
+**Pronunciation:** /kənˈdəktɪv paɪp/
+
+**Chinese meaning:** 導電管路
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the conductive pipe.
+
+機箱設計會考量導電管路。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
+
+**Example 2**
+
+The integration team checks the conductive pipe during assembly.
+
+整合團隊在組裝期間會檢查導電管路。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 33
+
+## 610. volume resistivity
+
+**Pronunciation:** /ˈvɑːljuːm rɪˌzɪstɪˈvɪti/
+
+**Chinese meaning:** 體積電阻率
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+Volume resistivity determines whether a material can dissipate charge.
+
+體積電阻率決定材料是否能釋放電荷。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.1 AREAS TO BE BONDED AND CLASSIFICATION，p. 45
+
+**Example 2**
+
+Nonmetallic tubing may need a volume resistivity limit.
+
+非金屬管路可能需要體積電阻率限制。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 34
+
+## 611. nonmetallic tubing
+
+**Pronunciation:** /ˌnɑːnməˈtælɪk ˈtubɪŋ/
+
+**Chinese meaning:** 非金屬管路
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the nonmetallic tubing.
+
+機箱設計會考量非金屬管路。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 34
+
+**Example 2**
+
+The integration team checks the nonmetallic tubing during assembly.
+
+整合團隊在組裝期間會檢查非金屬管路。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.3 TUBES AND HOSES，p. 34
+
+## 612. bonding clamp
+
+**Pronunciation:** /ˈbɑːndɪŋ klæmp/
+
+**Chinese meaning:** 接合夾具
+
+**Category:** Special Bonding
+
+**Difficulty:** 3
+
+**Example 1**
+
+A bonding clamp is installed without damaging the conduit or hose.
+
+接合夾具安裝時不得損傷導管或軟管。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 34
+
+**Example 2**
+
+A bonding clamp is attached to a clean metal contact area.
+
+接合夾具會安裝在清潔的金屬接觸區域。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 34
+
+## 613. plain bonding clamp
+
+**Pronunciation:** /pleɪn ˈbɑndɪŋ klæmp/
+
+**Chinese meaning:** 無襯墊接合夾具
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the plain bonding clamp.
+
+機箱設計會考量無襯墊接合夾具。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
+
+**Example 2**
+
+The integration team checks the plain bonding clamp during assembly.
+
+整合團隊在組裝期間會檢查無襯墊接合夾具。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
+
+## 614. cushion clamp
+
+**Pronunciation:** /ˈkʊʃən klæmp/
+
+**Chinese meaning:** 緩衝夾具
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the cushion clamp.
+
+機箱設計會考量緩衝夾具。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
+
+**Example 2**
+
+The integration team checks the cushion clamp during assembly.
+
+整合團隊在組裝期間會檢查緩衝夾具。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.4 BONDING CLAMPS，p. 35
+
+## 615. rotating joint
+
+**Pronunciation:** /ˈroʊteɪtɪŋ dʒɔɪnt/
+
+**Chinese meaning:** 旋轉接頭
+
+**Category:** Special Bonding
+
+**Difficulty:** 4
+
+**Example 1**
+
+A rotating joint is bonded to prevent the accumulation of static charge.
+
+旋轉接頭會進行接合，以防止靜電荷累積。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
+
+**Example 2**
+
+A rotating joint is commonly bonded with a slip ring and brush assembly.
+
+旋轉接頭通常使用滑環與電刷組件進行接合。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
+
+## 616. slip ring
+
+**Pronunciation:** /ˈslɪp rɪŋ/
+
+**Chinese meaning:** 滑環
+
+**Category:** Special Bonding
+
+**Difficulty:** 3
+
+**Example 1**
+
+A slip ring is a conductive device used on rotating machinery.
+
+滑環是用於旋轉機械的導電裝置。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
+
+**Example 2**
+
+A slip ring is paired with a brush to provide a bonding path.
+
+滑環會搭配電刷形成接合路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
+
+## 617. phosphor-bronze finger
+
+**Pronunciation:** /ˈfɑsˌfɔr brɑnz ˈfɪŋgər/
+
+**Chinese meaning:** 磷青銅接觸片
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the phosphor-bronze finger.
+
+機箱設計會考量磷青銅接觸片。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
+
+**Example 2**
+
+The integration team checks the phosphor-bronze finger during assembly.
+
+整合團隊在組裝期間會檢查磷青銅接觸片。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.5 ROTATING JOINTS，p. 35
+
+## 618. shock mount
+
+**Pronunciation:** /ˈʃɑːk maʊnt/
+
+**Chinese meaning:** 隔振座；減震座
+
+**Category:** Special Bonding
+
+**Difficulty:** 3
+
+**Example 1**
+
+A shock mount is a support device that isolates vibration and motion.
+
+隔振座是隔離振動與位移的支撐裝置。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.6 SHOCK MOUNTS，p. 35
+
+**Example 2**
+
+A shock mount is bridged by flexible bonding straps when bonding is required.
+
+需要接合時，隔振座會以柔性接合帶跨接。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.6 SHOCK MOUNTS，p. 35
+
+## 619. piano hinge
+
+**Pronunciation:** /piˈænoʊ hɪndʒ/
+
+**Chinese meaning:** 長鉸鏈；鋼琴鉸鏈
+
+**Category:** Special Bonding
+
+**Difficulty:** 4
+
+**Example 1**
+
+A piano hinge is not a reliable bonding path when lubricant is present.
+
+有潤滑劑時，長鉸鏈不是可靠的接合路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 36
+
+**Example 2**
+
+A flexible strap across a piano hinge is an alternate electrical path.
+
+跨接長鉸鏈的柔性接合帶是替代電氣路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 36
+
+## 620. electrical
+
+**Pronunciation:** /ɪˈlektrɪkəl/
+
+**Chinese meaning:** 電氣的；電的
+
+**Category:** Electrical Engineering
+
+**Difficulty:** Basic
+
+**Example 1**
+
+Electrical equipment must be bonded to structure.
+
+電氣設備必須 搭接 到結構。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
+
+**Example 2**
+
+The electrical path should not depend on paint or adhesive.
+
+電氣路徑不應依賴油漆或膠材。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8.2 Precipitation static (P-static)，p. 121
+
+## 621. alternate electrical path
+
+**Pronunciation:** /ˈɔltərˌneɪt ɪˈlɛktrɪkəl pæθ/
+
+**Chinese meaning:** 替代電氣路徑
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the alternate electrical path.
+
+機箱設計會考量替代電氣路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 37
+
+**Example 2**
+
+The integration team checks the alternate electrical path during assembly.
+
+整合團隊在組裝期間會檢查替代電氣路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.7 HINGES，p. 37
+
+## 622. tray-to-tray bond
+
+**Pronunciation:** /treɪ tɪ treɪ bɑnd/
+
+**Chinese meaning:** 托盤間接合
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the tray-to-tray bond.
+
+機箱設計會考量托盤間接合。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
+
+**Example 2**
+
+The integration team checks the tray-to-tray bond during assembly.
+
+整合團隊在組裝期間會檢查托盤間接合。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
+
+## 623. continuous path
+
+**Pronunciation:** /kənˈtɪnjuəs pæθ/
+
+**Chinese meaning:** 連續路徑
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the continuous path.
+
+機箱設計會考量連續路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
+
+**Example 2**
+
+The integration team checks the continuous path during assembly.
+
+整合團隊在組裝期間會檢查連續路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
+
+## 624. graphite epoxy
+
+**Pronunciation:** /ˈgræˌfaɪt ɪˈpɑksi/
+
+**Chinese meaning:** 石墨環氧樹脂
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the graphite epoxy.
+
+機箱設計會考量石墨環氧樹脂。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
+
+**Example 2**
+
+The integration team checks the graphite epoxy during assembly.
+
+整合團隊在組裝期間會檢查石墨環氧樹脂。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
+
+## 625. graphite filament reinforced plastic
+
+**Pronunciation:** /ˈgræˌfaɪt ˈfɪləmənt ˌriɪnˈfɔrst ˈplæstɪk/
+
+**Chinese meaning:** 石墨纖維強化塑膠
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the graphite filament reinforced plastic.
+
+機箱設計會考量石墨纖維強化塑膠。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
+
+**Example 2**
+
+The integration team checks the graphite filament reinforced plastic during assembly.
+
+整合團隊在組裝期間會檢查石墨纖維強化塑膠。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.1 CONDUCTIVITY，p. 37
+
+## 626. short circuit
+
+**Pronunciation:** /ˌʃɔːrt ˈsɜːrkɪt/
+
+**Chinese meaning:** 短路
+
+**Category:** Electrical Safety
+
+**Difficulty:** 3
+
+**Example 1**
+
+A short circuit to the chassis can create a shock hazard.
+
+短路到機殼可能造成觸電危害。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
+
+**Example 2**
+
+The design should prevent a short circuit from entering the composite structure.
+
+設計應避免短路電流進入複材結構。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
+
+## 627. conductivity
+
+**Pronunciation:** /ˌkɑːndʌkˈtɪvəti/
+
+**Chinese meaning:** 導電率；導電性
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Graphite epoxy has much lower conductivity than aluminum.
+
+石墨環氧材料的導電性遠低於鋁。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.1 Conductivity，p. 37
+
+**Example 2**
+
+Additional metal paths can improve overall conductivity.
+
+額外金屬路徑可改善整體導電性。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.2 Bond Implementation，p. 38
+
+## 628. conductive adhesive
+
+**Pronunciation:** /kənˈdəktɪv əˈdhisɪv/
+
+**Chinese meaning:** 導電膠黏劑
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the conductive adhesive.
+
+機箱設計會考量導電膠黏劑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.2 BOND IMPLEMENTATION，p. 38
+
+**Example 2**
+
+The integration team checks the conductive adhesive during assembly.
+
+整合團隊在組裝期間會檢查導電膠黏劑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.2 BOND IMPLEMENTATION，p. 38
+
+## 629. weakens
+
+**Pronunciation:** /ˈwiːkənz/
+
+**Chinese meaning:** 削弱；使變弱
+
+**Category:** Lightning & Damage Effects
+
+**Difficulty:** Intermediate
+
+**Example 1**
+
+Lightning current weakens a fastener when excessive heat develops at the connection.
+
+當連接處產生過多熱量時，雷擊電流會削弱緊固件。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.3 Galvanic Corrosion of Dissimilar Materials，p. 27
+
+**Example 2**
+
+Corrosion weakens the bond and increases electrical resistance.
+
+腐蝕會削弱 搭接 並增加電阻。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.3 Galvanic Corrosion of Dissimilar Materials，p. 27
+
+## 630. lightning strike zone
+
+**Pronunciation:** /ˈlaɪtnɪŋ straɪk zoʊn/
+
+**Chinese meaning:** 雷擊區域
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the lightning strike zone.
+
+機箱設計會考量雷擊區域。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
+
+**Example 2**
+
+The integration team checks the lightning strike zone during assembly.
+
+整合團隊在組裝期間會檢查雷擊區域。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
+
+## 631. metallic pathway
+
+**Pronunciation:** /məˈtælɪk ˈpæθˌweɪ/
+
+**Chinese meaning:** 金屬導電路徑
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the metallic pathway.
+
+機箱設計會考量金屬導電路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
+
+**Example 2**
+
+The integration team checks the metallic pathway during assembly.
+
+整合團隊在組裝期間會檢查金屬導電路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.9.3 LIGHTNING AND FAULT CURRENTS，p. 38
+
+## 632. delamination
+
+**Pronunciation:** /diːˌlæməˈneɪʃən/
+
+**Chinese meaning:** 分層；剝離
+
+**Category:** Materials & Surface
+
+**Difficulty:** 4
+
+**Example 1**
+
+High current at a fastener can cause local heating and delamination.
+
+緊固件處的高電流可能造成局部發熱與分層。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.3 Lightning and Fault Currents，p. 38
+
+**Example 2**
+
+Composite delamination is a serious structural concern.
+
+複材分層是嚴重的結構問題。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.9.3 Lightning and Fault Currents，p. 38
+
+## 633. conductive metal strip
+
+**Pronunciation:** /kənˈdəktɪv ˈmɛtəl strɪp/
+
+**Chinese meaning:** 導電金屬帶
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the conductive metal strip.
+
+機箱設計會考量導電金屬帶。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 39
+
+**Example 2**
+
+The integration team checks the conductive metal strip during assembly.
+
+整合團隊在組裝期間會檢查導電金屬帶。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 39
+
+## 634. multilayer insulation
+
+**Pronunciation:** /ˌmʌltiˈleɪər ˌɪnsəˈleɪʃən/
+
+**Chinese meaning:** 多層絕熱材料
+
+**Category:** Special Bonding
+
+**Difficulty:** 5
+
+**Example 1**
+
+Multilayer insulation is a thermal blanket made from several thin layers.
+
+多層絕熱材料是由多層薄膜構成的熱控毯。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 40
+
+**Example 2**
+
+Conductive multilayer insulation is bonded to prevent static-charge buildup.
+
+導電多層絕熱材料會進行接合，以防止靜電荷累積。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.10 MULTILAYER INSULATION，p. 40
+
+## 635. honeycomb panel
+
+**Pronunciation:** /ˈhəniˌkoʊm ˈpænəl/
+
+**Chinese meaning:** 蜂巢板
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the honeycomb panel.
+
+機箱設計會考量蜂巢板。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.11 METAL HONEYCOMB PANELS，p. 40
+
+**Example 2**
+
+The integration team checks the honeycomb panel during assembly.
+
+整合團隊在組裝期間會檢查蜂巢板。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.11 METAL HONEYCOMB PANELS，p. 40
+
+## 636. equipment rack
+
+**Pronunciation:** /ɪˈkwɪpmənt ræk/
+
+**Chinese meaning:** 設備機架；設備架
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+The avionics panel can be treated like a small equipment rack.
+
+航電板可視為小型設備機架。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
+
+**Example 2**
+
+An equipment rack should provide defined mounting and bonding points.
+
+設備機架應提供明確的安裝與接合點。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
+
+## 637. mounting bracket
+
+**Pronunciation:** /ˈmaʊntɪŋ ˈbrækɪt/
+
+**Chinese meaning:** 安裝支架
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 3
+
+**Example 1**
+
+The mounting bracket must have a defined electrical path.
+
+安裝支架必須有明確的電氣路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
+
+**Example 2**
+
+Do not rely on a painted mounting bracket for RF return.
+
+不要依賴有塗裝的安裝支架作為 RF 回流。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 41
+
+## 638. facility ground
+
+**Pronunciation:** /fəˈsɪlɪti graʊnd/
+
+**Chinese meaning:** 設施接地
+
+**Category:** Special Applications
+
+**Difficulty:** 4
+
+**Example 1**
+
+The enclosure design accounts for the facility ground.
+
+機箱設計會考量設施接地。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 42
+
+**Example 2**
+
+The integration team checks the facility ground during assembly.
+
+整合團隊在組裝期間會檢查設施接地。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.4.12 EQUIPMENT RACKS，p. 42
+
+## 639. quality record
+
+**Pronunciation:** /ˈkwɑːləti ˈrekərd/
+
+**Chinese meaning:** 品質紀錄
+
+**Category:** Verification
+
+**Difficulty:** 3
+
+**Example 1**
+
+Quality records should include bonding resistance measurements.
+
+品質紀錄應包含接合電阻量測值。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+The quality record supports final acceptance.
+
+品質紀錄可支援最終驗收。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+## 640. verification matrix
+
+**Pronunciation:** /ˌverɪfɪˈkeɪʃən ˈmeɪtrɪks/
+
+**Chinese meaning:** 驗證矩陣
+
+**Category:** Verification
+
+**Difficulty:** 4
+
+**Example 1**
+
+A verification matrix maps each bonding path to a test method.
+
+驗證矩陣會將每條接合路徑對應到測試方法。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.2 Intra-system electromagnetic compatibility (EMC)，p. 61
+
+**Example 2**
+
+The avionics ring should have its own verification matrix.
+
+航電環應建立自己的驗證矩陣。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
+
+## 641. bond verification
+
+**Pronunciation:** /bɑːnd ˌverɪfɪˈkeɪʃən/
+
+**Chinese meaning:** 接合驗證
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+Bond verification is the process of confirming that a bond meets its requirements.
+
+接合驗證是確認接合符合要求的流程。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+Bond verification is performed by inspection or resistance measurement.
+
+接合驗證會以檢查或電阻量測執行。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+## 642. milliohm meter
+
+**Pronunciation:** /ˈmɪliˌoʊm ˈmiːtər/
+
+**Chinese meaning:** 毫歐姆計
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+A milliohm meter is used to measure very low electrical resistance.
+
+毫歐姆計用於量測極低的電阻。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+A milliohm meter is connected with separate current and voltage leads.
+
+毫歐姆計會使用分離的電流與電壓導線連接。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+## 643. four-wire method
+
+**Pronunciation:** /ˈfɔːr waɪər ˈmeθəd/
+
+**Chinese meaning:** 四線式量測法
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+A four-wire method is used to reduce lead-resistance error.
+
+四線式量測法用於降低導線電阻造成的誤差。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+The four-wire method is suitable for low-resistance bond measurements.
+
+四線式量測法適合低電阻接合量測。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+## 644. verification requirement
+
+**Pronunciation:** /ˌverɪfɪˈkeɪʃən rɪˈkwaɪərmənt/
+
+**Chinese meaning:** 驗證要求
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+A verification requirement is a defined method for confirming compliance.
+
+驗證要求是確認符合性的明確方法。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+Each verification requirement is linked to the applicable bond class.
+
+每項驗證要求都會連結至適用的接合分類。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+## 645. test data sheet
+
+**Pronunciation:** /test ˈdeɪtə ʃiːt/
+
+**Chinese meaning:** 測試資料表
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 3
+
+**Example 1**
+
+A test data sheet is a record of measured bond values.
+
+測試資料表是接合量測值的紀錄。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+The test data sheet is retained as objective evidence of verification.
+
+測試資料表會保留作為驗證的客觀證據。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+## 646. workmanship
+
+**Pronunciation:** /ˈwɜːrkmənʃɪp/
+
+**Chinese meaning:** 工藝品質；施工品質
+
+**Category:** Manufacturing
+
+**Difficulty:** 3
+
+**Example 1**
+
+Resistance measurement can verify workmanship quality.
+
+電阻量測可驗證施工品質。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+Poor workmanship may create an intermittent connection.
+
+施工品質不良可能造成間歇性連接。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+## 647. workmanship resistance measurement
+
+**Pronunciation:** /ˈwərkmənˌʃɪp rɪˈzɪstəns ˈmɛʒərmənt/
+
+**Chinese meaning:** 工藝電阻量測
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The verification plan includes the workmanship resistance measurement.
+
+驗證計畫會納入工藝電阻量測。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+The engineering team reviews "workmanship resistance measurement" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「工藝電阻量測」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+## 648. mounted equipment
+
+**Pronunciation:** /ˈmaʊnɪd ɪkˈwɪpmənt/
+
+**Chinese meaning:** 已安裝設備
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The verification plan includes the mounted equipment.
+
+驗證計畫會納入已安裝設備。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+**Example 2**
+
+The engineering team reviews "mounted equipment" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「已安裝設備」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+## 649. structural joint
+
+**Pronunciation:** /ˈstrəkʧərəl ʤɔɪnt/
+
+**Chinese meaning:** 結構接頭
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The verification plan includes the structural joint.
+
+驗證計畫會納入結構接頭。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+**Example 2**
+
+The engineering team reviews "structural joint" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「結構接頭」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+## 650. ground strap measurement
+
+**Pronunciation:** /graʊnd stræp ˈmɛʒərmənt/
+
+**Chinese meaning:** 接地帶量測
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The verification plan includes the ground strap measurement.
+
+驗證計畫會納入接地帶量測。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+**Example 2**
+
+The engineering team reviews "ground strap measurement" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「接地帶量測」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+## 651. MLI attach point
+
+**Pronunciation:** /em el aɪ əˈtæʧ pɔɪnt/
+
+**Chinese meaning:** 多層絕熱材固定點
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The verification plan includes the MLI attach point.
+
+驗證計畫會納入多層絕熱材固定點。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+**Example 2**
+
+The engineering team reviews "MLI attach point" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「多層絕熱材固定點」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+## 652. connector body
+
+**Pronunciation:** /kəˈnɛktər ˈbɑdi/
+
+**Chinese meaning:** 連接器本體
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The verification plan includes the connector body.
+
+驗證計畫會納入連接器本體。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+**Example 2**
+
+The engineering team reviews "connector body" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「連接器本體」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+## 653. adjacent metal part
+
+**Pronunciation:** /əˈʤeɪsənt ˈmɛtəl pɑrt/
+
+**Chinese meaning:** 相鄰金屬零件
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The verification plan includes the adjacent metal part.
+
+驗證計畫會納入相鄰金屬零件。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+**Example 2**
+
+The engineering team reviews "adjacent metal part" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「相鄰金屬零件」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 43
+
+## 654. implementation
+
+**Pronunciation:** /ˌɪmplɪmenˈteɪʃən/
+
+**Chinese meaning:** 實作；落實；執行
+
+**Category:** Requirements & Process
+
+**Difficulty:** 3
+
+**Example 1**
+
+The implementation must be shown on the engineering drawing.
+
+實作方式必須呈現在工程圖面上。
+
+**Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 14
+
+**Example 2**
+
+Good implementation makes the design easier to verify.
+
+良好的落實方式會讓設計更容易驗證。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
+
+## 655. surface preparation
+
+**Pronunciation:** /ˈsɜːrfɪs ˌprepəˈreɪʃən/
+
+**Chinese meaning:** 表面準備；表面處理前準備
+
+**Category:** Manufacturing
+
+**Difficulty:** 3
+
+**Example 1**
+
+Surface preparation must be defined before manufacturing.
+
+表面準備必須在製造前定義清楚。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+The drawing should specify the required surface preparation.
+
+圖面應指定所需的表面準備。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
+
+## 656. engineering drawing
+
+**Pronunciation:** /ˌendʒɪˈnɪrɪŋ ˈdrɔːɪŋ/
+
+**Chinese meaning:** 工程圖面
+
+**Category:** Drawing & Documentation
+
+**Difficulty:** 3
+
+**Example 1**
+
+The engineering drawing must identify each bonded area.
+
+工程圖面必須標示每個接合區域。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+Manufacturing follows the notes on the engineering drawing.
+
+製造單位依照工程圖面上的註記執行。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 657. fabrication drawing
+
+**Pronunciation:** /ˌfæbrɪˈkeɪʃən ˈdrɔːɪŋ/
+
+**Chinese meaning:** 製造圖
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 3
+
+**Example 1**
+
+A fabrication drawing is used to communicate bonding details for a part.
+
+製造圖用於傳達零件的接合細節。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+A fabrication drawing is prepared with the required materials and finishes.
+
+製造圖會標示所需材料與表面處理。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 658. assembly drawing
+
+**Pronunciation:** /əˈsembli ˈdrɔːɪŋ/
+
+**Chinese meaning:** 組裝圖
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 3
+
+**Example 1**
+
+An assembly drawing is used to show bonding between joined parts.
+
+組裝圖用於顯示相接零件之間的接合。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+An assembly drawing is prepared with local or flag notes where necessary.
+
+必要時，組裝圖會加入局部註記或旗標註記。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 659. bonding symbol
+
+**Pronunciation:** /ˈbɑːndɪŋ ˈsɪmbəl/
+
+**Chinese meaning:** 接合符號
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 3
+
+**Example 1**
+
+A bonding symbol is used to identify a required bonding location.
+
+接合符號用於識別必要的接合位置。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+A bonding symbol is placed near the applicable drawing note.
+
+接合符號會放在適用的圖面註記附近。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 660. production inspection
+
+**Pronunciation:** /prəˈdʌkʃən ɪnˈspekʃən/
+
+**Chinese meaning:** 生產檢驗
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+Production inspection is used to confirm that bonding details are correctly built.
+
+生產檢驗用於確認接合細節已正確製作。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+A clear drawing note is important for repeatable production inspection.
+
+清楚的圖面註記對可重複的生產檢驗很重要。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 661. area to be bonded
+
+**Pronunciation:** /ˈɛriə tɪ bi ˈbɑndɪd/
+
+**Chinese meaning:** 待接合區域
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the area to be bonded before releasing the drawing.
+
+圖面發行前，審查人員會檢查待接合區域。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+The engineering team reviews "area to be bonded" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「待接合區域」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 662. class of bond
+
+**Pronunciation:** /klæs əv bɑnd/
+
+**Chinese meaning:** 接合等級
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the class of bond before releasing the drawing.
+
+圖面發行前，審查人員會檢查接合等級。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+The engineering team reviews "class of bond" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「接合等級」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 663. strap dimension
+
+**Pronunciation:** /stræp dɪˈmɛnʃən/
+
+**Chinese meaning:** 接合帶尺寸
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the strap dimension before releasing the drawing.
+
+圖面發行前，審查人員會檢查接合帶尺寸。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+The engineering team reviews "strap dimension" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「接合帶尺寸」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 664. strap location
+
+**Pronunciation:** /stræp loʊˈkeɪʃən/
+
+**Chinese meaning:** 接合帶位置
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the strap location before releasing the drawing.
+
+圖面發行前，審查人員會檢查接合帶位置。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+The engineering team reviews "strap location" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「接合帶位置」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 665. fastener torque
+
+**Pronunciation:** /ˈfæsənər tɔrk/
+
+**Chinese meaning:** 緊固件扭矩
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the fastener torque before releasing the drawing.
+
+圖面發行前，審查人員會檢查緊固件扭矩。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+The engineering team reviews "fastener torque" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「緊固件扭矩」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 666. critical bond path
+
+**Pronunciation:** /ˈkrɪtɪkəl bɑnd pæθ/
+
+**Chinese meaning:** 關鍵接合路徑
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the critical bond path before releasing the drawing.
+
+圖面發行前，審查人員會檢查關鍵接合路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+The engineering team reviews "critical bond path" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「關鍵接合路徑」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 667. drawing release
+
+**Pronunciation:** /drɔɪŋ riˈlis/
+
+**Chinese meaning:** 圖面發行
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The drawing release follows approval of the bonding details.
+
+圖面發行會在接合細節獲核准後進行。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+**Example 2**
+
+The engineering team reviews "drawing release" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「圖面發行」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6 ENGINEERING DRAWINGS，p. 43
+
+## 668. bonding note
+
+**Pronunciation:** /ˈbɑːndɪŋ noʊt/
+
+**Chinese meaning:** 接合註記
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 3
+
+**Example 1**
+
+A bonding note is a drawing instruction for preparing or verifying a bond.
+
+接合註記是用於處理或驗證接合的圖面指示。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 44
+
+**Example 2**
+
+A bonding note is placed where manufacturing personnel can apply it correctly.
+
+接合註記會放在製造人員能正確執行的位置。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 44
+
+## 669. title block
+
+**Pronunciation:** /ˈtaɪtəl blɑk/
+
+**Chinese meaning:** 圖框標題欄
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the title block before releasing the drawing.
+
+圖面發行前，審查人員會檢查圖框標題欄。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
+
+**Example 2**
+
+The engineering team reviews "title block" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「圖框標題欄」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
+
+## 670. drawing leader
+
+**Pronunciation:** /drɔɪŋ ˈlidər/
+
+**Chinese meaning:** 圖面引線
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the drawing leader before releasing the drawing.
+
+圖面發行前，審查人員會檢查圖面引線。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
+
+**Example 2**
+
+The engineering team reviews "drawing leader" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「圖面引線」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
+
+## 671. surface finish callout
+
+**Pronunciation:** /ˈsərfəs ˈfɪnɪʃ ˈkɔːlaʊt/
+
+**Chinese meaning:** 表面處理註記
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the surface finish callout before releasing the drawing.
+
+圖面發行前，審查人員會檢查表面處理註記。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
+
+**Example 2**
+
+The engineering team reviews "surface finish callout" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「表面處理註記」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2 DRAWING NOTES，p. 45
+
+## 672. drawing note
+
+**Pronunciation:** /ˈdrɔːɪŋ noʊt/
+
+**Chinese meaning:** 圖面註記
+
+**Category:** Drawing & Documentation
+
+**Difficulty:** 3
+
+**Example 1**
+
+A drawing note should specify cleaning and resistance requirements.
+
+圖面註記應指定清潔與電阻要求。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
+
+**Example 2**
+
+Use a local drawing note for a special bonding location.
+
+對特殊接合位置使用局部圖面註記。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.2 LOCAL AND FLAG NOTES，p. 45
+
+## 673. general note
+
+**Pronunciation:** /ˈdʒenrəl noʊt/
+
+**Chinese meaning:** 一般註記
+
+**Category:** Drawing & Documentation
+
+**Difficulty:** 2
+
+**Example 1**
+
+A general note applies to the entire drawing.
+
+一般註記適用於整張圖面。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
+
+**Example 2**
+
+The general note can define the default cleaning requirement.
+
+一般註記可定義預設清潔要求。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
+
+## 674. flag note
+
+**Pronunciation:** /flæɡ noʊt/
+
+**Chinese meaning:** 旗標註記；符號註記
+
+**Category:** Drawing & Documentation
+
+**Difficulty:** 3
+
+**Example 1**
+
+A flag note can be reused at multiple drawing locations.
+
+旗標註記可重複用於圖面多個位置。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.2 LOCAL AND FLAG NOTES，p. 45
+
+**Example 2**
+
+The flag note identifies surfaces that require preparation.
+
+旗標註記可標示需要表面準備的位置。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.2.1 GENERAL NOTES，p. 45
+
+## 675. faying surface
+
+**Pronunciation:** /ˈfeɪɪŋ ˈsɜːrfɪs/
+
+**Chinese meaning:** 接合面；貼合面
+
+**Category:** Mechanical Integration
+
+**Difficulty:** 4
+
+**Example 1**
+
+The faying surface must be cleaned before assembly.
+
+接合面在組裝前必須清潔。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
+
+**Example 2**
+
+Paint on the faying surface will degrade the electrical connection.
+
+接合面上的油漆會降低電氣連接品質。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 Aluminum to Aluminum Faying Surfaces，p. 47
+
+## 676. anodize
+
+**Pronunciation:** /ˈænədaɪz/
+
+**Chinese meaning:** 陽極處理；陽極氧化
+
+**Category:** Materials & Surface
+
+**Difficulty:** 3
+
+**Example 1**
+
+Anodize is usually nonconductive and must be removed from bonding areas.
+
+陽極處理通常不導電，必須從接合區域移除。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
+
+**Example 2**
+
+The drawing should mask the contact area before anodize.
+
+圖面應要求在陽極處理前遮蔽接觸區域。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
+
+## 677. work instruction
+
+**Pronunciation:** /wɜːrk ɪnˈstrʌkʃən/
+
+**Chinese meaning:** 作業指導書；工作指令
+
+**Category:** Manufacturing
+
+**Difficulty:** 3
+
+**Example 1**
+
+The work instruction should describe how to prepare the surface.
+
+作業指導書應說明如何進行表面準備。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，7 Mobile ship/ground defense 1000，p. 92
+
+**Example 2**
+
+Do not leave critical bonding steps only in the presentation.
+
+不要只把關鍵接合步驟留在簡報中。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，7 Mobile ship/ground defense 1000，p. 92
+
+## 678. local note
+
+**Pronunciation:** /ˈloʊkəl noʊt/
+
+**Chinese meaning:** 局部註記
+
+**Category:** Drawing & Documentation
+
+**Difficulty:** 2
+
+**Example 1**
+
+A local note applies only to a specific location.
+
+局部註記只適用於特定位置。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
+
+**Example 2**
+
+Use a local note when one joint has a different resistance limit.
+
+當某個接點有不同電阻限制時，使用局部註記。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
+
+## 679. electrically conductive surface
+
+**Pronunciation:** /ɪˈlɛktrɪkəli kənˈdəktɪv ˈsərfəs/
+
+**Chinese meaning:** 導電表面
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the electrically conductive surface before releasing the drawing.
+
+圖面發行前，審查人員會檢查導電表面。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
+
+**Example 2**
+
+The engineering team reviews "electrically conductive surface" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「導電表面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.1 CLEANING，p. 46
+
+## 680. masking requirement
+
+**Pronunciation:** /ˈmæskɪŋ rɪkˈwaɪrmənt/
+
+**Chinese meaning:** 遮蔽要求
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the masking requirement before releasing the drawing.
+
+圖面發行前，審查人員會檢查遮蔽要求。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
+
+**Example 2**
+
+The engineering team reviews "masking requirement" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「遮蔽要求」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
+
+## 681. chemical film treatment
+
+**Pronunciation:** /ˈkɛmɪkəl fɪlm ˈtritmənt/
+
+**Chinese meaning:** 化學膜處理
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the chemical film treatment before releasing the drawing.
+
+圖面發行前，審查人員會檢查化學膜處理。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
+
+**Example 2**
+
+The engineering team reviews "chemical film treatment" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「化學膜處理」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.1 ALUMINUM TO ALUMINUM FAYING SURFACES，p. 47
+
+## 682. electroless nickel plate
+
+**Pronunciation:** /ɪˈlɛktrələs ˈnɪkəl pleɪt/
+
+**Chinese meaning:** 化學鎳鍍層
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the electroless nickel plate before releasing the drawing.
+
+圖面發行前，審查人員會檢查化學鎳鍍層。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.3.2 ALUMINUM TO STAINLESS STEEL TITANIUM OR INCONEL，p. 48
+
+**Example 2**
+
+The engineering team reviews "electroless nickel plate" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「化學鎳鍍層」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.2 ALUMINUM TO STAINLESS STEEL TITANIUM OR INCONEL，p. 48
+
+## 683. free iron contamination
+
+**Pronunciation:** /fri aɪərn kənˌtæməˈneɪʃən/
+
+**Chinese meaning:** 游離鐵污染
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the free iron contamination before releasing the drawing.
+
+圖面發行前，審查人員會檢查游離鐵污染。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.3.3 STAINLESS STEEL INTERFACES，p. 48
+
+**Example 2**
+
+The engineering team reviews "free iron contamination" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「游離鐵污染」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.3.3 STAINLESS STEEL INTERFACES，p. 48
+
+## 684. corrosion inhibiting compound
+
+**Pronunciation:** /kərˈoʊʒən ˌɪnˈhɪbətɪŋ ˈkɑmpaʊnd/
+
+**Chinese meaning:** 防蝕保護劑
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the corrosion inhibiting compound before releasing the drawing.
+
+圖面發行前，審查人員會檢查防蝕保護劑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
+
+**Example 2**
+
+The engineering team reviews "corrosion inhibiting compound" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「防蝕保護劑」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
+
+## 685. strippable plastic coating
+
+**Pronunciation:** /ˈstrɪpəbəl ˈplæstɪk ˈkoʊtɪŋ/
+
+**Chinese meaning:** 可剝式塑膠塗層
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the strippable plastic coating before releasing the drawing.
+
+圖面發行前，審查人員會檢查可剝式塑膠塗層。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
+
+**Example 2**
+
+The engineering team reviews "strippable plastic coating" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「可剝式塑膠塗層」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
+
+## 686. exposed surface
+
+**Pronunciation:** /ɪkˈspoʊzd ˈsərfəs/
+
+**Chinese meaning:** 外露表面
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the exposed surface before releasing the drawing.
+
+圖面發行前，審查人員會檢查外露表面。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
+
+**Example 2**
+
+The engineering team reviews "exposed surface" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「外露表面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
+
+## 687. oxidation prevention
+
+**Pronunciation:** /ˌɑksəˈdeɪʃən priˈvɛnʃən/
+
+**Chinese meaning:** 防止氧化
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the oxidation prevention before releasing the drawing.
+
+圖面發行前，審查人員會檢查防止氧化。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
+
+**Example 2**
+
+The engineering team reviews "oxidation prevention" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「防止氧化」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.4.4 PROTECTION OF EXPOSED SURFACES，p. 48
+
+## 688. connector panel drawing
+
+**Pronunciation:** /kəˈnɛktər ˈpænəl drɔɪŋ/
+
+**Chinese meaning:** 連接器面板圖
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the connector panel drawing before releasing the drawing.
+
+圖面發行前，審查人員會檢查連接器面板圖。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
+
+**Example 2**
+
+The engineering team reviews "connector panel drawing" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「連接器面板圖」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
+
+## 689. equipment installation drawing
+
+**Pronunciation:** /ɪkˈwɪpmənt ˌɪnstəˈleɪʃən drɔɪŋ/
+
+**Chinese meaning:** 設備安裝圖
+
+**Category:** Verification & Drawings
+
+**Difficulty:** 4
+
+**Example 1**
+
+The reviewer checks the equipment installation drawing before releasing the drawing.
+
+圖面發行前，審查人員會檢查設備安裝圖。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
+
+**Example 2**
+
+The engineering team reviews "equipment installation drawing" before releasing the drawing.
+
+工程團隊會在圖面發行前審查「設備安裝圖」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，6.5 EXAMPLE DRAWINGS，p. 48
+
+## 690. bonding checklist
+
+**Pronunciation:** /ˈbɑːndɪŋ ˈtʃeklɪst/
+
+**Chinese meaning:** 電氣接合檢查表
+
+**Category:** Design Review
+
+**Difficulty:** 3
+
+**Example 1**
+
+A bonding checklist is used to review the design before release.
+
+電氣接合檢查表用於設計發布前的審查。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The bonding checklist is organized by design and verification topics.
+
+電氣接合檢查表會依設計與驗證主題編排。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 691. inspection access
+
+**Pronunciation:** /ɪnˈspekʃən ˈækses/
+
+**Chinese meaning:** 檢查可達性
+
+**Category:** Design Review
+
+**Difficulty:** 4
+
+**Example 1**
+
+Inspection access is necessary for examining a completed bond.
+
+檢查可達性對檢視完成的接合是必要的。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+Adequate inspection access is considered during mechanical layout.
+
+機構配置時會考量足夠的檢查可達性。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 692. installation sequence
+
+**Pronunciation:** /ˌɪnstəˈleɪʃən ˈsiːkwəns/
+
+**Chinese meaning:** 安裝順序
+
+**Category:** Design Review
+
+**Difficulty:** 4
+
+**Example 1**
+
+An installation sequence is planned so bonding surfaces remain clean.
+
+安裝順序會經過規劃，使接合面保持清潔。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The installation sequence is included in the work instructions when needed.
+
+必要時，安裝順序會納入工作指示。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 693. environmental exposure
+
+**Pronunciation:** /ɪnˌvaɪrənˈmentəl ɪkˈspoʊʒər/
+
+**Chinese meaning:** 環境暴露
+
+**Category:** Design Review
+
+**Difficulty:** 4
+
+**Example 1**
+
+Environmental exposure is considered when selecting corrosion protection.
+
+選擇防蝕措施時會考量環境暴露。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+Expected environmental exposure is reviewed for each bonding location.
+
+每個接合位置都會審查預期的環境暴露。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 694. checklist item
+
+**Pronunciation:** /ˈtʃeklɪst ˈaɪtəm/
+
+**Chinese meaning:** 檢查表項目
+
+**Category:** Design Review
+
+**Difficulty:** 3
+
+**Example 1**
+
+A checklist item is a single design or verification question that requires review.
+
+檢查表項目是需要審查的單一設計或驗證問題。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+Each checklist item is closed before the bonding design is released.
+
+接合設計發布前，每個檢查表項目都會完成確認。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 695. designated bond area
+
+**Pronunciation:** /ˈdɛzɪgˌneɪtɪd bɑnd ˈɛriə/
+
+**Chinese meaning:** 指定接合區域
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "designated bond area" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「指定接合區域」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "designated bond area" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「指定接合區域」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 696. clean mating surface
+
+**Pronunciation:** /klin ˈmeɪtɪŋ ˈsərfəs/
+
+**Chinese meaning:** 清潔的配合面
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "clean mating surface" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「清潔的配合面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "clean mating surface" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「清潔的配合面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 697. oil-free surface
+
+**Pronunciation:** /ɔɪl fri ˈsərfəs/
+
+**Chinese meaning:** 無油表面
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "oil-free surface" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「無油表面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "oil-free surface" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「無油表面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 698. oxide-free surface
+
+**Pronunciation:** /ˈɑkˌsaɪd fri ˈsərfəs/
+
+**Chinese meaning:** 無氧化物表面
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "oxide-free surface" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「無氧化物表面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "oxide-free surface" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「無氧化物表面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 699. corrosive agent
+
+**Pronunciation:** /kərˈoʊsɪv ˈeɪʤənt/
+
+**Chinese meaning:** 腐蝕性介質
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "corrosive agent" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「腐蝕性介質」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "corrosive agent" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「腐蝕性介質」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 700. electrolytic path
+
+**Pronunciation:** /ˌɪˌlɛktrəˈlɪtɪk pæθ/
+
+**Chinese meaning:** 電解路徑
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "electrolytic path" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「電解路徑」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "electrolytic path" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「電解路徑」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 701. solid contaminant
+
+**Pronunciation:** /ˈsɑləd kənˈtæmənənt/
+
+**Chinese meaning:** 固體污染物
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "solid contaminant" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「固體污染物」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "solid contaminant" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「固體污染物」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 702. low-resistance interface
+
+**Pronunciation:** /loʊ rɪˈzɪstəns ˈɪnərˌfeɪs/
+
+**Chinese meaning:** 低電阻介面
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "low-resistance interface" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「低電阻介面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "low-resistance interface" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「低電阻介面」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 703. finish restoration
+
+**Pronunciation:** /ˈfɪnɪʃ ˌrɛstərˈeɪʃən/
+
+**Chinese meaning:** 表面處理復原
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "finish restoration" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「表面處理復原」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "finish restoration" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「表面處理復原」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 704. compatible material
+
+**Pronunciation:** /kəmˈpætəbəl məˈtɪriəl/
+
+**Chinese meaning:** 相容材料
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "compatible material" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「相容材料」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "compatible material" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「相容材料」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 705. high-current capability
+
+**Pronunciation:** /haɪ ˈkɑrənt ˌkeɪpəˈbɪləti/
+
+**Chinese meaning:** 高電流承載能力
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "high-current capability" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「高電流承載能力」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "high-current capability" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「高電流承載能力」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 706. hostile environment
+
+**Pronunciation:** /ˈhɑstəl ɪnˈvaɪrənmənt/
+
+**Chinese meaning:** 惡劣環境
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "hostile environment" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「惡劣環境」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "hostile environment" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「惡劣環境」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 707. accessible location
+
+**Pronunciation:** /ækˈsɛsəbəl loʊˈkeɪʃən/
+
+**Chinese meaning:** 可接近位置
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "accessible location" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「可接近位置」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "accessible location" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「可接近位置」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 708. replacement access
+
+**Pronunciation:** /rɪˈpleɪsmənt ˈækˌsɛs/
+
+**Chinese meaning:** 更換作業空間
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "replacement access" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「更換作業空間」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "replacement access" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「更換作業空間」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 709. direct joining
+
+**Pronunciation:** /dɪˈrɛkt ˈʤɔɪnɪŋ/
+
+**Chinese meaning:** 直接連接
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "direct joining" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「直接連接」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "direct joining" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「直接連接」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 710. adjacent finish
+
+**Pronunciation:** /əˈʤeɪsənt ˈfɪnɪʃ/
+
+**Chinese meaning:** 鄰近表面處理
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "adjacent finish" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「鄰近表面處理」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "adjacent finish" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「鄰近表面處理」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 711. drawing designation
+
+**Pronunciation:** /drɔɪŋ ˌdɛzɪgˈneɪʃən/
+
+**Chinese meaning:** 圖面標示
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "drawing designation" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「圖面標示」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "drawing designation" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「圖面標示」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 712. inspection criterion
+
+**Pronunciation:** /ˌɪnˈspɛkʃən kraɪˈtɪriən/
+
+**Chinese meaning:** 檢查準則
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "inspection criterion" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「檢查準則」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "inspection criterion" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「檢查準則」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 713. acceptance criterion
+
+**Pronunciation:** /əkˈsɛptəns kraɪˈtɪriən/
+
+**Chinese meaning:** 驗收準則
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "acceptance criterion" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「驗收準則」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "acceptance criterion" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「驗收準則」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 714. nonconformance
+
+**Pronunciation:** /ˌnɑːnkənˈfɔːrməns/
+
+**Chinese meaning:** 不符合事項
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "nonconformance" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「不符合事項」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "nonconformance" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「不符合事項」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 715. inspection finding
+
+**Pronunciation:** /ˌɪnˈspɛkʃən ˈfaɪndɪŋ/
+
+**Chinese meaning:** 檢查發現事項
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "inspection finding" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「檢查發現事項」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "inspection finding" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「檢查發現事項」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 716. process control
+
+**Pronunciation:** /ˈprɔˌsɛs kənˈtroʊl/
+
+**Chinese meaning:** 製程管制
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "process control" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「製程管制」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "process control" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「製程管制」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 717. bond integrity
+
+**Pronunciation:** /bɑnd ˌɪnˈtɛgrəti/
+
+**Chinese meaning:** 接合完整性
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "bond integrity" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「接合完整性」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+**Example 2**
+
+The reviewer records the result for "bond integrity" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「接合完整性」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 55
+
+## 718. measurement point
+
+**Pronunciation:** /ˈmeʒərmənt pɔɪnt/
+
+**Chinese meaning:** 量測點
+
+**Category:** Design Review
+
+**Difficulty:** 3
+
+**Example 1**
+
+A measurement point is a defined location for checking bond resistance.
+
+量測點是檢查接合電阻的明確位置。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+Each measurement point is accessible to the verification technician.
+
+每個量測點都能讓驗證技術人員接近。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 719. test lead
+
+**Pronunciation:** /test liːd/
+
+**Chinese meaning:** 測試導線
+
+**Category:** Design Review
+
+**Difficulty:** 3
+
+**Example 1**
+
+A test lead is a conductor that connects the meter to the bond.
+
+測試導線是連接儀表與接合處的導體。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+A short test lead is useful for reducing measurement error.
+
+較短的測試導線有助於降低量測誤差。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 720. bond resistance limit
+
+**Pronunciation:** /bɑːnd rɪˈzɪstəns ˈlɪmɪt/
+
+**Chinese meaning:** 接合電阻限值
+
+**Category:** Design Review
+
+**Difficulty:** 4
+
+**Example 1**
+
+A bond resistance limit is the maximum acceptable measured resistance.
+
+接合電阻限值是可接受量測電阻的最大值。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+The bond resistance limit is selected for the applicable bond class.
+
+接合電阻限值會依適用的接合分類選定。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 721. compliance evidence
+
+**Pronunciation:** /kəmˈplaɪəns ˈevɪdəns/
+
+**Chinese meaning:** 符合性證據
+
+**Category:** Design Review
+
+**Difficulty:** 4
+
+**Example 1**
+
+Compliance evidence is information that demonstrates a requirement is satisfied.
+
+符合性證據是證明需求已滿足的資訊。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+Recorded test data is retained as compliance evidence.
+
+已記錄的測試資料會保留作為符合性證據。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 722. corrective action
+
+**Pronunciation:** /kəˈrektɪv ˈækʃən/
+
+**Chinese meaning:** 矯正措施
+
+**Category:** Design Review
+
+**Difficulty:** 4
+
+**Example 1**
+
+A corrective action is a change that resolves an identified bonding problem.
+
+矯正措施是解決已識別接合問題的變更。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+A corrective action is recorded when inspection finds an unacceptable bond.
+
+檢驗發現不合格接合時會記錄矯正措施。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 723. strap sizing
+
+**Pronunciation:** /stræp ˈsaɪzɪŋ/
+
+**Chinese meaning:** 接合帶尺寸選定
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "strap sizing" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「接合帶尺寸選定」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+The reviewer records the result for "strap sizing" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「接合帶尺寸選定」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 724. conductive clamp
+
+**Pronunciation:** /kənˈdəktɪv klæmp/
+
+**Chinese meaning:** 導電夾具
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "conductive clamp" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「導電夾具」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+The reviewer records the result for "conductive clamp" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「導電夾具」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 725. clamp tang
+
+**Pronunciation:** /klæmp tɑŋ/
+
+**Chinese meaning:** 夾具耳片
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "clamp tang" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「夾具耳片」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+The reviewer records the result for "clamp tang" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「夾具耳片」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 726. movement allowance
+
+**Pronunciation:** /ˈmuvmənt əˈlaʊəns/
+
+**Chinese meaning:** 位移裕度
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "movement allowance" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「位移裕度」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+The reviewer records the result for "movement allowance" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「位移裕度」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 727. checklist closure
+
+**Pronunciation:** /ˈʧɛˌklɪst ˈkloʊʒər/
+
+**Chinese meaning:** 檢查表結案
+
+**Category:** Bonding Checklist
+
+**Difficulty:** 4
+
+**Example 1**
+
+The checklist reviewer examines "checklist closure" before the bonding design is accepted.
+
+接合設計獲得接受前會檢查「檢查表結案」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+**Example 2**
+
+The reviewer records the result for "checklist closure" during the checklist review.
+
+審查人員會在檢查表審查期間記錄「檢查表結案」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，7 ELECTRICAL BONDING CHECKLIST，p. 56
+
+## 728. capacitive reactance
+
+**Pronunciation:** /kəˈpæsətɪv riˈæktəns/
+
+**Chinese meaning:** 容抗
+
+**Category:** Glossary
+
+**Difficulty:** 5
+
+**Example 1**
+
+Capacitive reactance is the opposition of a capacitor to alternating current.
+
+容抗是電容器對交流電所呈現的阻礙。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
+
+**Example 2**
+
+Capacitive reactance is dependent on frequency and capacitance.
+
+容抗取決於頻率與電容量。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
+
+## 729. inductive reactance
+
+**Pronunciation:** /ɪnˈdʌktɪv riˈæktəns/
+
+**Chinese meaning:** 感抗
+
+**Category:** Glossary
+
+**Difficulty:** 5
+
+**Example 1**
+
+Inductive reactance is the opposition of an inductor to alternating current.
+
+感抗是電感器對交流電所呈現的阻礙。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
+
+**Example 2**
+
+Inductive reactance is greater when frequency or inductance increases.
+
+當頻率或電感增加時，感抗會變大。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
+
+## 730. conductance
+
+**Pronunciation:** /kənˈdʌktəns/
+
+**Chinese meaning:** 電導
+
+**Category:** Glossary
+
+**Difficulty:** 4
+
+**Example 1**
+
+Conductance is the reciprocal of electrical resistance.
+
+電導是電阻的倒數。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
+
+**Example 2**
+
+Conductance is expressed in siemens.
+
+電導以西門子為單位表示。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 57
+
+## 731. phase angle
+
+**Pronunciation:** /feɪz ˈæŋgəl/
+
+**Chinese meaning:** 相位角
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The phase angle changes as the bond impedance changes with frequency.
+
+接合阻抗隨頻率變化時，相位角也會改變。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
+
+**Example 2**
+
+The engineer records the phase angle with the impedance measurement.
+
+工程師會將相位角與阻抗量測結果一起記錄。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
+
+## 732. complex quantity
+
+**Pronunciation:** /ˈkɑmplɛks kˈwɑntəti/
+
+**Chinese meaning:** 複數量
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+Impedance is a complex quantity with magnitude and phase.
+
+阻抗是具有大小與相位的複數量。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
+
+**Example 2**
+
+The engineer records the complex quantity in the test report.
+
+工程師會在測試報告中記錄複數量。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
+
+## 733. imaginary part
+
+**Pronunciation:** /ˌɪˈmæʤəˌnɛri pɑrt/
+
+**Chinese meaning:** 虛部
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The imaginary part of impedance changes with frequency.
+
+阻抗的虛部會隨頻率改變。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
+
+**Example 2**
+
+The engineer plots the imaginary part beside the real part.
+
+工程師會將虛部與實部一起繪圖。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 57
+
+## 734. surface resistance
+
+**Pronunciation:** /ˈsɜːrfɪs rɪˈzɪstəns/
+
+**Chinese meaning:** 表面電阻
+
+**Category:** Glossary
+
+**Difficulty:** 4
+
+**Example 1**
+
+Surface resistance is measured along the surface of a material.
+
+表面電阻是沿材料表面量測的電阻。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
+
+**Example 2**
+
+Surface resistance is important when evaluating static-charge dissipation.
+
+評估靜電荷消散時，表面電阻很重要。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
+
+## 735. bulk resistivity
+
+**Pronunciation:** /bʌlk ˌriːzɪˈstɪvəti/
+
+**Chinese meaning:** 體積電阻率
+
+**Category:** Glossary
+
+**Difficulty:** 5
+
+**Example 1**
+
+Bulk resistivity is an intrinsic electrical property of a material.
+
+體積電阻率是材料本身的電氣特性。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
+
+**Example 2**
+
+Bulk resistivity is used to compare conductive and insulating materials.
+
+體積電阻率用於比較導電與絕緣材料。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
+
+## 736. electrostatic charge
+
+**Pronunciation:** /ɪˌlektroʊˈstætɪk tʃɑːrdʒ/
+
+**Chinese meaning:** 靜電荷
+
+**Category:** Glossary
+
+**Difficulty:** 4
+
+**Example 1**
+
+Electrostatic charge is an imbalance of electric charge on an item.
+
+靜電荷是物件上電荷不平衡的狀態。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
+
+**Example 2**
+
+Electrostatic charge is dissipated through a suitable bonding path.
+
+靜電荷會經由適當的接合路徑消散。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMINOLOGY，p. 58
+
+## 737. reference plane
+
+**Pronunciation:** /ˈrefərəns pleɪn/
+
+**Chinese meaning:** 參考平面
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 4
+
+**Example 1**
+
+The copper layer acts as a local reference plane.
+
+銅層可作為局部參考平面。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
+
+**Example 2**
+
+All critical shields should return to the reference plane.
+
+所有關鍵屏蔽都應回到參考平面。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
+
+## 738. zero reference potential
+
+**Pronunciation:** /ˈziroʊ ˈrɛfərəns pəˈtɛnʃəl/
+
+**Chinese meaning:** 零參考電位
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The circuit model defines a zero reference potential.
+
+電路模型會定義零參考電位。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+**Example 2**
+
+The engineer measures voltage relative to the zero reference potential.
+
+工程師會相對於零參考電位量測電壓。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+## 739. primary structure
+
+**Pronunciation:** /ˈpraɪˌmɛri ˈstrəkʧər/
+
+**Chinese meaning:** 主結構
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The primary structure carries the main vehicle loads.
+
+主結構承受載具的主要載荷。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+**Example 2**
+
+The bonding path connects the equipment to the primary structure.
+
+接合路徑會將設備連接至主結構。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+## 740. secondary structure
+
+**Pronunciation:** /ˈsɛkənˌdɛri ˈstrəkʧər/
+
+**Chinese meaning:** 次結構
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The secondary structure supports the equipment panel.
+
+次結構支撐設備面板。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+**Example 2**
+
+The engineer checks the bond to the secondary structure.
+
+工程師會檢查與次結構的接合。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+## 741. tertiary structure
+
+**Pronunciation:** /ˈtərʃəri ˈstrəkʧər/
+
+**Chinese meaning:** 第三級結構
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The tertiary structure supports local hardware.
+
+第三級結構支撐局部硬體。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+**Example 2**
+
+The drawing identifies the bond to the tertiary structure.
+
+圖面會標示與第三級結構的接合。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+## 742. to fay
+
+**Pronunciation:** /tɪ feɪ/
+
+**Chinese meaning:** 緊密配合；接合
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The two metal surfaces need to fay closely before the fasteners are tightened.
+
+在緊固件鎖緊前，兩個金屬表面須緊密貼合。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+**Example 2**
+
+The installer prepares the mating surfaces to fay without a visible gap.
+
+安裝人員會準備配合面，使其接合時沒有可見間隙。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX A GLOSSARY OF TERMS，p. 58
+
+## 743. degreasing
+
+**Pronunciation:** /diːˈɡriːsɪŋ/
+
+**Chinese meaning:** 除油
+
+**Category:** Cleaning Methods
+
+**Difficulty:** 3
+
+**Example 1**
+
+Degreasing is a cleaning process that removes oil and grease.
+
+除油是移除油與油脂的清潔程序。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+Degreasing is completed before a bonding surface is prepared.
+
+接合面處理前會先完成除油。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 744. solvent cleaning
+
+**Pronunciation:** /ˈsɑːlvənt ˈkliːnɪŋ/
+
+**Chinese meaning:** 溶劑清潔
+
+**Category:** Cleaning Methods
+
+**Difficulty:** 3
+
+**Example 1**
+
+Solvent cleaning is a method for removing oil and loose contamination.
+
+溶劑清潔是移除油污與鬆散污染物的方法。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+Solvent cleaning is completed with a material compatible with the base metal.
+
+溶劑清潔會使用與基材金屬相容的材料完成。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 745. alkaline cleaning
+
+**Pronunciation:** /ˈælkəˌlaɪn ˈklinɪŋ/
+
+**Chinese meaning:** 鹼洗
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates alkaline cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估鹼洗。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+The technician reviews "alkaline cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「鹼洗」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 746. electrolytic cleaning
+
+**Pronunciation:** /ˌɪˌlɛktrəˈlɪtɪk ˈklinɪŋ/
+
+**Chinese meaning:** 電解清洗
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates electrolytic cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估電解清洗。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+The technician reviews "electrolytic cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「電解清洗」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 747. anodic cleaning
+
+**Pronunciation:** /əˈnɑːdɪk ˈklinɪŋ/
+
+**Chinese meaning:** 陽極清洗
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates anodic cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估陽極清洗。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+The technician reviews "anodic cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「陽極清洗」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 748. cathodic cleaning
+
+**Pronunciation:** /kəˈθɑːdɪk ˈklinɪŋ/
+
+**Chinese meaning:** 陰極清洗
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates cathodic cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估陰極清洗。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+The technician reviews "cathodic cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「陰極清洗」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 749. emulsion cleaning
+
+**Pronunciation:** /ɪˈməlʃən ˈklinɪŋ/
+
+**Chinese meaning:** 乳化清洗
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates emulsion cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估乳化清洗。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+The technician reviews "emulsion cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「乳化清洗」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 750. hydrocarbon solvent
+
+**Pronunciation:** /ˌhaɪdroʊˈkɑrbən ˈsɑlvənt/
+
+**Chinese meaning:** 碳氫溶劑
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates hydrocarbon solvent before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估碳氫溶劑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+The technician reviews "hydrocarbon solvent" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「碳氫溶劑」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 751. vapor degreasing
+
+**Pronunciation:** /ˈveɪpər diːˈɡriːsɪŋ/
+
+**Chinese meaning:** 蒸氣脫脂
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates vapor degreasing before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估蒸氣脫脂。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+The technician reviews "vapor degreasing" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「蒸氣脫脂」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 752. acid cleaning
+
+**Pronunciation:** /ˈæsəd ˈklinɪŋ/
+
+**Chinese meaning:** 酸洗
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates acid cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估酸洗。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+**Example 2**
+
+The technician reviews "acid cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「酸洗」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 59
+
+## 753. oxide film
+
+**Pronunciation:** /ˈɑːksaɪd fɪlm/
+
+**Chinese meaning:** 氧化膜
+
+**Category:** Cleaning Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+An oxide film is a surface layer formed by reaction with oxygen.
+
+氧化膜是與氧反應後形成的表面層。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+An excessive oxide film is removed before an electrical bond is assembled.
+
+組裝電氣接合前會移除過厚的氧化膜。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 754. mineral acid
+
+**Pronunciation:** /ˈmɪnərəl ˈæsəd/
+
+**Chinese meaning:** 無機酸
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates mineral acid before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估無機酸。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "mineral acid" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「無機酸」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 755. organic acid
+
+**Pronunciation:** /ɔrˈgænɪk ˈæsəd/
+
+**Chinese meaning:** 有機酸
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates organic acid before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估有機酸。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "organic acid" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「有機酸」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 756. pickling
+
+**Pronunciation:** /ˈpɪklɪŋ/
+
+**Chinese meaning:** 酸浸處理
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates pickling before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估酸浸處理。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "pickling" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「酸浸處理」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 757. scale removal
+
+**Pronunciation:** /skeɪl rɪˈmuvəl/
+
+**Chinese meaning:** 氧化皮去除
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates scale removal before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估氧化皮去除。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "scale removal" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「氧化皮去除」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 758. abrasive medium
+
+**Pronunciation:** /əˈbreɪsɪv ˈmidiəm/
+
+**Chinese meaning:** 磨料介質
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates abrasive medium before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估磨料介質。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "abrasive medium" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「磨料介質」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 759. hydrogen embrittlement
+
+**Pronunciation:** /ˈhaɪdrəʤən ɪmˈbrɪtəlmənt/
+
+**Chinese meaning:** 氫脆
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates hydrogen embrittlement before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估氫脆。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "hydrogen embrittlement" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「氫脆」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 760. molten salt bath cleaning
+
+**Pronunciation:** /ˈmoʊltən sɔlt bæθ ˈklinɪŋ/
+
+**Chinese meaning:** 熔鹽浴清洗
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates molten salt bath cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估熔鹽浴清洗。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "molten salt bath cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「熔鹽浴清洗」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 761. saponification
+
+**Pronunciation:** /səˌpɑnəfəˈkeɪʃən/
+
+**Chinese meaning:** 皂化反應
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates saponification before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估皂化反應。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "saponification" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「皂化反應」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 762. base-induced hydrolysis
+
+**Pronunciation:** /beɪs ˌɪnˈdust haɪˈdrɑləsəs/
+
+**Chinese meaning:** 鹼誘導水解
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates base-induced hydrolysis before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估鹼誘導水解。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "base-induced hydrolysis" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「鹼誘導水解」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 763. ultrasonic cleaning
+
+**Pronunciation:** /ˌəltrəˈsɑnɪk ˈklinɪŋ/
+
+**Chinese meaning:** 超音波清洗
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates ultrasonic cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估超音波清洗。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+**Example 2**
+
+The technician reviews "ultrasonic cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「超音波清洗」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 60
+
+## 764. abrasive blasting
+
+**Pronunciation:** /əˈbreɪsɪv ˈblæstɪŋ/
+
+**Chinese meaning:** 磨料噴砂
+
+**Category:** Cleaning Methods
+
+**Difficulty:** 4
+
+**Example 1**
+
+Abrasive blasting is a process that cleans or roughens a metal surface.
+
+磨料噴砂是清潔或粗化金屬表面的程序。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
+
+**Example 2**
+
+Abrasive blasting is controlled to avoid excessive material removal.
+
+磨料噴砂會受到控制，以避免移除過多材料。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
+
+## 765. hand cleaning
+
+**Pronunciation:** /hænd ˈklinɪŋ/
+
+**Chinese meaning:** 手工清潔
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates hand cleaning before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估手工清潔。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
+
+**Example 2**
+
+The technician reviews "hand cleaning" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「手工清潔」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
+
+## 766. lint-free cloth
+
+**Pronunciation:** /lɪnt fri klɔθ/
+
+**Chinese meaning:** 無絨布
+
+**Category:** Glossary & Cleaning
+
+**Difficulty:** 4
+
+**Example 1**
+
+The technician evaluates lint-free cloth before cleaning the bond surface.
+
+技術人員在清潔接合表面前會評估無絨布。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
+
+**Example 2**
+
+The technician reviews "lint-free cloth" when preparing a bonding surface.
+
+技術人員在準備接合表面時會考量「無絨布」。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，APPENDIX B CLEANING METHODS，p. 61
+
+## 767. circumferential
+
+**Pronunciation:** /sərˌkʌmfəˈrenʃəl/
+
+**Chinese meaning:** 環向的；沿圓周的
+
+**Category:** Mechanical / Electromagnetic Compatibility (EMC)
+
+**Difficulty:** 4
+
+**Example 1**
+
+A circumferential reference ring is installed along the inner wall.
+
+環向參考環安裝在內壁周圍。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 21
+
+**Example 2**
+
+The circumferential path reduces the return loop area.
+
+環向路徑可降低回流迴路面積。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 21
+
+## 768. structural element
+
+**Pronunciation:** /ˈstrʌktʃərəl ˈelɪmənt/
+
+**Chinese meaning:** 結構元件
+
+**Category:** Mechanical / Electromagnetic Compatibility (EMC)
+
+**Difficulty:** 3
+
+**Example 1**
+
+Each structural element should be part of the controlled reference network.
+
+每個結構元件都應納入受控參考網路。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
+
+**Example 2**
+
+An isolated structural element may become a noise source.
+
+孤立的結構元件可能變成雜訊源。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 40
+
+## 769. continuous
+
+**Pronunciation:** /kənˈtɪnjuəs/
+
+**Chinese meaning:** 連續的
+
+**Category:** Design Requirement
+
+**Difficulty:** 2
+
+**Example 1**
+
+The metal layer should be continuous around the ring.
+
+金屬層應沿著環形結構連續一圈。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
+
+**Example 2**
+
+A continuous path is better than several isolated metal strips.
+
+連續路徑比數段孤立金屬條更好。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
+
+## 770. uniform
+
+**Pronunciation:** /ˈjuːnɪfɔːrm/
+
+**Chinese meaning:** 均勻的；一致的
+
+**Category:** Design Requirement
+
+**Difficulty:** 3
+
+**Example 1**
+
+The bonding network should have uniform low impedance.
+
+搭接網路應具有均勻的低阻抗。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 19
+
+**Example 2**
+
+A uniform reference helps reduce unexpected current paths.
+
+一致的參考面有助於降低非預期電流路徑。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 19
+
+## 771. open-ended
+
+**Pronunciation:** /ˌoʊpən ˈendɪd/
+
+**Chinese meaning:** 開口的；非封閉的
+
+**Category:** Mechanical Structure
+
+**Difficulty:** 3
+
+**Example 1**
+
+The A1 ring is open-ended at the top and bottom.
+
+A1 航電環上下兩端是開口的。
+
+**Source:** 改寫自｜Report_June 26.docx，Consultant recommendation，p. 12
+
+**Example 2**
+
+An open-ended structure cannot be treated as a fully enclosed shield.
+
+開口結構不能視為完整封閉屏蔽體。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 772. low-impedance
+
+**Pronunciation:** /loʊ ɪmˈpiːdəns/
+
+**Chinese meaning:** 低阻抗的
+
+**Category:** Electromagnetic Compatibility (EMC) / Electrical
+
+**Difficulty:** 3
+
+**Example 1**
+
+The reference ring should provide a low-impedance path.
+
+參考環應提供低阻抗路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
+
+**Example 2**
+
+A low-impedance connection is essential for RF return current.
+
+低阻抗連接對 RF 回流電流很重要。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1 DIRECT BONDING，p. 15
+
+## 773. low-inductance
+
+**Pronunciation:** /loʊ ɪnˈdʌktəns/
+
+**Chinese meaning:** 低電感的
+
+**Category:** Electromagnetic Compatibility (EMC) / Electrical
+
+**Difficulty:** 4
+
+**Example 1**
+
+Use short and wide conductors to create a low-inductance path.
+
+使用短而寬的導體建立低電感路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+**Example 2**
+
+A low-inductance path is more important than DC resistance at high frequency.
+
+在高頻時，低電感路徑比 DC 電阻更重要。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
+
+## 774. resonance
+
+**Pronunciation:** /ˈrezənəns/
+
+**Chinese meaning:** 共振
+
+**Category:** Electromagnetic Compatibility (EMC) / RF
+
+**Difficulty:** 4
+
+**Example 1**
+
+The bonding path should avoid unwanted resonance.
+
+搭接路徑應避免不必要的共振。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+**Example 2**
+
+A long strap may resonate at certain frequencies.
+
+很長的搭接帶可能在特定頻率產生共振。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.2 INDIRECT BONDING，p. 18
+
+## 775. joint
+
+**Pronunciation:** /dʒɔɪnt/
+
+**Chinese meaning:** 接合點；搭接點
+
+**Category:** Mechanical / Verification
+
+**Difficulty:** 3
+
+**Example 1**
+
+Each joint should be inspected and measured.
+
+每個接合點都應檢查與量測。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.5 VERIFICATION，p. 42
+
+**Example 2**
+
+A loose joint can increase resistance and noise.
+
+鬆動的接合點會增加電阻與雜訊。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
+
+## 776. vehicle structure
+
+**Pronunciation:** /ˈviːəkəl ˈstrʌktʃər/
+
+**Chinese meaning:** 載具結構；火箭結構
+
+**Category:** Avionics Structure
+
+**Difficulty:** 3
+
+**Example 1**
+
+The equipment case should be connected to the vehicle structure.
+
+設備外殼應連接到載具結構。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 139
+
+**Example 2**
+
+In a non-conductive ring, the vehicle structure must be defined carefully.
+
+在非導電航電環中，必須謹慎定義載具結構參考。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 139
+
+## 777. interconnected
+
+**Pronunciation:** /ˌɪntərkəˈnektɪd/
+
+**Chinese meaning:** 互相連接的
+
+**Category:** Electromagnetic Compatibility (EMC) / Bonding
+
+**Difficulty:** 3
+
+**Example 1**
+
+The A1 and A4 reference rings should be interconnected.
+
+A1 與 A4 的參考環應互相連接。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
+
+**Example 2**
+
+Interconnected metal paths reduce potential differences.
+
+互連的金屬路徑可降低電位差。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
+
+## 778. dedicated return
+
+**Pronunciation:** /ˈdedɪkeɪtɪd rɪˈtɜːrn/
+
+**Chinese meaning:** 專用回流線；專用回流路徑
+
+**Category:** Power / Electromagnetic Compatibility (EMC)
+
+**Difficulty:** 4
+
+**Example 1**
+
+The 28 V supply should use a dedicated return conductor.
+
+28 V 電源應使用專用回流導體。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
+
+**Example 2**
+
+A dedicated return keeps load current out of the reference ring.
+
+專用回流可避免負載電流流入參考環。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.2 Power Current Return Path (Class C)，p. 39
+
+## 779. backbone
+
+**Pronunciation:** /ˈbækboʊn/
+
+**Chinese meaning:** 主幹；骨幹路徑
+
+**Category:** Electromagnetic Compatibility (EMC) / Architecture
+
+**Difficulty:** 3
+
+**Example 1**
+
+A metal cable tray can serve as the bonding backbone.
+
+金屬線槽可作為搭接主幹。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
+
+**Example 2**
+
+The backbone should follow the main cable route.
+
+主幹路徑應沿著主要電纜路徑配置。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 780. parallel path
+
+**Pronunciation:** /ˈpærəlel pæθ/
+
+**Chinese meaning:** 並聯路徑
+
+**Category:** Electromagnetic Compatibility (EMC) / Architecture
+
+**Difficulty:** 3
+
+**Example 1**
+
+Multiple parallel paths reduce the impedance between A1 and A4.
+
+多條並聯路徑可降低 A1 與 A4 之間的阻抗。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
+
+**Example 2**
+
+A single path is less robust than several parallel paths.
+
+單一路徑不如多條並聯路徑可靠。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
+
+## 781. controlled interconnection
+
+**Pronunciation:** /kənˈtroʊld ˌɪntərkəˈnekʃən/
+
+**Chinese meaning:** 受控互連
+
+**Category:** Electromagnetic Compatibility (EMC) / Architecture
+
+**Difficulty:** 4
+
+**Example 1**
+
+A1 and A4 need a controlled interconnection between reference rings.
+
+A1 與 A4 的參考環之間需要受控互連。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 151
+
+**Example 2**
+
+Controlled interconnection prevents accidental current paths.
+
+受控互連可避免非預期電流路徑。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.1 POWER CURRENT RETURN PATH (CLASS C) BONDING，p. 13
+
+## 782. radial bus
+
+**Pronunciation:** /ˈreɪdiəl bʌs/
+
+**Chinese meaning:** 徑向匯流路徑；徑向母線
+
+**Category:** Electromagnetic Compatibility (EMC) / Architecture
+
+**Difficulty:** 3
+
+**Example 1**
+
+A radial bus connects the center hub to the reference ring.
+
+徑向母線將中心集線點連到參考環。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+Three radial buses can match the 120-degree panel layout.
+
+三條徑向母線可配合 120 度的板件配置。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 783. chassis reference
+
+**Pronunciation:** /ˈʃæsi ˈrefərəns/
+
+**Chinese meaning:** 機殼參考點；底盤參考
+
+**Category:** Electromagnetic Compatibility (EMC) / Architecture
+
+**Difficulty:** 3
+
+**Example 1**
+
+The chassis reference should be defined before cable routing.
+
+在電纜佈線前應先定義機殼參考點。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
+
+**Example 2**
+
+A stable chassis reference improves Electromagnetic Interference (EMI) repeatability.
+
+穩定的機殼參考可改善 EMI 測試重複性。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 9
+
+## 784. cable tray
+
+**Pronunciation:** /ˈkeɪbəl treɪ/
+
+**Chinese meaning:** 電纜托盤；線槽
+
+**Category:** Cable Routing
+
+**Difficulty:** 3
+
+**Example 1**
+
+A metal cable tray can provide a controlled return path.
+
+金屬電纜托盤可提供受控回流路徑。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
+
+**Example 2**
+
+The cable tray should be connected to both reference rings.
+
+電纜托盤應連接到兩個參考環。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.4.8 CABLE TRAYS，p. 37
+
+## 785. conduit
+
+**Pronunciation:** /ˈkɑːnduɪt/
+
+**Chinese meaning:** 導管；線管
+
+**Category:** Cable Routing
+
+**Difficulty:** 3
+
+**Example 1**
+
+A metal conduit can improve shielding along the cable route.
+
+金屬導管可改善電纜路徑上的屏蔽效果。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.10 Life cycle, E3 hardness，p. 136
+
+**Example 2**
+
+The conduit must be electrically connected at both ends.
+
+導管兩端必須做電氣連接。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
+
+## 786. local chassis
+
+**Pronunciation:** /ˈloʊkəl ˈʃæsi/
+
+**Chinese meaning:** 局部機殼；本地底盤
+
+**Category:** Electromagnetic Compatibility (EMC) / Hardware
+
+**Difficulty:** 3
+
+**Example 1**
+
+The shield should terminate to the local chassis.
+
+屏蔽層應端接到局部機殼。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+Local chassis bonding reduces cable shield current loops.
+
+局部機殼搭接可降低電纜屏蔽層電流迴路。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN，p. 12
+
+## 787. fault protection
+
+**Pronunciation:** /fɔːlt prəˈtekʃən/
+
+**Chinese meaning:** 故障保護
+
+**Category:** Safety / Power
+
+**Difficulty:** 3
+
+**Example 1**
+
+Fault protection prevents overheating during a short circuit.
+
+故障保護可避免短路時過熱。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.3 Shock and Fault Protection (Class H)，p. 39
+
+**Example 2**
+
+Bonding for fault protection is different from RF bonding.
+
+故障保護用搭接與 RF 搭接不同。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4 BONDING DESIGN 11，p. 4
+
+## 788. overload current
+
+**Pronunciation:** /ˈoʊvərloʊd ˈkɜːrənt/
+
+**Chinese meaning:** 過載電流
+
+**Category:** Safety / Power
+
+**Difficulty:** 4
+
+**Example 1**
+
+The path should survive the specified overload current.
+
+該路徑應能承受規定的過載電流。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
+
+**Example 2**
+
+Overload current may heat a narrow conductor quickly.
+
+過載電流可能快速加熱狹窄導體。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.3 Shock and Fault Protection (Class H)，p. 17
+
+## 789. current-carrying capability
+
+**Pronunciation:** /ˈkɜːrənt ˈkæriɪŋ ˌkeɪpəˈbɪləti/
+
+**Chinese meaning:** 載流能力
+
+**Category:** Verification / Power
+
+**Difficulty:** 4
+
+**Example 1**
+
+The current-carrying capability of the bonding path must be verified.
+
+必須驗證搭接路徑的載流能力。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
+
+**Example 2**
+
+A wide conductor has better current-carrying capability.
+
+較寬的導體具有較好的載流能力。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，1.4 REASONS FOR BONDING，p. 8
+
+## 790. return loop
+
+**Pronunciation:** /rɪˈtɜːrn luːp/
+
+**Chinese meaning:** 回流迴路
+
+**Category:** Electromagnetic Compatibility (EMC) / Layout
+
+**Difficulty:** 4
+
+**Example 1**
+
+The cable and reference path should form a small return loop.
+
+電纜與參考路徑應形成小的回流迴路。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4 GENERAL REQUIREMENTS，p. 15
+
+**Example 2**
+
+A large return loop can radiate more noise.
+
+大型回流迴路可能輻射更多雜訊。
+
+**Source:** 主題參考｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 137
+
+## 791. loop area
+
+**Pronunciation:** /luːp ˈeriə/
+
+**Chinese meaning:** 迴路面積
+
+**Category:** Electromagnetic Compatibility (EMC) / Layout
+
+**Difficulty:** 4
+
+**Example 1**
+
+Reducing loop area lowers magnetic coupling.
+
+降低迴路面積可減少磁場耦合。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+Keep the bonding path close to the harness to minimize loop area.
+
+讓搭接路徑靠近線束，以最小化迴路面積。
+
+**Source:** 主題參考｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
+
+## 792. termination strategy
+
+**Pronunciation:** /ˌtɜːrmɪˈneɪʃən ˈstrætədʒi/
+
+**Chinese meaning:** 端接策略
+
+**Category:** Electromagnetic Compatibility (EMC) / Cable Design
+
+**Difficulty:** 4
+
+**Example 1**
+
+The shield termination strategy depends on the signal type.
+
+屏蔽端接策略取決於訊號類型。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
+
+**Example 2**
+
+A clear termination strategy is required before harness design.
+
+線束設計前需要明確的端接策略。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 793. DC resistance
+
+**Pronunciation:** /ˌdiː ˈsiː rɪˈzɪstəns/
+
+**Chinese meaning:** 直流電阻
+
+**Category:** Verification
+
+**Difficulty:** 3
+
+**Example 1**
+
+DC resistance alone does not prove good RF performance.
+
+僅有直流電阻無法證明良好的 RF 性能。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.3 RADIO FREQUENCY (RF) (CLASS R) BONDING，p. 13
+
+**Example 2**
+
+Use a four-wire meter for low DC resistance measurements.
+
+使用四線式電表量測低直流電阻。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.11 Electrical bonding，p. 140
+
+## 794. end-to-end resistance
+
+**Pronunciation:** /end tuː end rɪˈzɪstəns/
+
+**Chinese meaning:** 端到端電阻
+
+**Category:** Verification
+
+**Difficulty:** 3
+
+**Example 1**
+
+Measure the end-to-end resistance from the A1 ring to the A4 ring.
+
+量測 A1 參考環到 A4 參考環的端到端電阻。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
+
+**Example 2**
+
+End-to-end resistance is different from single-joint resistance.
+
+端到端電阻不同於單一接合點電阻。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 28
+
+## 795. surface conductivity
+
+**Pronunciation:** /ˈsɜːrfɪs ˌkɑːndʌkˈtɪvəti/
+
+**Chinese meaning:** 表面導電性
+
+**Category:** Material / ESD
+
+**Difficulty:** 4
+
+**Example 1**
+
+Surface conductivity must be verified on the coated composite panel.
+
+必須驗證塗層複材板的表面導電性。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，5.5 Verification，p. 29
+
+**Example 2**
+
+Poor surface conductivity can create local charge buildup.
+
+表面導電性不佳會造成局部電荷累積。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic Discharge (Class S)，p. 22
+
+## 796. conductive coating
+
+**Pronunciation:** /kənˈdʌktɪv ˈkoʊtɪŋ/
+
+**Chinese meaning:** 導電塗層
+
+**Category:** Material / ESD
+
+**Difficulty:** 3
+
+**Example 1**
+
+The conductive coating must not be left floating.
+
+導電塗層不能處於浮接狀態。
+
+**Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.1 Galvanic Corrosion，p. 24
+
+**Example 2**
+
+Conductive coating can help control static charge on a composite surface.
+
+導電塗層可協助控制複材表面的靜電荷。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.8 Electrostatic charge control，p. 116
+
+## 797. floating conductor
+
+**Pronunciation:** /ˈfloʊtɪŋ kənˈdʌktər/
+
+**Chinese meaning:** 浮接導體
+
+**Category:** Electromagnetic Compatibility (EMC) / Risk
+
+**Difficulty:** 4
+
+**Example 1**
+
+A floating conductor can behave like an unintended antenna.
+
+浮接導體可能像非預期天線一樣作用。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+**Example 2**
+
+Copper pieces on the panel should not become floating conductors.
+
+板上的銅片不應變成浮接導體。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 798. re-radiator
+
+**Pronunciation:** /ˌriːˈreɪdieɪtər/
+
+**Chinese meaning:** 再輻射體；二次輻射源
+
+**Category:** Electromagnetic Compatibility (EMC) / Risk
+
+**Difficulty:** 4
+
+**Example 1**
+
+An isolated metal plate may become a re-radiator.
+
+孤立金屬板可能變成再輻射體。
+
+**Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 40
+
+**Example 2**
+
+Bonding the panel reduces the chance of re-radiation.
+
+將板件搭接可降低再輻射的機會。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 799. metallized layer
+
+**Pronunciation:** /ˈmetəlaɪzd ˈleɪər/
+
+**Chinese meaning:** 金屬化層
+
+**Category:** Material / Electromagnetic Compatibility (EMC)
+
+**Difficulty:** 4
+
+**Example 1**
+
+The metallized layer should connect to the reference ring.
+
+金屬化層應連接到參考環。
+
+**Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，3.2 Definitions，p. 13
+
+**Example 2**
+
+A metallized layer can improve shielding if it is properly terminated.
+
+若端接正確，金屬化層可改善屏蔽效果。
+
+**Source:** 自編例句｜自編例句，無對應工程參考文件章節
+
+## 800. lightning indirect effect
+
+**Pronunciation:** /ˈlaɪtnɪŋ ˌɪndəˈrekt ɪˈfekt/
+
+**Chinese meaning:** 雷擊間接效應
+
+**Category:** System Electromagnetic Environmental Effects (E3)
+
+**Difficulty:** 4
+
+**Example 1**
+
+Lightning indirect effects can couple into long cables.
+
+雷擊間接效應可能耦合到長電纜中。
+
+**Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.5 Lightning Protection (Class L)，p. 20
+
+**Example 2**
+
+Reference rings help control some lightning indirect effects, but they are not enough alone.
+
+參考環有助於控制部分雷擊間接效應，但單靠它們並不足夠。
+
+**Source:** 改寫自｜MIL-STD-464C.pdf，A.5.1 Margins，p. 59
 
 ## 801. table
 
@@ -25898,7 +25898,703 @@ Where can we get medical help nearby?
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 997. design scope
+## 997. avionics integration testbed
+
+**Chinese meaning:** 航電整合測試平台
+
+**Category:** 單字 · Opening
+
+**Difficulty:** 3
+
+## 998. avionics subsystems
+
+**Chinese meaning:** 航電子系統
+
+**Category:** 單字 · P1
+
+**Difficulty:** 3
+
+## 999. subsystem testing
+
+**Chinese meaning:** 子系統測試
+
+**Category:** 單字 · P1
+
+**Difficulty:** 3
+
+## 1000. integration testing
+
+**Chinese meaning:** 整合測試
+
+**Category:** 單字 · P1
+
+**Difficulty:** 3
+
+## 1001. power up
+
+**Chinese meaning:** 上電
+
+**Category:** 單字 · Opening
+
+**Difficulty:** 3
+
+## 1002. subsystem interfaces
+
+**Chinese meaning:** 子系統介面
+
+**Category:** 單字 · P1
+
+**Difficulty:** 3
+
+## 1003. flight control
+
+**Chinese meaning:** 飛行控制
+
+**Category:** 單字 · P1
+
+**Difficulty:** 3
+
+## 1004. navigation
+
+**Chinese meaning:** 導航
+
+**Category:** 單字 · P1
+
+**Difficulty:** 2
+
+## 1005. equipment chassis
+
+**Chinese meaning:** 設備機殼
+
+**Category:** 單字 · P1
+
+**Difficulty:** 3
+
+## 1006. common ground reference
+
+**Chinese meaning:** 共同接地參考
+
+**Category:** 單字 · P1
+
+**Difficulty:** 4
+
+## 1007. power domain
+
+**Chinese meaning:** 電源域
+
+**Category:** 單字 · P1
+
+**Difficulty:** 4
+
+## 1008. power supply unit (PSU)
+
+**Chinese meaning:** 電源供應器（PSU）
+
+**Category:** 單字 · P4
+
+**Difficulty:** 3
+
+## 1009. electrical power system (EPS)
+
+**Chinese meaning:** 電力系統（EPS）
+
+**Category:** 單字 · P4
+
+**Difficulty:** 4
+
+## 1010. equipotential reference plane (ERP)
+
+**Chinese meaning:** 等電位參考地平面（ERP）
+
+**Category:** 單字 · P2
+
+**Difficulty:** 5
+
+## 1011. copper-foil area
+
+**Chinese meaning:** 銅箔區
+
+**Category:** 單字 · P5
+
+**Difficulty:** 3
+
+## 1012. copper-foil seam
+
+**Chinese meaning:** 銅箔接縫
+
+**Category:** 單字 · P2
+
+**Difficulty:** 4
+
+## 1013. busbars
+
+**Chinese meaning:** 銅排
+
+**Category:** 單字 · P2
+
+**Difficulty:** 3
+
+## 1014. main earthing terminal (MET)
+
+**Chinese meaning:** 主接地端子排（MET）
+
+**Category:** 單字 · P2
+
+**Difficulty:** 5
+
+## 1015. mains protective earth
+
+**Chinese meaning:** 市電保護接地
+
+**Category:** 單字 · P2
+
+**Difficulty:** 5
+
+## 1016. antistatic floor lead
+
+**Chinese meaning:** 防靜電地板引線
+
+**Category:** 單字 · P2
+
+**Difficulty:** 4
+
+## 1017. ERP trunk
+
+**Chinese meaning:** ERP 主幹線
+
+**Category:** 單字 · P2
+
+**Difficulty:** 4
+
+## 1018. measurement points and limits
+
+**Chinese meaning:** 量測點與門檻
+
+**Category:** 單字 · P2
+
+**Difficulty:** 4
+
+## 1019. bench-foot insulation
+
+**Chinese meaning:** 桌腳絕緣
+
+**Category:** 單字 · P2
+
+**Difficulty:** 4
+
+## 1020. PCB ground
+
+**Chinese meaning:** 印刷電路板接地
+
+**Category:** 單字 · P3
+
+**Difficulty:** 4
+
+## 1021. direct electrical connection
+
+**Chinese meaning:** 直接電氣連接
+
+**Category:** 單字 · P3
+
+**Difficulty:** 4
+
+## 1022. ground areas
+
+**Chinese meaning:** 接地區域
+
+**Category:** 單字 · P3
+
+**Difficulty:** 3
+
+## 1023. resistor
+
+**Chinese meaning:** 電阻
+
+**Category:** 單字 · P3
+
+**Difficulty:** 2
+
+## 1024. capacitor
+
+**Chinese meaning:** 電容
+
+**Category:** 單字 · P3
+
+**Difficulty:** 2
+
+## 1025. TVS
+
+**Chinese meaning:** 暫態電壓抑制器（TVS）
+
+**Category:** 單字 · P3
+
+**Difficulty:** 4
+
+## 1026. mounting hardware
+
+**Chinese meaning:** 鎖固件
+
+**Category:** 單字 · P3
+
+**Difficulty:** 3
+
+## 1027. isolated outputs
+
+**Chinese meaning:** 隔離輸出
+
+**Category:** 單字 · P4
+
+**Difficulty:** 4
+
+## 1028. DC return path
+
+**Chinese meaning:** 直流回流路徑
+
+**Category:** 單字 · P4
+
+**Difficulty:** 5
+
+## 1029. signal cables
+
+**Chinese meaning:** 訊號線
+
+**Category:** 單字 · P4
+
+**Difficulty:** 3
+
+## 1030. cable shields
+
+**Chinese meaning:** 電纜屏蔽層
+
+**Category:** 單字 · P4
+
+**Difficulty:** 4
+
+## 1031. test instruments
+
+**Chinese meaning:** 量測儀器
+
+**Category:** 單字 · P4
+
+**Difficulty:** 3
+
+## 1032. load
+
+**Chinese meaning:** 負載
+
+**Category:** 單字 · P4
+
+**Difficulty:** 3
+
+## 1033. chassis-bonded load
+
+**Chinese meaning:** 機殼搭接型負載
+
+**Category:** 單字 · P5
+
+**Difficulty:** 5
+
+## 1034. route cables
+
+**Chinese meaning:** 安排線束走線
+
+**Category:** 單字 · P5
+
+**Difficulty:** 3
+
+## 1035. measurement points
+
+**Chinese meaning:** 量測點
+
+**Category:** 單字 · P5
+
+**Difficulty:** 3
+
+## 1036. Hi [Name], thanks for meeting with us today.
+
+**Chinese meaning:** 您好，[姓名]，謝謝您今天撥空。
+
+**Category:** 句子 · Opening
+
+**Difficulty:** 3
+
+## 1037. I’ll walk you through our proposed STV1 avionics integration testbed.
+
+**Chinese meaning:** 我會依序介紹我們規劃的 STV1 航電整合測試平台。
+
+**Category:** 句子 · Opening
+
+**Difficulty:** 3
+
+## 1038. We’d like your advice on two things.
+
+**Chinese meaning:** 我們想請教兩件事。
+
+**Category:** 句子 · Opening
+
+**Difficulty:** 3
+
+## 1039. Does this setup meet our needs for subsystem and integration testing? And what should we check or measure before we power up?
+
+**Chinese meaning:** 這個平台是否能滿足子系統與整合測試的需求？上電前應做哪些檢查或量測？
+
+**Category:** 句子 · Opening
+
+**Difficulty:** 3
+
+## 1040. We want to test the avionics subsystems individually and then connect them for integration testing.
+
+**Chinese meaning:** 我們要先測試各航電子系統，再把它們接起來做整合測試。
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1041. Once they are connected, we want to check that they can exchange data and work together as expected.
+
+**Chinese meaning:** 接妥後，要確認各子系統能交換資料，並依預期一起運作。
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1042. For this phase, our focus is on the interfaces and how the subsystems work together.
+
+**Chinese meaning:** 這一階段的重點是驗證介面與子系統串接後的功能。
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1043. We’ll validate flight control and navigation in a later phase.
+
+**Chinese meaning:** 飛控與導航功能會在後續階段驗證。
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1044. Our plan is to use a common ground reference for the equipment chassis and a separate power supply for each power domain.
+
+**Chinese meaning:** 我們規劃讓設備機殼有共同接地參考，各電源域則使用獨立電源供應器。
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1045. We’d like to know if this setup is suitable for the tests we plan to run.
+
+**Chinese meaning:** 想請您確認這個配置是否適合上述測試。
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1046. Do you think this setup can support both individual subsystem tests and integration tests?
+
+**Chinese meaning:** 您認為這個平台能同時滿足單一子系統測試與整合測試嗎？
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1047. What would you test on each subsystem before connecting it to the rest of the system?
+
+**Chinese meaning:** 在把子系統接入整體平台前，您會先對各子系統做哪些測試？
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1048. The copper foil and busbars form the equipotential reference plane, or ERP.
+
+**Chinese meaning:** 銅箔與銅排組成等電位參考地平面，也就是 ERP。
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1049. The equipment chassis connect to the busbars. This gives them a common ground reference.
+
+**Chinese meaning:** 設備機殼搭接至銅排，因此有共同的接地參考。
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1050. Three branches meet at the main earthing terminal, or MET.
+
+**Chinese meaning:** 三條分支匯入主接地端子排，也就是 MET。
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1051. They are the mains protective earth, the antistatic floor lead, and the ERP trunk. The A and B labels show where we plan to measure.
+
+**Chinese meaning:** 三條分支分別是市電保護接地、防靜電地板引線和 ERP 主幹線。圖中的 A、B 標示是預定的量測點。
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1052. The table shows what we plan to check. This includes the copper-foil seam, the connection from the chassis to the busbar, the three leads to the MET, and the bench-foot insulation.
+
+**Chinese meaning:** 左表列出預定檢查的項目，包括銅箔接縫、機殼到銅排的搭接、匯入 MET 的三條引線，以及桌腳絕緣。
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1053. We’d like your feedback on the measurement points and limits.
+
+**Chinese meaning:** 想請您確認這些量測點與門檻是否合適。
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1054. Does this three-branch grounding layout fit the facility’s grounding system?
+
+**Chinese meaning:** 這個三分支接地配置是否適合現場的接地系統？
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1055. Which checks should we do for the first power-up?
+
+**Chinese meaning:** 哪些檢查應在首次上電前完成？
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1056. Which ones should we repeat before each test?
+
+**Chinese meaning:** 哪些應在每次測試前重做？
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1057. We divide the equipment into two types based on the connection between the chassis and the printed circuit board ground, or PCB ground.
+
+**Chinese meaning:** 我們依機殼與印刷電路板接地，也就是 PCB 地的接法，把設備分成兩類。
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1058. We look for a direct electrical connection between the two.
+
+**Chinese meaning:** 判斷時看兩者之間有沒有直接導通。
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1059. On the left, there is no direct connection between chassis ground and PCB ground.
+
+**Chinese meaning:** 左圖的機殼地與 PCB 地沒有直接導通。
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1060. In this example, a gap in the copper separates the two ground areas. A resistor, a capacitor, and a TVS connect across the gap in parallel.
+
+**Chinese meaning:** 這個例子用銅箔間距分開兩個接地區，電阻、電容與 TVS 並聯跨接在間距兩側。
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1061. On the right, PCB ground is directly connected to the chassis.
+
+**Chinese meaning:** 右圖的 PCB 地與機殼直接導通。
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1062. The mounting hardware provides that connection in this example. Once we bond the chassis to the busbar, PCB ground is also connected to the common ERP.
+
+**Chinese meaning:** 這個例子是透過螺絲等鎖固件形成連接。機殼搭接到銅排後，PCB 地也會連到共同的 ERP。
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1063. Will this classification help us decide how to connect the equipment on the testbed?
+
+**Chinese meaning:** 用這個方式分類，能否幫助我們判斷設備在測試平台上該怎麼接線？
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1064. If the supplier’s documents are unclear, what should we check?
+
+**Chinese meaning:** 如果原廠資料寫得不清楚，我們應該查什麼？
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1065. What if V minus and PCB ground are separate inside the equipment?
+
+**Chinese meaning:** 如果設備內部的 V− 和 PCB 地是分開的，又該怎麼判定？
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1066. The top row shows Type 1. The bottom row shows Type 2.
+
+**Chinese meaning:** 上排是第一類，下排是第二類。
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1067. Each row has its own power supply unit, or PSU, and its own electrical power system, or EPS. The chassis of both types connect to the common ERP.
+
+**Chinese meaning:** 每排有各自的電源供應器（PSU）與電力系統（EPS）。兩類設備的機殼都搭接到共同的 ERP。
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1068. Follow the red arrow from the EPS output to the load on V plus. Then follow the dark arrow back to the same output channel on V minus.
+
+**Chinese meaning:** 沿著紅色箭頭看，電流從 EPS 輸出端經 V+ 流向負載。再沿深色箭頭看，電流經 V− 回到同一個輸出通道。
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1069. This is the expected path when the EPS output is isolated and there is no other DC return path to that channel.
+
+**Chinese meaning:** 這是 EPS 輸出隔離有效，且沒有其他直流路徑能回到同一通道時的預期回流。
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1070. The PSUs sit outside the copper-foil area. They keep their mains protective earth connection.
+
+**Chinese meaning:** PSU 放在銅箔區外，保留原有的市電保護接地。
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1071. This placement avoids an extra connection between the PSU chassis and the ERP.
+
+**Chinese meaning:** 這個配置是為了避免 PSU 機殼與 ERP 形成額外搭接。
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1072. Once we connect the signal cables, shields, and test instruments, where might another DC return path form?
+
+**Chinese meaning:** 接上訊號線、屏蔽層和量測儀器後，哪裡可能形成另一條直流回流路徑？
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1073. Where would you check first, and what would you measure before power-up?
+
+**Chinese meaning:** 您會先檢查哪裡？上電前會量測什麼？
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1074. This figure shows how we plan to set up the benches. The PSUs are on the left, outside the copper-foil area.
+
+**Chinese meaning:** 這張圖呈現預計的桌面配置。左桌放 PSU，位於銅箔區外。
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1075. The EPS units and the loads are on the right. The cable colors help us follow the power, signal, and chassis connections.
+
+**Chinese meaning:** 右桌放 EPS 與負載。線束顏色用來辨識電源、訊號與機殼搭接。
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1076. We show three of the five power domains. The top row shows an isolated load below 75 watts. The middle row shows a chassis-bonded load.
+
+**Chinese meaning:** 圖中呈現五組電源域中的三組。上排是低於 75 W 的隔離型負載。中排是共地型負載。
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1077. The bottom row shows an isolated load above 100 watts. The wattages describe the loads shown in these examples.
+
+**Chinese meaning:** 下排是高於 100 W 的隔離型負載。瓦數是指這些案例中的負載。
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1078. We’d like to check whether the layout gives us enough space to connect equipment, route cables, and reach the measurement points.
+
+**Chinese meaning:** 我們想確認這個配置是否留有足夠空間來接設備、走線及做量測。
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1079. You can point to any place you would change.
+
+**Chinese meaning:** 若有要調整的地方，可以直接在圖上指出來。
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1080. Would you change where we place the equipment, how we route the cables, or where we measure?
+
+**Chinese meaning:** 您會調整哪些設備位置、線束走線或量測點？
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1081. If we can make only one change before the first test, which one would you make?
+
+**Chinese meaning:** 如果首次測試前只能先改一項，您會優先改哪一項？
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1082. Thanks for your feedback. Before we finish, let me check that I understood you correctly.
+
+**Chinese meaning:** 謝謝您的建議。結束前，我想確認我有沒有理解正確。
+
+**Category:** 句子 · Closing
+
+**Difficulty:** 3
+
+## 1083. What should we change first, and what should we check or measure before power-up?
+
+**Chinese meaning:** 我們應該先改哪一項？上電前應做哪些檢查或量測？
+
+**Category:** 句子 · Closing
+
+**Difficulty:** 3
+
+## 1084. design scope
 
 **Pronunciation:** /dɪˈzaɪn skoʊp/ | https://youglish.com/pronounce/design%20scope/english
 
@@ -25924,7 +26620,7 @@ Adhesive and protective film are outside the current design scope.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 998. baseline
+## 1085. baseline
 
 **Pronunciation:** /ˈbeɪslaɪn/ | https://youglish.com/pronounce/baseline/english
 
@@ -25950,7 +26646,7 @@ A clear baseline helps compare weight changes between options.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 999. trade-off
+## 1086. trade-off
 
 **Pronunciation:** /ˈtreɪd ɔːf/ | https://youglish.com/pronounce/trade-off/english
 
@@ -25976,7 +26672,7 @@ Every trade-off should be reviewed with the consultant before design freeze.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 53
 
-## 1000. flight article
+## 1087. flight article
 
 **Pronunciation:** /flaɪt ˈɑːrtɪkəl/ | https://youglish.com/pronounce/flight%20article/english
 
@@ -26002,7 +26698,7 @@ Prototype weights may differ from the flight article weight.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 1001. inner wall
+## 1088. inner wall
 
 **Pronunciation:** /ˈɪnər wɔːl/ | https://youglish.com/pronounce/inner%20wall/english
 
@@ -26028,7 +26724,7 @@ A4 內壁的銅箔面積比 A1 內壁大。
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1002. geometry
+## 1089. geometry
 
 **Pronunciation:** /dʒiˈɑːmətri/ | https://youglish.com/pronounce/geometry/english
 
@@ -26054,7 +26750,7 @@ Incorrect geometry will lead to an incorrect weight estimate.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
 
-## 1003. circumference
+## 1090. circumference
 
 **Pronunciation:** /sərˈkʌmfərəns/ | https://youglish.com/pronounce/circumference/english
 
@@ -26080,7 +26776,7 @@ The circumference is calculated from the ring diameter.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1004. coverage ratio
+## 1091. coverage ratio
 
 **Pronunciation:** /ˈkʌvərɪdʒ ˈreɪʃioʊ/ | https://youglish.com/pronounce/coverage%20ratio/english
 
@@ -26106,7 +26802,7 @@ Changing the coverage ratio directly changes the copper foil weight.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1005. busbar
+## 1092. busbar
 
 **Pronunciation:** /ˈbʌsbɑːr/ | https://youglish.com/pronounce/busbar/english
 
@@ -26132,7 +26828,7 @@ A thicker busbar increases weight but can reduce resistance.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1006. braided strap
+## 1093. braided strap
 
 **Pronunciation:** /ˈbreɪdɪd stræp/ | https://youglish.com/pronounce/braided%20strap/english
 
@@ -26158,7 +26854,7 @@ A shorter braided strap usually gives lower inductance and better RF performance
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1007. tinned copper
+## 1094. tinned copper
 
 **Pronunciation:** /tɪnd ˈkɑːpər/ | https://youglish.com/pronounce/tinned%20copper/english
 
@@ -26184,7 +26880,7 @@ Tinned copper can improve corrosion resistance compared with bare copper.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1008. solid copper equivalent
+## 1095. solid copper equivalent
 
 **Pronunciation:** /ˈsɑːlɪd ˈkɑːpər ɪˈkwɪvələnt/ | https://youglish.com/pronounce/solid%20copper%20equivalent/english
 
@@ -26210,7 +26906,7 @@ The actual braided strap may be lighter because of gaps in the weave.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1009. density
+## 1096. density
 
 **Pronunciation:** /ˈdensəti/ | https://youglish.com/pronounce/density/english
 
@@ -26236,7 +26932,7 @@ The report uses stainless-steel density for the screw and washer calculation.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 126
 
-## 1010. thickness
+## 1097. thickness
 
 **Pronunciation:** /ˈθɪknəs/ | https://youglish.com/pronounce/thickness/english
 
@@ -26262,7 +26958,7 @@ The busbar thickness options are 1 millimeter and 2 millimeters.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion，p. 36
 
-## 1011. material consumption
+## 1098. material consumption
 
 **Pronunciation:** /məˈtɪriəl kənˈsʌmpʃən/ | https://youglish.com/pronounce/material%20consumption/english
 
@@ -26288,7 +26984,7 @@ The report summarizes material consumption for copper foil and busbars.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1012. weight estimate
+## 1099. weight estimate
 
 **Pronunciation:** /weɪt ˈestɪmət/ | https://youglish.com/pronounce/weight%20estimate/english
 
@@ -26314,7 +27010,7 @@ This weight estimate does not include adhesive or installation loss.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 1013. installation configuration
+## 1100. installation configuration
 
 **Pronunciation:** /ˌɪnstəˈleɪʃən kənˌfɪɡjəˈreɪʃən/ | https://youglish.com/pronounce/installation%20configuration/english
 
@@ -26340,7 +27036,7 @@ We compared two installation configurations for the A2 section.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
 
-## 1014. clearance hole
+## 1101. clearance hole
 
 **Pronunciation:** /ˈklɪrəns hoʊl/ | https://youglish.com/pronounce/clearance%20hole/english
 
@@ -26366,7 +27062,7 @@ The copper area removed by each clearance hole is subtracted from the weight cal
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1015. washer
+## 1102. washer
 
 **Pronunciation:** /ˈwɑːʃər/ | https://youglish.com/pronounce/washer/english
 
@@ -26392,7 +27088,7 @@ The washer prevents local damage and helps distribute the clamping force.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 Washers，p. 17
 
-## 1016. hex-head screw
+## 1103. hex-head screw
 
 **Pronunciation:** /ˈheks hed skruː/ | https://youglish.com/pronounce/hex-head%20screw/english
 
@@ -26418,7 +27114,7 @@ The mass of each hex-head screw is approximated from its shaft and head geometry
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1017. hole spacing
+## 1104. hole spacing
 
 **Pronunciation:** /hoʊl ˈspeɪsɪŋ/ | https://youglish.com/pronounce/hole%20spacing/english
 
@@ -26444,7 +27140,7 @@ Smaller hole spacing increases the number of fasteners.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1018. support bracket
+## 1105. support bracket
 
 **Pronunciation:** /səˈpɔːrt ˈbrækɪt/ | https://youglish.com/pronounce/support%20bracket/english
 
@@ -26470,7 +27166,7 @@ Additional support brackets may be needed for vibration robustness.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic，p. 34
 
-## 1019. threaded insert
+## 1106. threaded insert
 
 **Pronunciation:** /ˈθredɪd ˈɪnsɜːrt/ | https://youglish.com/pronounce/threaded%20insert/english
 
@@ -26496,7 +27192,7 @@ A weak threaded insert may reduce allowable clamp load.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，8 THE RESISTANCE BETWEEN FIND NO 5 AND FIND NO 6，p. 54
 
-## 1020. torque
+## 1107. torque
 
 **Pronunciation:** /tɔːrk/ | https://youglish.com/pronounce/torque/english
 
@@ -26522,7 +27218,7 @@ Final torque should be confirmed based on the insert and locking method.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.3 Contact Pressure，p. 22
 
-## 1021. anti-loosening method
+## 1108. anti-loosening method
 
 **Pronunciation:** /ˌænti ˈluːsənɪŋ ˈmeθəd/ | https://youglish.com/pronounce/anti-loosening%20method/english
 
@@ -26548,7 +27244,7 @@ Thread locker, lock wire, or lock washers are possible anti-loosening methods.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1022. protective film
+## 1109. protective film
 
 **Pronunciation:** /prəˈtektɪv fɪlm/ | https://youglish.com/pronounce/protective%20film/english
 
@@ -26574,7 +27270,7 @@ The protective film must not cover the required contact surfaces.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1023. adhesive
+## 1110. adhesive
 
 **Pronunciation:** /ədˈhiːsɪv/ | https://youglish.com/pronounce/adhesive/english
 
@@ -26600,7 +27296,7 @@ The adhesive process must prevent copper foil edges from lifting.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
 
-## 1024. cutting allowance
+## 1111. cutting allowance
 
 **Pronunciation:** /ˈkʌtɪŋ əˈlaʊəns/ | https://youglish.com/pronounce/cutting%20allowance/english
 
@@ -26626,7 +27322,7 @@ The final flight weight should not include unused cutting allowance.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1025. procurement
+## 1112. procurement
 
 **Pronunciation:** /prəˈkjʊrmənt/ | https://youglish.com/pronounce/procurement/english
 
@@ -26652,7 +27348,7 @@ The procurement quantity should include expected cutting loss.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1026. overlap
+## 1113. overlap
 
 **Pronunciation:** /ˈoʊvərlæp/ | https://youglish.com/pronounce/overlap/english
 
@@ -26678,7 +27374,7 @@ Poor overlap can increase contact resistance.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 103
 
-## 1027. tolerance
+## 1114. tolerance
 
 **Pronunciation:** /ˈtɑːlərəns/ | https://youglish.com/pronounce/tolerance/english
 
@@ -26704,7 +27400,7 @@ Large tolerance can affect hole alignment and assembly quality.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.3 Cleaning and Surface Preparation，p. 16
 
-## 1028. surface treatment
+## 1115. surface treatment
 
 **Pronunciation:** /ˈsɜːrfɪs ˈtriːtmənt/ | https://youglish.com/pronounce/surface%20treatment/english
 
@@ -26730,7 +27426,7 @@ Copper, aluminum, and stainless steel may require different surface treatments.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 27
 
-## 1029. rework
+## 1116. rework
 
 **Pronunciation:** /ˌriːˈwɜːrk/ | https://youglish.com/pronounce/rework/english
 
@@ -26756,7 +27452,7 @@ Rework may be required if the copper foil edge is damaged.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1030. edge lifting
+## 1117. edge lifting
 
 **Pronunciation:** /edʒ ˈlɪftɪŋ/ | https://youglish.com/pronounce/edge%20lifting/english
 
@@ -26782,7 +27478,7 @@ Edge lifting can create unreliable electrical contact.
 
 **Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
 
-## 1031. galvanic corrosion
+## 1118. galvanic corrosion
 
 **Pronunciation:** /ɡælˈvænɪk kəˈroʊʒən/ | https://youglish.com/pronounce/galvanic%20corrosion/english
 
