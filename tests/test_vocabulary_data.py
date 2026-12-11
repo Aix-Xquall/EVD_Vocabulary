@@ -45,7 +45,7 @@ class VocabularyDataTests(unittest.TestCase):
                 else:
                     seen[word_key] = path.name
 
-        self.assertEqual(row_count, 1060)
+        self.assertEqual(row_count, 1062)
         self.assertEqual(duplicates, [])
 
     def test_all_formal_examples_have_chinese_translations(self):

@@ -5,8 +5,8 @@ subsystem testing,子系統測試,P1,3
 integration testing,整合測試,P1,3
 power up,上電,Opening,3
 subsystem interfaces,子系統介面,P1,3
-flight control,飛行控制,P1,3
-navigation,導航,P1,2
+flight control,飛行控制,延伸,3
+navigation,導航,延伸,2
 equipment chassis,設備機殼,P1,3
 common ground reference,共同接地參考,P1,4
 power domain,電源域,P1,4
@@ -35,6 +35,10 @@ signal cables,訊號線,P4,3
 cable shields,電纜屏蔽層,P4,4
 test instruments,量測儀器,P4,3
 load,負載,P4,3
-chassis-bonded load,機殼搭接型負載,P5,5
+chassis-bonded load,共地型負載（機殼搭接）,P5,5
 route cables,安排線束走線,P5,3
 measurement points,量測點,P5,3
+subsystem interface verification,子系統介面驗證,P1,4
+integrated functional testing,整合功能測試,P1,4
+grounding layout,接地配置,P2,3
+wire the equipment,設備接線,P3,3

@@ -28,18 +28,36 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
         self.assertEqual(first[0] + " " + second[0], english)
         self.assertEqual(first[1] + second[1], chinese)
 
+    def test_revised_bilingual_boundaries_stay_aligned(self):
+        english = "We need room to connect equipment. We need to route cables. Is there enough space?"
+        chinese = "我們需要空間接設備和走線。空間夠嗎？"
+        first, second = split_pair("p5", 3, english, chinese)
+        self.assertEqual(first, (
+            "We need room to connect equipment. We need to route cables.",
+            "我們需要空間接設備和走線。",
+        ))
+        self.assertEqual(second, ("Is there enough space?", "空間夠嗎？"))
+
     def test_chapter_contains_words_then_all_meeting_sections(self):
         with (ROOT / "vocabulary" / CHAPTER_NAME).open(encoding="utf-8", newline="") as stream:
             rows = list(csv.DictReader(stream))
-        self.assertEqual(len(rows), 87)
-        self.assertEqual([row["learning_stage"] for row in rows], ["word"] * 39 + ["sentence"] * 48)
-        sentence_sections = [row["category"].split(" · ")[1] for row in rows[39:]]
+        self.assertEqual(len(rows), 89)
+        self.assertEqual([row["learning_stage"] for row in rows], ["word"] * 43 + ["sentence"] * 46)
+        sentence_sections = [row["category"].split(" · ")[1] for row in rows[43:]]
         self.assertEqual(list(dict.fromkeys(sentence_sections)), [
             "Opening", "P1", "P2", "P3", "P4", "P5", "Closing",
         ])
         self.assertIn(
-            "how to connect the equipment on the testbed",
-            next(row["word"] for row in rows if row["id"] == "AIT-S028"),
+            "how to wire the equipment on the testbed",
+            next(row["word"] for row in rows if "classification help us decide" in row["word"]),
+        )
+        self.assertEqual(
+            next(row["category"] for row in rows if row["word"] == "navigation"),
+            "單字 · 延伸",
+        )
+        self.assertIn(
+            "沒有其他直流回流路徑",
+            next(row["chinese_meaning"] for row in rows if row["word"].startswith("This assumes the EPS output")),
         )
         self.assertTrue(all(row["chinese_meaning"] for row in rows))
 
@@ -48,7 +66,7 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
             entry for entry in load_vocabulary(ROOT / "vocabulary")
             if Path(entry["_source_file"]).name == CHAPTER_NAME
         ]
-        self.assertEqual(len(entries), 87)
+        self.assertEqual(len(entries), 89)
         self.assertEqual(entries[0]["learning_stage"], "word")
         self.assertEqual(entries[-1]["learning_stage"], "sentence")
 

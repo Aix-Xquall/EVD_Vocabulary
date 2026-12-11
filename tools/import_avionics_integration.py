@@ -15,17 +15,17 @@ CHAPTER_COLUMNS = (
     "learning_stage",
 )
 
-# English and Chinese sentence boundaries differ in these source paragraphs.
-# Each pair is the number of English and Chinese sentences in the first chunk.
+# Reviewed against the bilingual meeting script. Each pair counts the English
+# and Chinese sentences in the first chunk of a longer paragraph.
 SPLIT_AFTER = {
     ("opening", 1): (1, 1), ("opening", 2): (1, 1),
-    ("p1", 1): (1, 1), ("p1", 2): (1, 1), ("p1", 3): (1, 1),
-    ("p2", 1): (1, 1), ("p2", 2): (1, 1), ("p2", 3): (2, 1),
+    ("p1", 2): (1, 1),
+    ("p2", 1): (1, 1), ("p2", 2): (1, 1), ("p2", 3): (2, 2),
     ("p2", 5): (1, 1),
     ("p3", 1): (1, 1), ("p3", 2): (1, 1), ("p3", 3): (1, 1),
     ("p3", 5): (1, 1),
-    ("p4", 1): (2, 1), ("p4", 2): (2, 2), ("p4", 3): (2, 1),
-    ("p5", 1): (2, 2), ("p5", 2): (3, 3), ("p5", 3): (1, 1),
+    ("p4", 1): (2, 2), ("p4", 2): (2, 2), ("p4", 3): (2, 1),
+    ("p5", 1): (2, 2), ("p5", 2): (3, 3), ("p5", 3): (2, 1),
     ("closing", 1): (2, 2),
 }
 
