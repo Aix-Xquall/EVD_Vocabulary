@@ -25950,7 +25950,7 @@ Where can we get medical help nearby?
 
 **Chinese meaning:** 飛行控制
 
-**Category:** 單字 · P1
+**Category:** 單字 · 延伸
 
 **Difficulty:** 3
 
@@ -25958,7 +25958,7 @@ Where can we get medical help nearby?
 
 **Chinese meaning:** 導航
 
-**Category:** 單字 · P1
+**Category:** 單字 · 延伸
 
 **Difficulty:** 2
 
@@ -26188,7 +26188,7 @@ Where can we get medical help nearby?
 
 ## 1033. chassis-bonded load
 
-**Chinese meaning:** 機殼搭接型負載
+**Chinese meaning:** 共地型負載（機殼搭接）
 
 **Category:** 單字 · P5
 
@@ -26210,103 +26210,119 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1036. Hi [Name], thanks for meeting with us today.
+## 1036. subsystem interface verification
 
-**Chinese meaning:** 您好，[姓名]，謝謝您今天撥空。
+**Chinese meaning:** 子系統介面驗證
+
+**Category:** 單字 · P1
+
+**Difficulty:** 4
+
+## 1037. integrated functional testing
+
+**Chinese meaning:** 整合功能測試
+
+**Category:** 單字 · P1
+
+**Difficulty:** 4
+
+## 1038. grounding layout
+
+**Chinese meaning:** 接地配置
+
+**Category:** 單字 · P2
+
+**Difficulty:** 3
+
+## 1039. wire the equipment
+
+**Chinese meaning:** 設備接線
+
+**Category:** 單字 · P3
+
+**Difficulty:** 3
+
+## 1040. Hi [Name].
+
+**Chinese meaning:** [姓名]，您好。
 
 **Category:** 句子 · Opening
 
 **Difficulty:** 3
 
-## 1037. I’ll walk you through our proposed STV1 avionics integration testbed.
+## 1041. Thanks for meeting with us today. I’ll show you our plan for the STV1 avionics integration testbed.
 
-**Chinese meaning:** 我會依序介紹我們規劃的 STV1 航電整合測試平台。
-
-**Category:** 句子 · Opening
-
-**Difficulty:** 3
-
-## 1038. We’d like your advice on two things.
-
-**Chinese meaning:** 我們想請教兩件事。
+**Chinese meaning:** 謝謝您今天跟我們開會。我會介紹 STV1 航電整合測試平台的規劃。
 
 **Category:** 句子 · Opening
 
 **Difficulty:** 3
 
-## 1039. Does this setup meet our needs for subsystem and integration testing? And what should we check or measure before we power up?
+## 1042. We have two questions.
 
-**Chinese meaning:** 這個平台是否能滿足子系統與整合測試的需求？上電前應做哪些檢查或量測？
+**Chinese meaning:** 我們想請教兩個問題。
 
 **Category:** 句子 · Opening
 
 **Difficulty:** 3
 
-## 1040. We want to test the avionics subsystems individually and then connect them for integration testing.
+## 1043. Can we use this setup for both subsystem tests and integration tests? What should we check or measure before we power up?
 
-**Chinese meaning:** 我們要先測試各航電子系統，再把它們接起來做整合測試。
+**Chinese meaning:** 這個配置能用來做子系統測試和整合測試嗎？上電前應該檢查或量測什麼？
+
+**Category:** 句子 · Opening
+
+**Difficulty:** 3
+
+## 1044. First, we'll test each avionics subsystem individually, then connect them and check if they can share data and work together as expected.
+
+**Chinese meaning:** 我們會先單獨測試各航電子系統，再把它們接起來，確認它們能否交換資料並依預期一起運作。
 
 **Category:** 句子 · P1
 
 **Difficulty:** 3
 
-## 1041. Once they are connected, we want to check that they can exchange data and work together as expected.
+## 1045. In this phase, we will focus on subsystem interface verification and integrated functional testing.
 
-**Chinese meaning:** 接妥後，要確認各子系統能交換資料，並依預期一起運作。
-
-**Category:** 句子 · P1
-
-**Difficulty:** 3
-
-## 1042. For this phase, our focus is on the interfaces and how the subsystems work together.
-
-**Chinese meaning:** 這一階段的重點是驗證介面與子系統串接後的功能。
+**Chinese meaning:** 這一階段的重點是子系統介面驗證與整合功能測試。
 
 **Category:** 句子 · P1
 
 **Difficulty:** 3
 
-## 1043. We’ll validate flight control and navigation in a later phase.
+## 1046. Launch and flight simulation tests are outside the scope of this phase.
 
-**Chinese meaning:** 飛控與導航功能會在後續階段驗證。
-
-**Category:** 句子 · P1
-
-**Difficulty:** 3
-
-## 1044. Our plan is to use a common ground reference for the equipment chassis and a separate power supply for each power domain.
-
-**Chinese meaning:** 我們規劃讓設備機殼有共同接地參考，各電源域則使用獨立電源供應器。
+**Chinese meaning:** 發射及飛行模擬測試不在本階段範圍內。
 
 **Category:** 句子 · P1
 
 **Difficulty:** 3
 
-## 1045. We’d like to know if this setup is suitable for the tests we plan to run.
+## 1047. The equipment chassis will share a common ground reference, while each power domain will have a separate power supply.
 
-**Chinese meaning:** 想請您確認這個配置是否適合上述測試。
-
-**Category:** 句子 · P1
-
-**Difficulty:** 3
-
-## 1046. Do you think this setup can support both individual subsystem tests and integration tests?
-
-**Chinese meaning:** 您認為這個平台能同時滿足單一子系統測試與整合測試嗎？
+**Chinese meaning:** 各設備的機殼會共用接地參考，每個電源域則各有獨立的電源供應器。
 
 **Category:** 句子 · P1
 
 **Difficulty:** 3
 
-## 1047. What would you test on each subsystem before connecting it to the rest of the system?
+## 1048. Is this setup suitable for both subsystem tests and integration tests?
 
-**Chinese meaning:** 在把子系統接入整體平台前，您會先對各子系統做哪些測試？
+**Chinese meaning:** 這個配置適合子系統測試和整合測試嗎？
 
 **Category:** 句子 · P1
 
 **Difficulty:** 3
 
-## 1048. The copper foil and busbars form the equipotential reference plane, or ERP.
+## 1049. What should we test on each subsystem before we connect it to the others?
+
+**Chinese meaning:** 把各子系統接到其他子系統前，我們應該先測試哪些項目？
+
+**Category:** 句子 · P1
+
+**Difficulty:** 3
+
+## 1050. Copper foil and busbars form the equipotential reference plane(ERP).
 
 **Chinese meaning:** 銅箔與銅排組成等電位參考地平面，也就是 ERP。
 
@@ -26314,199 +26330,199 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1049. The equipment chassis connect to the busbars. This gives them a common ground reference.
+## 1051. We bond the equipment chassis to the busbars. The chassis then share a ground reference.
 
-**Chinese meaning:** 設備機殼搭接至銅排，因此有共同的接地參考。
-
-**Category:** 句子 · P2
-
-**Difficulty:** 3
-
-## 1050. Three branches meet at the main earthing terminal, or MET.
-
-**Chinese meaning:** 三條分支匯入主接地端子排，也就是 MET。
+**Chinese meaning:** 我們把設備機殼搭接到銅排。這樣，機殼就有共同的接地參考。
 
 **Category:** 句子 · P2
 
 **Difficulty:** 3
 
-## 1051. They are the mains protective earth, the antistatic floor lead, and the ERP trunk. The A and B labels show where we plan to measure.
+## 1052. The mains protective earth, the antistatic floor lead, and the ERP trunk meet at the main earthing terminal (MET).
 
-**Chinese meaning:** 三條分支分別是市電保護接地、防靜電地板引線和 ERP 主幹線。圖中的 A、B 標示是預定的量測點。
-
-**Category:** 句子 · P2
-
-**Difficulty:** 3
-
-## 1052. The table shows what we plan to check. This includes the copper-foil seam, the connection from the chassis to the busbar, the three leads to the MET, and the bench-foot insulation.
-
-**Chinese meaning:** 左表列出預定檢查的項目，包括銅箔接縫、機殼到銅排的搭接、匯入 MET 的三條引線，以及桌腳絕緣。
+**Chinese meaning:** 市電保護接地、防靜電地板引線與 ERP 主幹線都匯入主接地端子排（MET）。
 
 **Category:** 句子 · P2
 
 **Difficulty:** 3
 
-## 1053. We’d like your feedback on the measurement points and limits.
+## 1053. A and B mark the measurement points.
 
-**Chinese meaning:** 想請您確認這些量測點與門檻是否合適。
-
-**Category:** 句子 · P2
-
-**Difficulty:** 3
-
-## 1054. Does this three-branch grounding layout fit the facility’s grounding system?
-
-**Chinese meaning:** 這個三分支接地配置是否適合現場的接地系統？
+**Chinese meaning:** 圖中的 A 和 B 標示量測點。
 
 **Category:** 句子 · P2
 
 **Difficulty:** 3
 
-## 1055. Which checks should we do for the first power-up?
+## 1054. This table lists our planned checks. We'll check the copper-foil seam, the bonds between the chassis and the busbars, the three leads to the MET, and the insulation under the bench feet.
 
-**Chinese meaning:** 哪些檢查應在首次上電前完成？
-
-**Category:** 句子 · P2
-
-**Difficulty:** 3
-
-## 1056. Which ones should we repeat before each test?
-
-**Chinese meaning:** 哪些應在每次測試前重做？
+**Chinese meaning:** 左表列出我們預定的檢核項目。我們會檢查銅箔接縫、機殼與銅排之間的搭接、匯入 MET 的三條引線，以及桌腳下方的絕緣。
 
 **Category:** 句子 · P2
 
 **Difficulty:** 3
 
-## 1057. We divide the equipment into two types based on the connection between the chassis and the printed circuit board ground, or PCB ground.
+## 1055. Are these measurement points and limits suitable?
 
-**Chinese meaning:** 我們依機殼與印刷電路板接地，也就是 PCB 地的接法，把設備分成兩類。
+**Chinese meaning:** 這些量測點與門檻合適嗎？
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1056. Does this layout work with the grounding system at our site?
+
+**Chinese meaning:** 這個接地配置能配合現場的接地系統嗎？
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1057. What should we check before the first power-up?
+
+**Chinese meaning:** 首次上電前應該檢查什麼？
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1058. What should we check again before each test?
+
+**Chinese meaning:** 每次測試前應該再檢查什麼？
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1059. We use two equipment types.
+
+**Chinese meaning:** 我們把設備分成兩類。
 
 **Category:** 句子 · P3
 
 **Difficulty:** 3
 
-## 1058. We look for a direct electrical connection between the two.
+## 1060. We check whether the chassis is directly connected to the printed circuit board(PCB) ground.
 
-**Chinese meaning:** 判斷時看兩者之間有沒有直接導通。
-
-**Category:** 句子 · P3
-
-**Difficulty:** 3
-
-## 1059. On the left, there is no direct connection between chassis ground and PCB ground.
-
-**Chinese meaning:** 左圖的機殼地與 PCB 地沒有直接導通。
+**Chinese meaning:** 分類時，我們看機殼是否與印刷電路板地，也就是 PCB 地，直接導通。
 
 **Category:** 句子 · P3
 
 **Difficulty:** 3
 
-## 1060. In this example, a gap in the copper separates the two ground areas. A resistor, a capacitor, and a TVS connect across the gap in parallel.
+## 1061. On the left, chassis ground and PCB ground have no direct connection.
 
-**Chinese meaning:** 這個例子用銅箔間距分開兩個接地區，電阻、電容與 TVS 並聯跨接在間距兩側。
-
-**Category:** 句子 · P3
-
-**Difficulty:** 3
-
-## 1061. On the right, PCB ground is directly connected to the chassis.
-
-**Chinese meaning:** 右圖的 PCB 地與機殼直接導通。
+**Chinese meaning:** 左圖的機殼地和 PCB 地沒有直接導通。
 
 **Category:** 句子 · P3
 
 **Difficulty:** 3
 
-## 1062. The mounting hardware provides that connection in this example. Once we bond the chassis to the busbar, PCB ground is also connected to the common ERP.
+## 1062. A gap in the copper separates them. In this example, a resistor, a capacitor, and a TVS are connected in parallel across the gap.
 
-**Chinese meaning:** 這個例子是透過螺絲等鎖固件形成連接。機殼搭接到銅排後，PCB 地也會連到共同的 ERP。
-
-**Category:** 句子 · P3
-
-**Difficulty:** 3
-
-## 1063. Will this classification help us decide how to connect the equipment on the testbed?
-
-**Chinese meaning:** 用這個方式分類，能否幫助我們判斷設備在測試平台上該怎麼接線？
+**Chinese meaning:** 銅箔的間距將兩個接地區分開。這個例子用電阻、電容和 TVS 並聯跨接在間距兩側。
 
 **Category:** 句子 · P3
 
 **Difficulty:** 3
 
-## 1064. If the supplier’s documents are unclear, what should we check?
+## 1063. On the right, PCB ground connects directly to the chassis.
 
-**Chinese meaning:** 如果原廠資料寫得不清楚，我們應該查什麼？
-
-**Category:** 句子 · P3
-
-**Difficulty:** 3
-
-## 1065. What if V minus and PCB ground are separate inside the equipment?
-
-**Chinese meaning:** 如果設備內部的 V− 和 PCB 地是分開的，又該怎麼判定？
+**Chinese meaning:** 右圖的 PCB 地和機殼直接導通。
 
 **Category:** 句子 · P3
 
 **Difficulty:** 3
 
-## 1066. The top row shows Type 1. The bottom row shows Type 2.
+## 1064. The mounting hardware makes this connection in the example. When we bond the chassis to the busbar, PCB ground also connects to the ERP.
 
-**Chinese meaning:** 上排是第一類，下排是第二類。
+**Chinese meaning:** 這個例子透過鎖固件形成連接。機殼搭接到銅排時，PCB 地也會連到 ERP。
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1065. Does this classification help us decide how to wire the equipment on the testbed?
+
+**Chinese meaning:** 這樣分類有助於我們決定測試平台上的設備要怎麼接線嗎？
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1066. What should we check if the supplier’s documents are unclear?
+
+**Chinese meaning:** 如果原廠資料不清楚，我們應該查什麼？
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1067. If V minus and PCB ground are separate, how should we classify the equipment?
+
+**Chinese meaning:** 如果 V− 和 PCB 地是分開的，我們該把設備歸在哪一類？
+
+**Category:** 句子 · P3
+
+**Difficulty:** 3
+
+## 1068. The top row shows Type 1. The bottom row shows Type 2.
+
+**Chinese meaning:** 上排是第一類。下排是第二類。
 
 **Category:** 句子 · P4
 
 **Difficulty:** 3
 
-## 1067. Each row has its own power supply unit, or PSU, and its own electrical power system, or EPS. The chassis of both types connect to the common ERP.
+## 1069. Each row has its own power supply unit(PSU) and electrical power system(EPS). We bond the chassis of both types to the same ERP.
 
-**Chinese meaning:** 每排有各自的電源供應器（PSU）與電力系統（EPS）。兩類設備的機殼都搭接到共同的 ERP。
-
-**Category:** 句子 · P4
-
-**Difficulty:** 3
-
-## 1068. Follow the red arrow from the EPS output to the load on V plus. Then follow the dark arrow back to the same output channel on V minus.
-
-**Chinese meaning:** 沿著紅色箭頭看，電流從 EPS 輸出端經 V+ 流向負載。再沿深色箭頭看，電流經 V− 回到同一個輸出通道。
+**Chinese meaning:** 每排有自己的電源供應器（PSU）和電力系統（EPS）。我們把兩類設備的機殼搭接到同一個 ERP。
 
 **Category:** 句子 · P4
 
 **Difficulty:** 3
 
-## 1069. This is the expected path when the EPS output is isolated and there is no other DC return path to that channel.
+## 1070. The red arrow shows current going from the EPS to the load on V plus. The dark arrow shows current returning to the same output channel on V minus.
 
-**Chinese meaning:** 這是 EPS 輸出隔離有效，且沒有其他直流路徑能回到同一通道時的預期回流。
-
-**Category:** 句子 · P4
-
-**Difficulty:** 3
-
-## 1070. The PSUs sit outside the copper-foil area. They keep their mains protective earth connection.
-
-**Chinese meaning:** PSU 放在銅箔區外，保留原有的市電保護接地。
+**Chinese meaning:** 紅色箭頭表示電流從 EPS 經 V+ 流向負載。深色箭頭表示電流經 V− 回到同一個輸出通道。
 
 **Category:** 句子 · P4
 
 **Difficulty:** 3
 
-## 1071. This placement avoids an extra connection between the PSU chassis and the ERP.
+## 1071. This assumes the EPS output is isolated. It also assumes there is no other DC return path to that channel.
 
-**Chinese meaning:** 這個配置是為了避免 PSU 機殼與 ERP 形成額外搭接。
-
-**Category:** 句子 · P4
-
-**Difficulty:** 3
-
-## 1072. Once we connect the signal cables, shields, and test instruments, where might another DC return path form?
-
-**Chinese meaning:** 接上訊號線、屏蔽層和量測儀器後，哪裡可能形成另一條直流回流路徑？
+**Chinese meaning:** 這裡假設 EPS 輸出具備隔離，也假設沒有其他直流回流路徑通往同一通道。
 
 **Category:** 句子 · P4
 
 **Difficulty:** 3
 
-## 1073. Where would you check first, and what would you measure before power-up?
+## 1072. We put the PSUs outside the copper-foil area. We keep their mains protective earth connection.
+
+**Chinese meaning:** 我們把 PSU 放在銅箔區外，並保留原有的市電保護接地。
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1073. This helps avoid an extra connection between the PSU chassis and the ERP.
+
+**Chinese meaning:** 這樣可以避免 PSU 機殼與 ERP 形成額外搭接。
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1074. We’ll connect signal cables, shields, and test instruments. After that, where could another DC return path form?
+
+**Chinese meaning:** 我們會接上訊號線、屏蔽層和量測儀器。接好後，哪裡可能形成另一條直流回流路徑？
+
+**Category:** 句子 · P4
+
+**Difficulty:** 3
+
+## 1075. Where would you check first? What would you measure before power-up?
 
 **Chinese meaning:** 您會先檢查哪裡？上電前會量測什麼？
 
@@ -26514,23 +26530,23 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1074. This figure shows how we plan to set up the benches. The PSUs are on the left, outside the copper-foil area.
+## 1076. The PSUs are on the left bench, outside the copper-foil area. The EPS units and loads are on the right bench.
 
-**Chinese meaning:** 這張圖呈現預計的桌面配置。左桌放 PSU，位於銅箔區外。
-
-**Category:** 句子 · P5
-
-**Difficulty:** 3
-
-## 1075. The EPS units and the loads are on the right. The cable colors help us follow the power, signal, and chassis connections.
-
-**Chinese meaning:** 右桌放 EPS 與負載。線束顏色用來辨識電源、訊號與機殼搭接。
+**Chinese meaning:** PSU 在左桌，位於銅箔區外。EPS 和負載在右桌。
 
 **Category:** 句子 · P5
 
 **Difficulty:** 3
 
-## 1076. We show three of the five power domains. The top row shows an isolated load below 75 watts. The middle row shows a chassis-bonded load.
+## 1077. The cable colors show the power, signal, and chassis connections.
+
+**Chinese meaning:** 線束顏色用來辨識電源、訊號和機殼搭接。
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1078. The figure shows three of the five power domains. The top row shows an isolated load below 75 watts. The middle row shows a chassis-bonded load.
 
 **Chinese meaning:** 圖中呈現五組電源域中的三組。上排是低於 75 W 的隔離型負載。中排是共地型負載。
 
@@ -26538,63 +26554,63 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1077. The bottom row shows an isolated load above 100 watts. The wattages describe the loads shown in these examples.
+## 1079. The bottom row shows an isolated load above 100 watts. These numbers are the power levels of the example loads.
 
-**Chinese meaning:** 下排是高於 100 W 的隔離型負載。瓦數是指這些案例中的負載。
-
-**Category:** 句子 · P5
-
-**Difficulty:** 3
-
-## 1078. We’d like to check whether the layout gives us enough space to connect equipment, route cables, and reach the measurement points.
-
-**Chinese meaning:** 我們想確認這個配置是否留有足夠空間來接設備、走線及做量測。
+**Chinese meaning:** 下排是高於 100 W 的隔離型負載。圖上的瓦數是案例中的負載功率。
 
 **Category:** 句子 · P5
 
 **Difficulty:** 3
 
-## 1079. You can point to any place you would change.
+## 1080. We need room to connect the equipment and route the cables. We also need to reach the measurement points.
 
-**Chinese meaning:** 若有要調整的地方，可以直接在圖上指出來。
-
-**Category:** 句子 · P5
-
-**Difficulty:** 3
-
-## 1080. Would you change where we place the equipment, how we route the cables, or where we measure?
-
-**Chinese meaning:** 您會調整哪些設備位置、線束走線或量測點？
+**Chinese meaning:** 我們需要空間接設備和走線，也需要能接觸到量測點。
 
 **Category:** 句子 · P5
 
 **Difficulty:** 3
 
-## 1081. If we can make only one change before the first test, which one would you make?
+## 1081. Is there enough space?
 
-**Chinese meaning:** 如果首次測試前只能先改一項，您會優先改哪一項？
+**Chinese meaning:** 這樣的空間夠嗎？
 
 **Category:** 句子 · P5
 
 **Difficulty:** 3
 
-## 1082. Thanks for your feedback. Before we finish, let me check that I understood you correctly.
+## 1082. Would you change the equipment positions, cable routes, or measurement points?
 
-**Chinese meaning:** 謝謝您的建議。結束前，我想確認我有沒有理解正確。
+**Chinese meaning:** 您會調整設備位置、線束走線或量測點嗎？
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1083. What would you change first? Could you show us on the figure?
+
+**Chinese meaning:** 您會先改哪一項？可以在圖上指出來嗎？
+
+**Category:** 句子 · P5
+
+**Difficulty:** 3
+
+## 1084. Thanks for your advice. Before we finish, let me confirm two things.
+
+**Chinese meaning:** 謝謝您的建議。結束前，我想確認兩件事。
 
 **Category:** 句子 · Closing
 
 **Difficulty:** 3
 
-## 1083. What should we change first, and what should we check or measure before power-up?
+## 1085. What should we change first? What should we check or measure before power-up?
 
-**Chinese meaning:** 我們應該先改哪一項？上電前應做哪些檢查或量測？
+**Chinese meaning:** 我們應該先改哪一項？上電前應該檢查或量測什麼？
 
 **Category:** 句子 · Closing
 
 **Difficulty:** 3
 
-## 1084. design scope
+## 1086. design scope
 
 **Pronunciation:** /dɪˈzaɪn skoʊp/ | https://youglish.com/pronounce/design%20scope/english
 
@@ -26620,7 +26636,7 @@ Adhesive and protective film are outside the current design scope.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1085. baseline
+## 1087. baseline
 
 **Pronunciation:** /ˈbeɪslaɪn/ | https://youglish.com/pronounce/baseline/english
 
@@ -26646,7 +26662,7 @@ A clear baseline helps compare weight changes between options.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 1086. trade-off
+## 1088. trade-off
 
 **Pronunciation:** /ˈtreɪd ɔːf/ | https://youglish.com/pronounce/trade-off/english
 
@@ -26672,7 +26688,7 @@ Every trade-off should be reviewed with the consultant before design freeze.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 53
 
-## 1087. flight article
+## 1089. flight article
 
 **Pronunciation:** /flaɪt ˈɑːrtɪkəl/ | https://youglish.com/pronounce/flight%20article/english
 
@@ -26698,7 +26714,7 @@ Prototype weights may differ from the flight article weight.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 1088. inner wall
+## 1090. inner wall
 
 **Pronunciation:** /ˈɪnər wɔːl/ | https://youglish.com/pronounce/inner%20wall/english
 
@@ -26724,7 +26740,7 @@ A4 內壁的銅箔面積比 A1 內壁大。
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1089. geometry
+## 1091. geometry
 
 **Pronunciation:** /dʒiˈɑːmətri/ | https://youglish.com/pronounce/geometry/english
 
@@ -26750,7 +26766,7 @@ Incorrect geometry will lead to an incorrect weight estimate.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
 
-## 1090. circumference
+## 1092. circumference
 
 **Pronunciation:** /sərˈkʌmfərəns/ | https://youglish.com/pronounce/circumference/english
 
@@ -26776,7 +26792,7 @@ The circumference is calculated from the ring diameter.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1091. coverage ratio
+## 1093. coverage ratio
 
 **Pronunciation:** /ˈkʌvərɪdʒ ˈreɪʃioʊ/ | https://youglish.com/pronounce/coverage%20ratio/english
 
@@ -26802,7 +26818,7 @@ Changing the coverage ratio directly changes the copper foil weight.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1092. busbar
+## 1094. busbar
 
 **Pronunciation:** /ˈbʌsbɑːr/ | https://youglish.com/pronounce/busbar/english
 
@@ -26828,7 +26844,7 @@ A thicker busbar increases weight but can reduce resistance.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1093. braided strap
+## 1095. braided strap
 
 **Pronunciation:** /ˈbreɪdɪd stræp/ | https://youglish.com/pronounce/braided%20strap/english
 
@@ -26854,7 +26870,7 @@ A shorter braided strap usually gives lower inductance and better RF performance
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1094. tinned copper
+## 1096. tinned copper
 
 **Pronunciation:** /tɪnd ˈkɑːpər/ | https://youglish.com/pronounce/tinned%20copper/english
 
@@ -26880,7 +26896,7 @@ Tinned copper can improve corrosion resistance compared with bare copper.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1095. solid copper equivalent
+## 1097. solid copper equivalent
 
 **Pronunciation:** /ˈsɑːlɪd ˈkɑːpər ɪˈkwɪvələnt/ | https://youglish.com/pronounce/solid%20copper%20equivalent/english
 
@@ -26906,7 +26922,7 @@ The actual braided strap may be lighter because of gaps in the weave.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1096. density
+## 1098. density
 
 **Pronunciation:** /ˈdensəti/ | https://youglish.com/pronounce/density/english
 
@@ -26932,7 +26948,7 @@ The report uses stainless-steel density for the screw and washer calculation.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 126
 
-## 1097. thickness
+## 1099. thickness
 
 **Pronunciation:** /ˈθɪknəs/ | https://youglish.com/pronounce/thickness/english
 
@@ -26958,7 +26974,7 @@ The busbar thickness options are 1 millimeter and 2 millimeters.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion，p. 36
 
-## 1098. material consumption
+## 1100. material consumption
 
 **Pronunciation:** /məˈtɪriəl kənˈsʌmpʃən/ | https://youglish.com/pronounce/material%20consumption/english
 
@@ -26984,7 +27000,7 @@ The report summarizes material consumption for copper foil and busbars.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1099. weight estimate
+## 1101. weight estimate
 
 **Pronunciation:** /weɪt ˈestɪmət/ | https://youglish.com/pronounce/weight%20estimate/english
 
@@ -27010,7 +27026,7 @@ This weight estimate does not include adhesive or installation loss.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 1100. installation configuration
+## 1102. installation configuration
 
 **Pronunciation:** /ˌɪnstəˈleɪʃən kənˌfɪɡjəˈreɪʃən/ | https://youglish.com/pronounce/installation%20configuration/english
 
@@ -27036,7 +27052,7 @@ We compared two installation configurations for the A2 section.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
 
-## 1101. clearance hole
+## 1103. clearance hole
 
 **Pronunciation:** /ˈklɪrəns hoʊl/ | https://youglish.com/pronounce/clearance%20hole/english
 
@@ -27062,7 +27078,7 @@ The copper area removed by each clearance hole is subtracted from the weight cal
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1102. washer
+## 1104. washer
 
 **Pronunciation:** /ˈwɑːʃər/ | https://youglish.com/pronounce/washer/english
 
@@ -27088,7 +27104,7 @@ The washer prevents local damage and helps distribute the clamping force.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 Washers，p. 17
 
-## 1103. hex-head screw
+## 1105. hex-head screw
 
 **Pronunciation:** /ˈheks hed skruː/ | https://youglish.com/pronounce/hex-head%20screw/english
 
@@ -27114,7 +27130,7 @@ The mass of each hex-head screw is approximated from its shaft and head geometry
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1104. hole spacing
+## 1106. hole spacing
 
 **Pronunciation:** /hoʊl ˈspeɪsɪŋ/ | https://youglish.com/pronounce/hole%20spacing/english
 
@@ -27140,7 +27156,7 @@ Smaller hole spacing increases the number of fasteners.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1105. support bracket
+## 1107. support bracket
 
 **Pronunciation:** /səˈpɔːrt ˈbrækɪt/ | https://youglish.com/pronounce/support%20bracket/english
 
@@ -27166,7 +27182,7 @@ Additional support brackets may be needed for vibration robustness.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic，p. 34
 
-## 1106. threaded insert
+## 1108. threaded insert
 
 **Pronunciation:** /ˈθredɪd ˈɪnsɜːrt/ | https://youglish.com/pronounce/threaded%20insert/english
 
@@ -27192,7 +27208,7 @@ A weak threaded insert may reduce allowable clamp load.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，8 THE RESISTANCE BETWEEN FIND NO 5 AND FIND NO 6，p. 54
 
-## 1107. torque
+## 1109. torque
 
 **Pronunciation:** /tɔːrk/ | https://youglish.com/pronounce/torque/english
 
@@ -27218,7 +27234,7 @@ Final torque should be confirmed based on the insert and locking method.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.3 Contact Pressure，p. 22
 
-## 1108. anti-loosening method
+## 1110. anti-loosening method
 
 **Pronunciation:** /ˌænti ˈluːsənɪŋ ˈmeθəd/ | https://youglish.com/pronounce/anti-loosening%20method/english
 
@@ -27244,7 +27260,7 @@ Thread locker, lock wire, or lock washers are possible anti-loosening methods.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1109. protective film
+## 1111. protective film
 
 **Pronunciation:** /prəˈtektɪv fɪlm/ | https://youglish.com/pronounce/protective%20film/english
 
@@ -27270,7 +27286,7 @@ The protective film must not cover the required contact surfaces.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1110. adhesive
+## 1112. adhesive
 
 **Pronunciation:** /ədˈhiːsɪv/ | https://youglish.com/pronounce/adhesive/english
 
@@ -27296,7 +27312,7 @@ The adhesive process must prevent copper foil edges from lifting.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
 
-## 1111. cutting allowance
+## 1113. cutting allowance
 
 **Pronunciation:** /ˈkʌtɪŋ əˈlaʊəns/ | https://youglish.com/pronounce/cutting%20allowance/english
 
@@ -27322,7 +27338,7 @@ The final flight weight should not include unused cutting allowance.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1112. procurement
+## 1114. procurement
 
 **Pronunciation:** /prəˈkjʊrmənt/ | https://youglish.com/pronounce/procurement/english
 
@@ -27348,7 +27364,7 @@ The procurement quantity should include expected cutting loss.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1113. overlap
+## 1115. overlap
 
 **Pronunciation:** /ˈoʊvərlæp/ | https://youglish.com/pronounce/overlap/english
 
@@ -27374,7 +27390,7 @@ Poor overlap can increase contact resistance.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 103
 
-## 1114. tolerance
+## 1116. tolerance
 
 **Pronunciation:** /ˈtɑːlərəns/ | https://youglish.com/pronounce/tolerance/english
 
@@ -27400,7 +27416,7 @@ Large tolerance can affect hole alignment and assembly quality.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.3 Cleaning and Surface Preparation，p. 16
 
-## 1115. surface treatment
+## 1117. surface treatment
 
 **Pronunciation:** /ˈsɜːrfɪs ˈtriːtmənt/ | https://youglish.com/pronounce/surface%20treatment/english
 
@@ -27426,7 +27442,7 @@ Copper, aluminum, and stainless steel may require different surface treatments.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 27
 
-## 1116. rework
+## 1118. rework
 
 **Pronunciation:** /ˌriːˈwɜːrk/ | https://youglish.com/pronounce/rework/english
 
@@ -27452,7 +27468,7 @@ Rework may be required if the copper foil edge is damaged.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1117. edge lifting
+## 1119. edge lifting
 
 **Pronunciation:** /edʒ ˈlɪftɪŋ/ | https://youglish.com/pronounce/edge%20lifting/english
 
@@ -27478,7 +27494,7 @@ Edge lifting can create unreliable electrical contact.
 
 **Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
 
-## 1118. galvanic corrosion
+## 1120. galvanic corrosion
 
 **Pronunciation:** /ɡælˈvænɪk kəˈroʊʒən/ | https://youglish.com/pronounce/galvanic%20corrosion/english
 
