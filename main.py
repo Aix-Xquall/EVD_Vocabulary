@@ -202,6 +202,8 @@ def _word_keys_by_chapter(payload: dict) -> dict[str, set[str]]:
         title = chapter.get("title", "")
         words = set()
         for word in chapter.get("words", []):
+            if word.get("learning_stage") == "sentence":
+                continue
             key = normalize_word(word.get("word", ""))
             if key:
                 words.add(key)

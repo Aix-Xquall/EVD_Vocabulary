@@ -112,6 +112,25 @@ class MainWorkflowTests(unittest.TestCase):
         self.assertEqual(report["new_word_count"], 2)
         self.assertEqual(report["new_chapter_names"], ["chapter-a", "chapter-b"])
 
+    def test_notification_does_not_count_sentence_practice_as_new_words(self):
+        previous = {"chapters": [{
+            "title": "meeting",
+            "words": [{"word": "testbed", "learning_stage": "word"}],
+        }]}
+        current = {"chapters": [{
+            "title": "meeting",
+            "words": [
+                {"word": "testbed", "learning_stage": "word"},
+                {"word": "grounding layout", "learning_stage": "word"},
+                {"word": "We updated the layout.", "learning_stage": "sentence"},
+            ],
+        }]}
+
+        report = build_notification_report(previous, current)
+
+        self.assertEqual(report["new_word_count"], 1)
+        self.assertEqual(report["new_chapter_names"], ["meeting"])
+
     def test_new_word_markers_persist_across_updates_and_ignore_hard_word_copies(self):
         previous = {"chapters": [
             {"is_hard_words": False, "words": [
