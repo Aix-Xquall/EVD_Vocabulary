@@ -371,6 +371,12 @@ class TtsGeneratorTests(unittest.TestCase):
             "Military Standard 461, and Data Acquisition",
         )
 
+    def test_avionics_acronyms_are_spoken_as_separate_letters(self):
+        self.assertEqual(
+            _speech_text_for_audio("EPS, MET, and TVS", "en"),
+            "E P S, M E T, and T V S",
+        )
+
     def test_entry_ssml_skips_pronunciation_but_keeps_meanings_and_examples(self):
         entry = {
             "word": "impedance",

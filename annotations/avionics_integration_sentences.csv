@@ -1,0 +1,11 @@
+section,row_number,english,chinese
+opening,1,Thanks for meeting with us today. I'll walk you through our proposed STV1 avionics integration testbed setup.,謝謝您今天跟我們開會。我會帶您看 STV1 航電整合測試平台的規劃配置。
+opening,2,We have two questions. Can we use this setup for both subsystem tests and integration tests? What should we check or measure before we power up?,我們有兩個問題。這個配置能用於子系統測試和整合測試嗎？上電前應該檢查或量測什麼？
+p1,2,In this phase we will focus on subsystem interface verification and integrated functional testing. The flight-control and navigation functions needed for launch and flight simulation are outside the scope of this phase.,這一階段的重點是子系統介面驗證與整合功能測試。本階段不驗證發射與飛行模擬所需的飛控與導航功能。
+p2,1,Copper foil and busbars form the equipotential reference plane (ERP). We bond the equipment chassis to the busbars. The chassis then share a common ground reference.,銅箔與銅排組成等電位參考地平面（ERP）。我們把設備機殼搭接到銅排。機殼因此共用接地參考。
+p4,2,The red arrow shows current going from the EPS to the load on V plus. The dark arrow shows current returning to the same output channel on V minus. This assumes that the EPS output is isolated and that there is no other DC return path to that channel.,紅色箭頭表示電流從 EPS 經 V+ 流向負載。深色箭頭表示電流經 V− 回到同一個輸出通道。這裡假設 EPS 輸出具備隔離，且沒有其他直流回流路徑通往該通道。
+p4,3,"We place the PSUs outside the copper-foil area and keep their mains protective earth connections. This helps avoid an extra connection between the PSU chassis and the ERP, which could create an unintended return path.",我們把 PSU 放在銅箔區外，並保留其市電保護接地。這樣可避免 PSU 機殼與 ERP 之間形成額外連接，進而產生非預期的回流路徑。
+p4,5,"What should we check first, and what should we measure before power-up?",我們應先檢查什麼？上電前應量測什麼？
+p5,1,"The PSUs are on the left bench, outside the copper-foil area. The EPS units and loads are on the right bench. The cable colors identify the power, Ethernet, other signal, and chassis-bonding connections.",PSU 在左側工作台，位於銅箔區外。EPS 和負載在右側工作台。線束顏色用來辨識電源、乙太網路、其他訊號與機殼搭接連接。
+p5,2,"The figure shows three power domains: an isolated load below 75 watts in the top row, a chassis-bonded load in the middle row, and an isolated load above 100 watts in the bottom row.",圖中呈現三個電源域：上排是低於 75 瓦的隔離型負載；中排是機殼搭接型負載；下排是高於 100 瓦的隔離型負載。
+p5,3,,

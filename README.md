@@ -7,8 +7,9 @@ Put vocabulary CSV files in `vocabulary/`. GitHub Actions watches this folder, s
 ### Avionics integration test lesson
 
 `vocabulary/航電整合測試.csv` contains the complete bilingual meeting practice,
-from Opening through P1-P5 to Closing. Its 43 words and phrases come first; the
-46 sentence passages follow in source order. Longer passages are split into
+from Opening through P1-P5 to Closing. Its 48 words and phrases come first; the
+44 meeting passages follow in source order, followed by 30 slide practice
+items in P1-P5 order with page and attribution labels. Longer passages are split into
 matching English and Chinese chunks. The web page offers Chinese-hint recall
 for both stages. This chapter is published in full rather than released daily.
 The older `flight control` and `navigation` terms remain as extension vocabulary
@@ -16,7 +17,7 @@ to preserve existing practice history; they are not quoted from the revised scri
 
 The source discussion HTML is a local attachment and is not checked into this
 public repository. The checked-in CSV is the deployable lesson. To rebuild it
-after editing the source HTML or `annotations/avionics_integration_terms.csv`, run:
+after editing the source HTML or any `annotations/avionics_integration_*.csv` file, run:
 
 ```powershell
 python tools/import_avionics_integration.py "D:\\path\\to\\consultant-discussion-2026-12-17.html"

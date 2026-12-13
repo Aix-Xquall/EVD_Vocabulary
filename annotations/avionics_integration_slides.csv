@@ -1,0 +1,31 @@
+page,attribution,english,chinese
+1,原文摘錄,Verify communication between avionics subsystems and check their combined operation.,驗證航電子系統之間的通訊，並確認它們能共同運作。
+1,改寫自,Validation of the flight-control and navigation functions needed for launch and flight simulation is outside this phase.,發射與飛行模擬所需的飛控與導航功能不在本階段的驗證範圍內。
+1,原文摘錄,"Use copper foil, busbars and a Main Earthing Terminal (MET) as the common grounding reference.",使用銅箔、銅排及主接地端子排（MET）作為共用接地參考。
+1,原文摘錄,Supply each power domain independently to reduce noise introduced by the testbed.,各電源域獨立供電，以降低測試平台引入的雜訊。
+1,原文摘錄,"Are the shared grounding, isolated power domains and bench layout suitable for this test?",共用接地、隔離電源域與工作台配置是否適合這次測試？
+1,原文摘錄,What should we measure before power-up?,上電前應量測什麼？
+2,原文摘錄,The equipotential reference plane (ERP) consists of copper foil and busbars.,等電位參考地平面（ERP）由銅箔與銅排組成。
+2,原文摘錄,It provides a common ground reference for the avionics equipment chassis.,ERP 為航電設備機殼提供共用的接地參考。
+2,原文摘錄,"The Main Earthing Terminal (MET) provides one common grounding point for mains Protective Earth (PE), the antistatic floor lead and the ERP trunk.",主接地端子排（MET）為市電保護接地（PE）、防靜電地板引線及 ERP 主幹線提供同一個接地點。
+2,表格改寫,The resistance across the copper-foil seam (A4 to B4) is specified as less than 2.5 milliohms.,表中列出的銅箔接縫兩端（A4 至 B4）電阻門檻為小於 2.5 毫歐姆。
+2,表格改寫,The resistance from chassis to busbar is specified as less than 10 milliohms.,表中列出的機殼到銅排電阻門檻為小於 10 毫歐姆。
+2,表格改寫,The resistance from mains PE to MET (A1 to B1) is specified as less than 10 milliohms.,表中列出的市電 PE 到 MET（A1 至 B1）電阻門檻為小於 10 毫歐姆。
+2,表格改寫,The resistance from the floor lead to MET (A2 to B2) is specified as less than 10 milliohms.,表中列出的防靜電地板引線到 MET（A2 至 B2）電阻門檻為小於 10 毫歐姆。
+2,表格改寫,The resistance from the ERP busbar to MET (A3 to B3) is specified as less than 10 milliohms.,表中列出的 ERP 銅排到 MET（A3 至 B3）電阻門檻為小於 10 毫歐姆。
+2,表格改寫,The insulation resistance at the designated bench foot is specified as greater than 100 megohms.,表中列出的指定桌腳絕緣電阻門檻為大於 100 兆歐姆。
+3,原文摘錄,Classification depends on whether the printed circuit board ground (PCB GND) is directly bonded to the chassis.,分類取決於印刷電路板地（PCB GND）是否直接搭接到機殼。
+3,原文摘錄,Chassis ground (Chassis GND) has no direct connection to PCB GND.,機殼地（Chassis GND）與 PCB GND 沒有直接連接。
+3,改寫自,This example uses isolation components and a gap between the two ground areas.,這個例子使用隔離元件，並在兩個接地區之間留有間隙。
+3,改寫自,"PCB GND couples to the chassis through a resistor, a capacitor and a TVS connected in parallel.",PCB GND 透過並聯的電阻、電容與 TVS 耦合到機殼。
+3,原文摘錄,Chassis ground (Chassis GND) is directly connected to PCB GND.,機殼地（Chassis GND）與 PCB GND 直接相連。
+3,原文摘錄,PCB GND bonds to the chassis through the screw and standoff.,PCB GND 透過螺絲與支撐柱搭接到機殼。
+4,原文摘錄,Both equipment types share the ERP.,兩類設備共用 ERP。
+4,原文摘錄,Each Power Supply Unit (PSU) feeds an output-isolated Electrical Power System (EPS).,每台電源供應器（PSU）都供電給一台輸出隔離的電力系統（EPS）。
+4,改寫自,Load current leaves the EPS on V plus and returns to the same EPS on its own V minus conductor.,負載電流從 EPS 的 V+ 流出，經對應的 V− 導線回到同一台 EPS。
+4,原文摘錄,Keep the PSUs outside the copper-foil area and retain mains PE.,將 PSU 放在銅箔區外，並保留市電 PE。
+4,原文摘錄,The PE branch and antistatic floor lead each have a separate ground rod.,PE 支路與防靜電地板引線各自有一支獨立接地棒。
+5,原文摘錄,Each power domain has a dedicated PSU and an EPS with isolated outputs.,每個電源域都各有專用的 PSU，以及一台具隔離輸出的 EPS。
+5,改寫自,"The figure shows examples of an isolated load below 75 watts, an isolated load above 100 watts, and a chassis-bonded load.",圖中列出三種負載範例：低於 75 瓦的隔離型負載、高於 100 瓦的隔離型負載，以及機殼搭接型負載。
+5,圖例改寫,"The legend identifies chassis bonds, Ethernet, RS-422, V plus and V minus power, and drive or control connections.",圖例標示機殼搭接、乙太網路、RS-422、V+ 與 V− 電源線，以及驅動／控制連接。
+5,改寫自,Normal return flows on the V minus conductor.,正常的回流電流沿 V− 導線流動。

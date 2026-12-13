@@ -466,9 +466,20 @@ h2 {
 }
 
 .word-item {
+  position: relative;
   width: 100%;
-  padding: 10px;
+  padding: 10px 10px 10px 27px;
   text-align: left;
+}
+
+.word-item.active::before {
+  content: "➜";
+  position: absolute;
+  left: 8px;
+  top: 10px;
+  color: var(--green);
+  font-size: 0.8rem;
+  line-height: 1.5;
 }
 
 .word-item small {

@@ -80,7 +80,18 @@ class WebAssetsTests(unittest.TestCase):
         self.assertIn("familiar_msfc_word_keys: [...state.familiarMsfcWordKeys].sort()", app_js)
         self.assertIn('id="familiarMsfcButton"', index_html)
         self.assertIn('event.code !== "Space"', app_js)
-        self.assertIn('target.closest("input, textarea, select, button, a, [contenteditable]")', app_js)
+        self.assertIn('target.closest("input, textarea, select, [contenteditable]")', app_js)
+        self.assertIn('target.closest("button, a")', app_js)
+
+    def test_keyboard_navigation_and_active_word_marker(self):
+        app_js = (PROJECT_DIR / "web" / "app.js").read_text(encoding="utf-8")
+        styles_css = (PROJECT_DIR / "web" / "styles.css").read_text(encoding="utf-8")
+
+        self.assertIn('event.key === "ArrowLeft" || event.key === "ArrowRight"', app_js)
+        self.assertIn('elements.previousButton : elements.nextButton).click()', app_js)
+        self.assertIn('button.setAttribute("aria-current", "true")', app_js)
+        self.assertIn('.word-item.active::before', styles_css)
+        self.assertIn('color: var(--green)', styles_css)
 
     def test_word_details_use_compact_labels_and_readable_spacing(self):
         index_html = (PROJECT_DIR / "web" / "index.html").read_text(encoding="utf-8")

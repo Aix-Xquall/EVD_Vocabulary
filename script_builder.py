@@ -39,9 +39,15 @@ def build_markdown(
     for index, entry in enumerate(entries, start=1):
         entry_sources = (example_sources or {}).get(audio_key_for_entry(entry), {})
         if entry.get("learning_stage") in {"word", "sentence"}:
+            pronunciation_line = (
+                [f"**Pronunciation:** {entry['pronunciation']}", ""]
+                if entry.get("learning_stage") == "word" and entry.get("pronunciation")
+                else []
+            )
             lines.extend([
                 f"## {index}. {entry.get('word', '')}",
                 "",
+                *pronunciation_line,
                 f"**Chinese meaning:** {entry.get('chinese_meaning', '')}",
                 "",
                 f"**Category:** {entry.get('category', '')}",

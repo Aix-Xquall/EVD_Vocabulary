@@ -19,6 +19,9 @@ DISPLAY_ABBREVIATIONS = [
 ]
 
 SPEECH_ABBREVIATIONS = [
+    (re.compile(r"\bEPS\b"), "E P S"),
+    (re.compile(r"\bMET\b"), "M E T"),
+    (re.compile(r"\bTVS\b"), "T V S"),
     (re.compile(r"\bMilitary Standard 461 \(MIL-STD-461\)|\bMIL-STD-461\b"), "Military Standard 461"),
     (re.compile(r"\bElectromagnetic Compatibility \(EMC\)|\bEMC\b"), "Electromagnetic Compatibility"),
     (re.compile(r"\bElectromagnetic Susceptibility \(EMS\)|\bEMS\b"), "Electromagnetic Susceptibility"),
