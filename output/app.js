@@ -664,17 +664,20 @@ function renderWordList() {
   const isAvionicsLesson = currentChapter().source_file === AVIONICS_LESSON_SOURCE;
   let previousStage = "";
   currentWords().forEach((word, index) => {
-    if (isAvionicsLesson && word.learning_stage !== previousStage) {
+    const stage = word.category?.startsWith("簡報 · ") ? "slide" : word.learning_stage;
+    if (isAvionicsLesson && stage !== previousStage) {
       const heading = document.createElement("p");
       heading.className = "word-stage-label";
-      heading.textContent = word.learning_stage === "sentence" ? "句子 · Opening → Closing" : "單字／片語";
+      heading.textContent = stage === "slide" ? "簡報逐句 · P1 → P5"
+        : stage === "sentence" ? "會議口說 · Opening → Closing" : "單字／片語";
       elements.wordList.appendChild(heading);
-      previousStage = word.learning_stage;
+      previousStage = stage;
     }
     const button = document.createElement("button");
     button.type = "button";
     const masteredClass = isMasteredWord(word) ? "word-item mastered" : "word-item";
     button.className = `${masteredClass}${index === state.currentIndex ? " active" : ""}${word.learning_stage === "sentence" ? " sentence-item" : ""}`;
+    if (index === state.currentIndex) button.setAttribute("aria-current", "true");
     const unreadMarker = isUnreadNewWord(word)
       ? '<span class="new-word-dot" role="img" aria-label="新單字" title="新單字"></span>'
       : "";
@@ -2679,10 +2682,17 @@ elements.clozeAnswerInput.addEventListener("keydown", (event) => {
   }
 });
 document.addEventListener("keydown", (event) => {
-  if (event.code !== "Space" || event.repeat || event.ctrlKey || event.altKey || event.metaKey) return;
+  if (event.repeat || event.ctrlKey || event.altKey || event.metaKey) return;
   if (elements.objectReferenceDialog.open) return;
   const target = event.target;
-  if (target instanceof Element && target.closest("input, textarea, select, button, a, [contenteditable]")) return;
+  if (target instanceof Element && target.closest("input, textarea, select, [contenteditable]")) return;
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    (event.key === "ArrowLeft" ? elements.previousButton : elements.nextButton).click();
+    return;
+  }
+  if (event.code !== "Space") return;
+  if (target instanceof Element && target.closest("button, a")) return;
   event.preventDefault();
   togglePlayback();
 });
