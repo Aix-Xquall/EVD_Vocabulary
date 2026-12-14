@@ -21,12 +21,9 @@ SPLIT_AFTER = {
     ("opening", 1): (1, 1), ("opening", 2): ((1, 1), (2, 2)),
     ("p1", 2): (1, 1),
     ("p2", 1): (1, 1), ("p2", 2): (1, 1), ("p2", 3): (2, 2),
-    ("p2", 5): (1, 1),
     ("p3", 1): (1, 1), ("p3", 2): (1, 1), ("p3", 3): (1, 1),
-    ("p3", 5): (1, 1),
     ("p4", 1): (2, 2), ("p4", 2): (2, 2), ("p4", 3): (1, 1),
     ("p5", 1): (2, 2),
-    ("closing", 1): (2, 2),
 }
 
 
@@ -126,15 +123,6 @@ def build_chapter(source_html: Path, terms_csv: Path, output_csv: Path, override
     if len({row["word"].strip().casefold() for row in terms}) != len(terms):
         raise ValueError("Duplicate curated words")
 
-    slides_csv = Path(__file__).resolve().parents[1] / "annotations" / "avionics_integration_slides.csv"
-    with slides_csv.open(encoding="utf-8-sig", newline="") as stream:
-        slide_rows = list(csv.DictReader(stream))
-    pages = [int(row["page"]) for row in slide_rows]
-    if list(dict.fromkeys(pages)) != [1, 2, 3, 4, 5] or pages != sorted(pages):
-        raise ValueError("Avionics slides must cover pages 1 through 5 in order")
-    if any(not row[field].strip() for row in slide_rows for field in ("attribution", "english", "chinese")):
-        raise ValueError("Incomplete avionics slide practice item")
-
     output_csv.parent.mkdir(parents=True, exist_ok=True)
     with output_csv.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=CHAPTER_COLUMNS, lineterminator="\n")
@@ -160,17 +148,7 @@ def build_chapter(source_html: Path, terms_csv: Path, output_csv: Path, override
                 "review_count": 0,
                 "learning_stage": "sentence",
             })
-        for index, row in enumerate(slide_rows, 1):
-            writer.writerow({
-                "id": f"AIT-P{index:03d}",
-                "word": row["english"].strip(),
-                "chinese_meaning": row["chinese"].strip(),
-                "category": f"簡報 · P{row['page']} · {row['attribution'].strip()}",
-                "difficulty": 3,
-                "review_count": 0,
-                "learning_stage": "sentence",
-            })
-    return len(terms), len(sentence_rows) + len(slide_rows)
+    return len(terms), len(sentence_rows)
 
 
 if __name__ == "__main__":

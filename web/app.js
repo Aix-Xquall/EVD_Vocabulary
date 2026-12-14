@@ -664,12 +664,11 @@ function renderWordList() {
   const isAvionicsLesson = currentChapter().source_file === AVIONICS_LESSON_SOURCE;
   let previousStage = "";
   currentWords().forEach((word, index) => {
-    const stage = word.category?.startsWith("簡報 · ") ? "slide" : word.learning_stage;
+    const stage = word.learning_stage;
     if (isAvionicsLesson && stage !== previousStage) {
       const heading = document.createElement("p");
       heading.className = "word-stage-label";
-      heading.textContent = stage === "slide" ? "簡報逐句 · P1 → P5"
-        : stage === "sentence" ? "會議口說 · Opening → Closing" : "單字／片語";
+      heading.textContent = stage === "sentence" ? "會議口說 · Opening → Closing" : "單字／片語";
       elements.wordList.appendChild(heading);
       previousStage = stage;
     }

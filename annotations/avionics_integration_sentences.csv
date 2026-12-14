@@ -9,3 +9,10 @@ p4,5,"What should we check first, and what should we measure before power-up?",�
 p5,1,"The PSUs are on the left bench, outside the copper-foil area. The EPS units and loads are on the right bench. The cable colors identify the power, Ethernet, other signal, and chassis-bonding connections.",PSU 在左側工作台，位於銅箔區外。EPS 和負載在右側工作台。線束顏色用來辨識電源、乙太網路、其他訊號與機殼搭接連接。
 p5,2,"The figure shows three power domains: an isolated load below 75 watts in the top row, a chassis-bonded load in the middle row, and an isolated load above 100 watts in the bottom row.",圖中呈現三個電源域：上排是低於 75 瓦的隔離型負載；中排是機殼搭接型負載；下排是高於 100 瓦的隔離型負載。
 p5,3,,
+p1,5,,
+p2,4,,
+p2,5,,
+p3,5,,
+p4,4,,
+p5,5,,
+closing,1,"Thanks for your advice. Before we finish, let me confirm two things.",謝謝您的建議。結束前，我想確認兩件事。
