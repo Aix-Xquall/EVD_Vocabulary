@@ -1,8 +1,9 @@
 import csv
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from tools.import_avionics_integration import BilingualTableParser, split_pair
+from tools.import_avionics_integration import BilingualTableParser, SECTIONS, build_chapter, split_pair
 from vocabulary_loader import load_vocabulary
 
 
@@ -11,6 +12,22 @@ CHAPTER_NAME = "航電整合測試.csv"
 
 
 class AvionicsIntegrationLessonTests(unittest.TestCase):
+    def test_numbered_meeting_rows_bypass_legacy_overrides_and_splits(self):
+        source = '<main data-avionics-format="numbered">' + "".join(
+            f'<section aria-labelledby="{section}"><table><tbody>'
+            '<tr><th>1</th><td lang="en">One sentence.</td><td>一句。</td></tr>'
+            '</tbody></table></section>'
+            for section in SECTIONS
+        ) + '</main>'
+        with TemporaryDirectory() as directory:
+            folder = Path(directory)
+            html = folder / "meeting.html"
+            html.write_text(source, encoding="utf-8")
+            self.assertEqual(
+                build_chapter(html, ROOT / "annotations" / "avionics_integration_terms.csv", folder / "out.csv"),
+                (48, 7),
+            )
+
     def test_source_parser_only_reads_selected_bilingual_body_rows(self):
         parser = BilingualTableParser()
         parser.feed(
@@ -50,8 +67,8 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
     def test_chapter_contains_words_then_all_meeting_sections(self):
         with (ROOT / "vocabulary" / CHAPTER_NAME).open(encoding="utf-8", newline="") as stream:
             rows = list(csv.DictReader(stream))
-        self.assertEqual(len(rows), 83)
-        self.assertEqual([row["learning_stage"] for row in rows], ["word"] * 48 + ["sentence"] * 35)
+        self.assertEqual(len(rows), 96)
+        self.assertEqual([row["learning_stage"] for row in rows], ["word"] * 48 + ["sentence"] * 48)
         sentence_sections = [row["category"].split(" · ")[1] for row in rows[48:]]
         self.assertEqual(list(dict.fromkeys(sentence_sections)), [
             "Opening", "P1", "P2", "P3", "P4", "P5", "Closing",
@@ -66,7 +83,7 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
         )
         self.assertIn(
             "沒有其他直流回流路徑",
-            next(row["chinese_meaning"] for row in rows if row["word"].startswith("This assumes that the EPS output")),
+            next(row["chinese_meaning"] for row in rows if row["word"].startswith("We also assume there's no other DC return path")),
         )
         self.assertTrue(all(row["chinese_meaning"] for row in rows))
         self.assertTrue(all(row["pronunciation"] for row in rows[:48]))
@@ -76,23 +93,23 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
         self.assertEqual(rows[36]["chinese_meaning"], "機殼搭接型負載")
         self.assertEqual(rows[37]["chinese_meaning"], "線束走線")
         self.assertTrue(any("Ethernet" in row["word"] for row in rows))
-        power_domains = rows[80]
+        power_domains = rows[90]
         self.assertTrue(power_domains["word"].startswith("The figure shows three power domains:"))
         self.assertIn("below 75 watts", power_domains["word"])
         self.assertIn("above 100 watts", power_domains["word"])
         self.assertIn("低於 75 瓦", power_domains["chinese_meaning"])
         self.assertIn("高於 100 瓦", power_domains["chinese_meaning"])
-        self.assertTrue(rows[81]["word"].startswith("Would you change the equipment positions"))
+        self.assertTrue(rows[91]["word"].startswith("The PSUs are on the left bench"))
         self.assertFalse(any("Is there enough space?" in row["word"] or "We need room to connect" in row["word"] for row in rows))
 
-        self.assertEqual(rows[-1]["word"], "Thanks for your advice. Before we finish, let me confirm two things.")
+        self.assertEqual(rows[-1]["word"], "Thanks for your advice.")
 
     def test_loader_preserves_every_lesson_item(self):
         entries = [
             entry for entry in load_vocabulary(ROOT / "vocabulary")
             if Path(entry["_source_file"]).name == CHAPTER_NAME
         ]
-        self.assertEqual(len(entries), 83)
+        self.assertEqual(len(entries), 96)
         self.assertEqual(entries[0]["learning_stage"], "word")
         self.assertEqual(entries[-1]["learning_stage"], "sentence")
 

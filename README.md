@@ -8,15 +8,15 @@ Put vocabulary CSV files in `vocabulary/`. GitHub Actions watches this folder, s
 
 `vocabulary/航電整合測試.csv` contains the complete bilingual meeting practice,
 from Opening through P1-P5 to Closing. Its 48 words and phrases come first; the
-35 selected meeting passages follow in source order. Longer passages are split into
-matching English and Chinese chunks. The web page offers Chinese-hint recall
+48 numbered meeting passages follow in source order. Each bilingual row in the
+current meeting HTML is one practice item. The web page offers Chinese-hint recall
 for both stages. This chapter is published in full rather than released daily.
 The older `flight control` and `navigation` terms remain as extension vocabulary
 to preserve existing practice history; they are not quoted from the revised script.
 
 The source discussion HTML is a local attachment and is not checked into this
 public repository. The checked-in CSV is the deployable lesson. To rebuild it
-after editing the source HTML or any `annotations/avionics_integration_*.csv` file, run:
+after editing the source HTML or `annotations/avionics_integration_terms.csv`, run:
 
 ```powershell
 python tools/import_avionics_integration.py "D:\\path\\to\\consultant-discussion-2026-12-17.html"

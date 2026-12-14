@@ -36,10 +36,13 @@ class BilingualTableParser(HTMLParser):
         self.cell = None
         self.cell_language = ""
         self.rows = []
+        self.numbered = False
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attributes = dict(attrs)
-        if tag == "section":
+        if tag == "main" and attributes.get("data-avionics-format") == "numbered":
+            self.numbered = True
+        elif tag == "section":
             section = attributes.get("aria-labelledby", "")
             self.section = section if section in SECTIONS else ""
         elif self.section and tag == "tbody":
@@ -92,10 +95,12 @@ def split_pair(section: str, row_number: int, english: str, chinese: str) -> lis
 def build_chapter(source_html: Path, terms_csv: Path, output_csv: Path, overrides_csv: Path | None = None) -> tuple[int, int]:
     parser = BilingualTableParser()
     parser.feed(source_html.read_text(encoding="utf-8-sig"))
-    if overrides_csv is None:
-        overrides_csv = Path(__file__).resolve().parents[1] / "annotations" / "avionics_integration_sentences.csv"
-    with overrides_csv.open(encoding="utf-8-sig", newline="") as stream:
-        override_rows = list(csv.DictReader(stream))
+    override_rows = []
+    if not parser.numbered:
+        if overrides_csv is None:
+            overrides_csv = Path(__file__).resolve().parents[1] / "annotations" / "avionics_integration_sentences.csv"
+        with overrides_csv.open(encoding="utf-8-sig", newline="") as stream:
+            override_rows = list(csv.DictReader(stream))
     overrides = {(row["section"].lower(), int(row["row_number"])): row for row in override_rows}
     if len(overrides) != len(override_rows):
         raise ValueError("Duplicate avionics sentence override")
@@ -103,6 +108,11 @@ def build_chapter(source_html: Path, terms_csv: Path, output_csv: Path, override
     sentence_rows = []
     for section, english, chinese in parser.rows:
         source_counts[section] += 1
+        if parser.numbered:
+            if not chinese:
+                raise ValueError(f"Missing Chinese in {section} row {source_counts[section]}")
+            sentence_rows.append((section, english, chinese))
+            continue
         override = overrides.get((section, source_counts[section]))
         if override:
             english, chinese = override["english"].strip(), override["chinese"].strip()

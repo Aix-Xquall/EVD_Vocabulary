@@ -52,33 +52,46 @@ AIT-S002,I'll walk you through our proposed STV1 avionics integration testbed se
 AIT-S003,We have two questions.,,我們有兩個問題。,,,,,句子 · Opening,3,0,,sentence
 AIT-S004,Can we use this setup for both subsystem tests and integration tests?,,這個配置能用於子系統測試和整合測試嗎？,,,,,句子 · Opening,3,0,,sentence
 AIT-S005,What should we check or measure before we power up?,,上電前應該檢查或量測什麼？,,,,,句子 · Opening,3,0,,sentence
-AIT-S006,"First, we'll test each avionics subsystem individually, then connect them and check if they can share data and work together as expected.",,我們會先單獨測試各航電子系統，再把它們接起來，確認它們能否交換資料並依預期一起運作。,,,,,句子 · P1,3,0,,sentence
-AIT-S007,In this phase we will focus on subsystem interface verification and integrated functional testing.,,這一階段的重點是子系統介面驗證與整合功能測試。,,,,,句子 · P1,3,0,,sentence
-AIT-S008,The flight-control and navigation functions needed for launch and flight simulation are outside the scope of this phase.,,本階段不驗證發射與飛行模擬所需的飛控與導航功能。,,,,,句子 · P1,3,0,,sentence
-AIT-S009,"The equipment chassis will share a common ground reference, while each power domain will have a separate power supply.",,各設備的機殼會共用接地參考，每個電源域則各有獨立的電源供應器。,,,,,句子 · P1,3,0,,sentence
-AIT-S010,Is this setup suitable for both subsystem tests and integration tests?,,這個配置適合子系統測試和整合測試嗎？,,,,,句子 · P1,3,0,,sentence
-AIT-S011,Copper foil and busbars form the equipotential reference plane (ERP).,,銅箔與銅排組成等電位參考地平面（ERP）。,,,,,句子 · P2,3,0,,sentence
-AIT-S012,We bond the equipment chassis to the busbars. The chassis then share a common ground reference.,,我們把設備機殼搭接到銅排。機殼因此共用接地參考。,,,,,句子 · P2,3,0,,sentence
-AIT-S013,"The mains protective earth, the antistatic floor lead, and the ERP trunk meet at the main earthing terminal (MET).",,市電保護接地、防靜電地板引線與 ERP 主幹線都匯入主接地端子排（MET）。,,,,,句子 · P2,3,0,,sentence
-AIT-S014,A and B mark the measurement points.,,圖中的 A 和 B 標示量測點。,,,,,句子 · P2,3,0,,sentence
-AIT-S015,"This table lists our planned checks. We'll check the copper-foil seam, the bonds between the chassis and the busbars, the three leads to the MET, and the insulation under the bench feet.",,左表列出我們預定的檢核項目。我們會檢查銅箔接縫、機殼與銅排之間的搭接、匯入 MET 的三條引線，以及桌腳下方的絕緣。,,,,,句子 · P2,3,0,,sentence
-AIT-S016,Are these measurement points and limits suitable?,,這些量測點與門檻合適嗎？,,,,,句子 · P2,3,0,,sentence
-AIT-S017,We use two equipment types.,,我們把設備分成兩類。,,,,,句子 · P3,3,0,,sentence
-AIT-S018,We check whether the chassis is directly connected to the printed circuit board(PCB) ground.,,分類時，我們看機殼是否與印刷電路板地，也就是 PCB 地，直接導通。,,,,,句子 · P3,3,0,,sentence
-AIT-S019,"On the left, chassis ground and PCB ground have no direct connection.",,左圖的機殼地和 PCB 地沒有直接導通。,,,,,句子 · P3,3,0,,sentence
-AIT-S020,"A gap in the copper separates them. In this example, a resistor, a capacitor, and a TVS are connected in parallel across the gap.",,銅箔的間距將兩個接地區分開。這個例子用電阻、電容和 TVS 並聯跨接在間距兩側。,,,,,句子 · P3,3,0,,sentence
-AIT-S021,"On the right, PCB ground connects directly to the chassis.",,右圖的 PCB 地和機殼直接導通。,,,,,句子 · P3,3,0,,sentence
-AIT-S022,"The mounting hardware makes this connection in the example. When we bond the chassis to the busbar, PCB ground also connects to the ERP.",,這個例子透過鎖固件形成連接。機殼搭接到銅排時，PCB 地也會連到 ERP。,,,,,句子 · P3,3,0,,sentence
-AIT-S023,Does this classification help us decide how to wire the equipment on the testbed?,,這樣分類有助於我們決定測試平台上的設備要怎麼接線嗎？,,,,,句子 · P3,3,0,,sentence
-AIT-S024,The top row shows Type 1. The bottom row shows Type 2.,,上排是第一類。下排是第二類。,,,,,句子 · P4,3,0,,sentence
-AIT-S025,Each row has its own power supply unit(PSU) and electrical power system(EPS). We bond the chassis of both types to the same ERP.,,每排有自己的電源供應器（PSU）和電力系統（EPS）。我們把兩類設備的機殼搭接到同一個 ERP。,,,,,句子 · P4,3,0,,sentence
-AIT-S026,The red arrow shows current going from the EPS to the load on V plus. The dark arrow shows current returning to the same output channel on V minus.,,紅色箭頭表示電流從 EPS 經 V+ 流向負載。深色箭頭表示電流經 V− 回到同一個輸出通道。,,,,,句子 · P4,3,0,,sentence
-AIT-S027,This assumes that the EPS output is isolated and that there is no other DC return path to that channel.,,這裡假設 EPS 輸出具備隔離，且沒有其他直流回流路徑通往該通道。,,,,,句子 · P4,3,0,,sentence
-AIT-S028,We place the PSUs outside the copper-foil area and keep their mains protective earth connections.,,我們把 PSU 放在銅箔區外，並保留其市電保護接地。,,,,,句子 · P4,3,0,,sentence
-AIT-S029,"This helps avoid an extra connection between the PSU chassis and the ERP, which could create an unintended return path.",,這樣可避免 PSU 機殼與 ERP 之間形成額外連接，進而產生非預期的回流路徑。,,,,,句子 · P4,3,0,,sentence
-AIT-S030,"What should we check first, and what should we measure before power-up?",,我們應先檢查什麼？上電前應量測什麼？,,,,,句子 · P4,3,0,,sentence
-AIT-S031,"The PSUs are on the left bench, outside the copper-foil area. The EPS units and loads are on the right bench.",,PSU 在左側工作台，位於銅箔區外。EPS 和負載在右側工作台。,,,,,句子 · P5,3,0,,sentence
-AIT-S032,"The cable colors identify the power, Ethernet, other signal, and chassis-bonding connections.",,線束顏色用來辨識電源、乙太網路、其他訊號與機殼搭接連接。,,,,,句子 · P5,3,0,,sentence
-AIT-S033,"The figure shows three power domains: an isolated load below 75 watts in the top row, a chassis-bonded load in the middle row, and an isolated load above 100 watts in the bottom row.",,圖中呈現三個電源域：上排是低於 75 瓦的隔離型負載；中排是機殼搭接型負載；下排是高於 100 瓦的隔離型負載。,,,,,句子 · P5,3,0,,sentence
-AIT-S034,"Would you change the equipment positions, cable routes, or measurement points?",,您會調整設備位置、線束走線或量測點嗎？,,,,,句子 · P5,3,0,,sentence
-AIT-S035,"Thanks for your advice. Before we finish, let me confirm two things.",,謝謝您的建議。結束前，我想確認兩件事。,,,,,句子 · Closing,3,0,,sentence
+AIT-S006,"First, we'll test each avionics subsystem on its own.",,首先，我們會單獨測試各航電子系統。,,,,,句子 · P1,3,0,,sentence
+AIT-S007,Then we'll connect them and check if they can share data and work together as expected.,,接著把它們接起來，確認能否交換資料並如預期共同運作。,,,,,句子 · P1,3,0,,sentence
+AIT-S008,This phase focuses on subsystem interface verification and integrated functional testing.,,本階段著重子系統介面驗證與整合功能測試。,,,,,句子 · P1,3,0,,sentence
+AIT-S009,We won't validate the flight-control and navigation functions needed for launch and flight simulation in this phase.,,本階段不驗證發射與飛行模擬所需的飛控與導航功能。,,,,,句子 · P1,3,0,,sentence
+AIT-S010,The equipment chassis will share a common ground reference.,,各設備的機殼會共用接地參考。,,,,,句子 · P1,3,0,,sentence
+AIT-S011,Each power domain will have its own power supply.,,每個電源域都有自己的電源供應器。,,,,,句子 · P1,3,0,,sentence
+AIT-S012,Is this setup suitable for both subsystem tests and integration tests?,,這個配置適合子系統測試和整合測試嗎？,,,,,句子 · P1,3,0,,sentence
+AIT-S013,Copper foil and busbars form the equipotential reference plane (ERP).,,銅箔與銅排組成等電位參考地平面（ERP）。,,,,,句子 · P2,3,0,,sentence
+AIT-S014,We bond the equipment chassis to the busbars.,,我們把設備機殼搭接到銅排。,,,,,句子 · P2,3,0,,sentence
+AIT-S015,The chassis then share a common ground reference.,,機殼因此共用接地參考。,,,,,句子 · P2,3,0,,sentence
+AIT-S016,"The mains protective earth, the antistatic floor lead, and the ERP trunk meet at the main earthing terminal (MET).",,市電保護接地、防靜電地板引線與 ERP 主幹線都匯入主接地端子排（MET）。,,,,,句子 · P2,3,0,,sentence
+AIT-S017,A and B mark the measurement points.,,圖中的 A 和 B 標示量測點。,,,,,句子 · P2,3,0,,sentence
+AIT-S018,We'll check the copper-foil seam and the chassis-to-busbar bonds.,,我們會檢查銅箔接縫，以及機殼與銅排的搭接。,,,,,句子 · P2,3,0,,sentence
+AIT-S019,We'll also check the three leads to the MET and the insulation under the bench feet.,,我們也會檢查匯入 MET 的三條引線及桌腳下方的絕緣。,,,,,句子 · P2,3,0,,sentence
+AIT-S020,Are these measurement points and limits suitable?,,這些量測點與門檻合適嗎？,,,,,句子 · P2,3,0,,sentence
+AIT-S021,We divide the equipment into two types.,,我們把設備分成兩類。,,,,,句子 · P3,3,0,,sentence
+AIT-S022,We check whether the printed circuit board (PCB) ground is directly bonded to the chassis.,,我們確認印刷電路板地（PCB 地）是否直接搭接到機殼。,,,,,句子 · P3,3,0,,sentence
+AIT-S023,"On the left, chassis ground and PCB ground have no direct connection.",,左圖的機殼地與 PCB 地沒有直接導通。,,,,,句子 · P3,3,0,,sentence
+AIT-S024,A gap in the copper separates the two ground areas.,,銅箔上的間隙將兩個接地區隔開。,,,,,句子 · P3,3,0,,sentence
+AIT-S025,"In this example, a resistor, a capacitor, and a TVS are connected in parallel across the gap.",,這個例子用電阻、電容和 TVS 並聯跨接在間隙兩側。,,,,,句子 · P3,3,0,,sentence
+AIT-S026,"On the right, PCB ground connects directly to the chassis.",,右圖的 PCB 地與機殼直接導通。,,,,,句子 · P3,3,0,,sentence
+AIT-S027,The screw and standoff make this connection.,,螺絲與支撐柱形成這個連接。,,,,,句子 · P3,3,0,,sentence
+AIT-S028,"When we bond the chassis to the busbar, PCB ground also connects to the ERP.",,機殼搭接到銅排時，PCB 地也會連到 ERP。,,,,,句子 · P3,3,0,,sentence
+AIT-S029,Does this classification help us decide how to wire the equipment on the testbed?,,這樣分類有助於我們決定測試平台上的設備要怎麼接線嗎？,,,,,句子 · P3,3,0,,sentence
+AIT-S030,The top row shows Type 1.,,上排是第一類。,,,,,句子 · P4,3,0,,sentence
+AIT-S031,The bottom row shows Type 2.,,下排是第二類。,,,,,句子 · P4,3,0,,sentence
+AIT-S032,Each row has its own power supply unit (PSU) and electrical power system (EPS).,,每排都有自己的電源供應器（PSU）與電力系統（EPS）。,,,,,句子 · P4,3,0,,sentence
+AIT-S033,We bond the chassis of both types to the same ERP.,,我們把兩類設備的機殼搭接到同一個 ERP。,,,,,句子 · P4,3,0,,sentence
+AIT-S034,The red arrow shows current flowing from the EPS to the load on V plus.,,紅色箭頭表示電流從 EPS 經 V+ 流向負載。,,,,,句子 · P4,3,0,,sentence
+AIT-S035,The dark arrow shows current returning to the same EPS output channel on V minus.,,深色箭頭表示電流經 V− 回到同一個 EPS 輸出通道。,,,,,句子 · P4,3,0,,sentence
+AIT-S036,We assume the EPS output is isolated.,,我們假設 EPS 輸出具備隔離。,,,,,句子 · P4,3,0,,sentence
+AIT-S037,We also assume there's no other DC return path to that channel.,,我們也假設沒有其他直流回流路徑通往該通道。,,,,,句子 · P4,3,0,,sentence
+AIT-S038,We keep the PSUs outside the copper-foil area and retain their mains protective earth connections.,,我們把 PSU 放在銅箔區外，並保留其市電保護接地。,,,,,句子 · P4,3,0,,sentence
+AIT-S039,This helps avoid an extra connection between the PSU chassis and the ERP.,,這樣有助於避免 PSU 機殼與 ERP 之間形成額外連接。,,,,,句子 · P4,3,0,,sentence
+AIT-S040,That extra connection could create an unintended return path.,,那個額外連接可能造成非預期的回流路徑。,,,,,句子 · P4,3,0,,sentence
+AIT-S041,What should we check first?,,我們應先檢查什麼？,,,,,句子 · P4,3,0,,sentence
+AIT-S042,What should we measure before power-up?,,上電前應量測什麼？,,,,,句子 · P4,3,0,,sentence
+AIT-S043,"The figure shows three power domains: an isolated load below 75 watts at the top, a chassis-bonded load in the middle, and an isolated load above 100 watts at the bottom.",,圖中呈現三個電源域：上排是低於 75 瓦的隔離型負載；中排是機殼搭接型負載；下排是高於 100 瓦的隔離型負載。,,,,,句子 · P5,3,0,,sentence
+AIT-S044,"The PSUs are on the left bench, outside the copper-foil area.",,PSU 在左側工作台，位於銅箔區外。,,,,,句子 · P5,3,0,,sentence
+AIT-S045,The EPS units and loads are on the right bench.,,EPS 和負載位於右側工作台。,,,,,句子 · P5,3,0,,sentence
+AIT-S046,"The cable colors identify power, Ethernet, other signals, and chassis bonds.",,線束顏色用來辨識電源、乙太網路、其他訊號與機殼搭接。,,,,,句子 · P5,3,0,,sentence
+AIT-S047,"Would you change the equipment positions, cable routes, or measurement points?",,您會調整設備位置、線束走線或量測點嗎？,,,,,句子 · P5,3,0,,sentence
+AIT-S048,Thanks for your advice.,,謝謝您的建議。,,,,,句子 · Closing,3,0,,sentence
