@@ -26458,7 +26458,15 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1055. Copper foil and busbars form the equipotential reference plane (ERP).
+## 1055. The figure on the right shows the testbed's common grounding reference.
+
+**Chinese meaning:** 右圖顯示測試平台的共用接地參考。
+
+**Category:** 句子 · P2
+
+**Difficulty:** 3
+
+## 1056. Copper foil and busbars form the equipotential reference plane (ERP).
 
 **Chinese meaning:** 銅箔與銅排組成等電位參考地平面（ERP）。
 
@@ -26466,7 +26474,7 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1056. We bond the equipment chassis to the busbars.
+## 1057. We bond the equipment chassis to the busbars.
 
 **Chinese meaning:** 我們把設備機殼搭接到銅排。
 
@@ -26474,7 +26482,7 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1057. The chassis then share a common ground reference.
+## 1058. The chassis then share a common ground reference.
 
 **Chinese meaning:** 機殼因此共用接地參考。
 
@@ -26482,7 +26490,7 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1058. The mains protective earth, the antistatic floor lead, and the ERP trunk meet at the main earthing terminal (MET).
+## 1059. The mains protective earth, the antistatic floor lead, and the ERP trunk meet at the main earthing terminal (MET).
 
 **Chinese meaning:** 市電保護接地、防靜電地板引線與 ERP 主幹線都匯入主接地端子排（MET）。
 
@@ -26490,7 +26498,7 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1059. A and B mark the measurement points.
+## 1060. A and B mark the measurement points.
 
 **Chinese meaning:** 圖中的 A 和 B 標示量測點。
 
@@ -26498,15 +26506,15 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1060. We'll check the copper-foil seam and the chassis-to-busbar bonds.
+## 1061. As shown in the table on the left, we'll check the copper-foil seam and the chassis-to-busbar bonds.
 
-**Chinese meaning:** 我們會檢查銅箔接縫，以及機殼與銅排的搭接。
+**Chinese meaning:** 如左表所示，我們會檢查銅箔接縫，以及機殼與銅排的搭接。
 
 **Category:** 句子 · P2
 
 **Difficulty:** 3
 
-## 1061. We'll also check the three leads to the MET and the insulation under the bench feet.
+## 1062. We'll also check the three leads to the MET and the insulation under the bench feet.
 
 **Chinese meaning:** 我們也會檢查匯入 MET 的三條引線及桌腳下方的絕緣。
 
@@ -26514,7 +26522,7 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1062. Are these measurement points and limits suitable?
+## 1063. Are these measurement points and limits suitable?
 
 **Chinese meaning:** 這些量測點與門檻合適嗎？
 
@@ -26522,17 +26530,9 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1063. We divide the equipment into two types.
+## 1064. We classify the equipment into two types based on whether the PCB ground is directly bonded to the chassis.
 
-**Chinese meaning:** 我們把設備分成兩類。
-
-**Category:** 句子 · P3
-
-**Difficulty:** 3
-
-## 1064. We check whether the printed circuit board (PCB) ground is directly bonded to the chassis.
-
-**Chinese meaning:** 我們確認印刷電路板地（PCB 地）是否直接搭接到機殼。
+**Chinese meaning:** 我們依據印刷電路板地（PCB 地）是否直接搭接到機殼，將設備分為兩類。
 
 **Category:** 句子 · P3
 
