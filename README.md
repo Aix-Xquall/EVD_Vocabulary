@@ -8,7 +8,7 @@ Put vocabulary CSV files in `vocabulary/`. GitHub Actions watches this folder, s
 
 `vocabulary/航電整合測試.csv` contains the complete bilingual meeting practice,
 from Opening through P1-P5 to Closing. Its 48 words and phrases come first; the
-48 numbered meeting passages follow in source order. Each bilingual row in the
+46 meeting passages follow in source order. Each bilingual row in the
 current meeting HTML is one practice item. The web page offers Chinese-hint recall
 for both stages. This chapter is published in full rather than released daily.
 The older `flight control` and `navigation` terms remain as extension vocabulary

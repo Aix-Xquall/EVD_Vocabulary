@@ -79,19 +79,17 @@ AIT-S029,Does this classification help us decide how to wire the equipment on th
 AIT-S030,The top row shows Type 1.,,上排是第一類。,,,,,句子 · P4,3,0,,sentence
 AIT-S031,The bottom row shows Type 2.,,下排是第二類。,,,,,句子 · P4,3,0,,sentence
 AIT-S032,Each row has its own power supply unit (PSU) and electrical power system (EPS).,,每排都有自己的電源供應器（PSU）與電力系統（EPS）。,,,,,句子 · P4,3,0,,sentence
-AIT-S033,We bond the chassis of both types to the same ERP.,,我們把兩類設備的機殼搭接到同一個 ERP。,,,,,句子 · P4,3,0,,sentence
-AIT-S034,The red arrow shows current flowing from the EPS to the load on V plus.,,紅色箭頭表示電流從 EPS 經 V+ 流向負載。,,,,,句子 · P4,3,0,,sentence
-AIT-S035,The dark arrow shows current returning to the same EPS output channel on V minus.,,深色箭頭表示電流經 V− 回到同一個 EPS 輸出通道。,,,,,句子 · P4,3,0,,sentence
-AIT-S036,We assume the EPS output is isolated.,,我們假設 EPS 輸出具備隔離。,,,,,句子 · P4,3,0,,sentence
-AIT-S037,We also assume there's no other DC return path to that channel.,,我們也假設沒有其他直流回流路徑通往該通道。,,,,,句子 · P4,3,0,,sentence
-AIT-S038,We keep the PSUs outside the copper-foil area and retain their mains protective earth connections.,,我們把 PSU 放在銅箔區外，並保留其市電保護接地。,,,,,句子 · P4,3,0,,sentence
-AIT-S039,This helps avoid an extra connection between the PSU chassis and the ERP.,,這樣有助於避免 PSU 機殼與 ERP 之間形成額外連接。,,,,,句子 · P4,3,0,,sentence
-AIT-S040,That extra connection could create an unintended return path.,,那個額外連接可能造成非預期的回流路徑。,,,,,句子 · P4,3,0,,sentence
-AIT-S041,What should we check first?,,我們應先檢查什麼？,,,,,句子 · P4,3,0,,sentence
-AIT-S042,What should we measure before power-up?,,上電前應量測什麼？,,,,,句子 · P4,3,0,,sentence
-AIT-S043,"The figure shows three power domains: an isolated load below 75 watts at the top, a chassis-bonded load in the middle, and an isolated load above 100 watts at the bottom.",,圖中呈現三個電源域：上排是低於 75 瓦的隔離型負載；中排是機殼搭接型負載；下排是高於 100 瓦的隔離型負載。,,,,,句子 · P5,3,0,,sentence
-AIT-S044,"The PSUs are on the left bench, outside the copper-foil area.",,PSU 在左側工作台，位於銅箔區外。,,,,,句子 · P5,3,0,,sentence
-AIT-S045,The EPS units and loads are on the right bench.,,EPS 和負載位於右側工作台。,,,,,句子 · P5,3,0,,sentence
-AIT-S046,"The cable colors identify power, Ethernet, other signals, and chassis bonds.",,線束顏色用來辨識電源、乙太網路、其他訊號與機殼搭接。,,,,,句子 · P5,3,0,,sentence
-AIT-S047,"Would you change the equipment positions, cable routes, or measurement points?",,您會調整設備位置、線束走線或量測點嗎？,,,,,句子 · P5,3,0,,sentence
-AIT-S048,Thanks for your advice.,,謝謝您的建議。,,,,,句子 · Closing,3,0,,sentence
+AIT-S033,The EPS output is isolated.,,EPS 的輸出具備隔離。,,,,,句子 · P4,3,0,,sentence
+AIT-S034,We bond the chassis of both types to the same ERP.,,我們把兩類設備的機殼搭接到同一個 ERP。,,,,,句子 · P4,3,0,,sentence
+AIT-S035,The red arrow shows current flowing from the EPS to the load on V plus.,,紅色箭頭表示電流從 EPS 經 V+ 流向負載。,,,,,句子 · P4,3,0,,sentence
+AIT-S036,The dark arrow shows current returning to the same EPS output channel on V minus.,,深色箭頭表示電流經 V− 回到同一個 EPS 輸出通道。,,,,,句子 · P4,3,0,,sentence
+AIT-S037,We keep the PSUs outside the copper-foil area and retain their mains protective earth connections.,,我們把 PSU 放在銅箔區外，並保留其市電保護接地。,,,,,句子 · P4,3,0,,sentence
+AIT-S038,This helps avoid an extra connection between the PSU chassis and the ERP that could create an unintended return path.,,這樣有助於避免 PSU 機殼與 ERP 之間形成可能造成非預期回流路徑的額外連接。,,,,,句子 · P4,3,0,,sentence
+AIT-S039,What should we check first?,,我們應先檢查什麼？,,,,,句子 · P4,3,0,,sentence
+AIT-S040,What should we measure before power-up?,,上電前應量測什麼？,,,,,句子 · P4,3,0,,sentence
+AIT-S041,"The figure shows three power domains: an isolated load below 75 watts at the top, a chassis-bonded load in the middle, and an isolated load above 100 watts at the bottom.",,圖中呈現三個電源域：上排是低於 75 瓦的隔離型負載；中排是機殼搭接型負載；下排是高於 100 瓦的隔離型負載。,,,,,句子 · P5,3,0,,sentence
+AIT-S042,"The PSUs are on the left bench, outside the copper-foil area.",,PSU 在左側工作台，位於銅箔區外。,,,,,句子 · P5,3,0,,sentence
+AIT-S043,The EPS units and loads are on the right bench.,,EPS 和負載位於右側工作台。,,,,,句子 · P5,3,0,,sentence
+AIT-S044,"The cable colors identify power, Ethernet, other signals, and chassis bonds.",,線束顏色用來辨識電源、乙太網路、其他訊號與機殼搭接。,,,,,句子 · P5,3,0,,sentence
+AIT-S045,"Should we change any equipment positions, cable routes, or measurement points?",,我們是否應該調整任何設備位置、線束走線或量測點？,,,,,句子 · P5,3,0,,sentence
+AIT-S046,Thanks for your advice.,,謝謝您的建議。,,,,,句子 · Closing,3,0,,sentence
