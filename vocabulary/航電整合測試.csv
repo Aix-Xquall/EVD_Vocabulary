@@ -57,16 +57,16 @@ AIT-S007,The equipment chassis will share a common ground reference.,,各設備�
 AIT-S008,Each power domain will have its own power supply.,,每個電源域都有自己的電源供應器。,,,,,句子 · P1,3,0,,sentence
 AIT-S009,Is this setup suitable for both subsystem tests and integration tests?,,這個配置適合子系統測試和整合測試嗎？,,,,,句子 · P1,3,0,,sentence
 AIT-S010,What should we check or measure before we power up?,,上電前應該檢查或量測什麼？,,,,,句子 · P1,3,0,,sentence
-AIT-S011,Copper foil and busbars form the equipotential reference plane (ERP).,,銅箔與銅排組成等電位參考地平面（ERP）。,,,,,句子 · P2,3,0,,sentence
-AIT-S012,We bond the equipment chassis to the busbars.,,我們把設備機殼搭接到銅排。,,,,,句子 · P2,3,0,,sentence
-AIT-S013,The chassis then share a common ground reference.,,機殼因此共用接地參考。,,,,,句子 · P2,3,0,,sentence
-AIT-S014,"The mains protective earth, the antistatic floor lead, and the ERP trunk meet at the main earthing terminal (MET).",,市電保護接地、防靜電地板引線與 ERP 主幹線都匯入主接地端子排（MET）。,,,,,句子 · P2,3,0,,sentence
-AIT-S015,A and B mark the measurement points.,,圖中的 A 和 B 標示量測點。,,,,,句子 · P2,3,0,,sentence
-AIT-S016,We'll check the copper-foil seam and the chassis-to-busbar bonds.,,我們會檢查銅箔接縫，以及機殼與銅排的搭接。,,,,,句子 · P2,3,0,,sentence
-AIT-S017,We'll also check the three leads to the MET and the insulation under the bench feet.,,我們也會檢查匯入 MET 的三條引線及桌腳下方的絕緣。,,,,,句子 · P2,3,0,,sentence
-AIT-S018,Are these measurement points and limits suitable?,,這些量測點與門檻合適嗎？,,,,,句子 · P2,3,0,,sentence
-AIT-S019,We divide the equipment into two types.,,我們把設備分成兩類。,,,,,句子 · P3,3,0,,sentence
-AIT-S020,We check whether the printed circuit board (PCB) ground is directly bonded to the chassis.,,我們確認印刷電路板地（PCB 地）是否直接搭接到機殼。,,,,,句子 · P3,3,0,,sentence
+AIT-S011,The figure on the right shows the testbed's common grounding reference.,,右圖顯示測試平台的共用接地參考。,,,,,句子 · P2,3,0,,sentence
+AIT-S012,Copper foil and busbars form the equipotential reference plane (ERP).,,銅箔與銅排組成等電位參考地平面（ERP）。,,,,,句子 · P2,3,0,,sentence
+AIT-S013,We bond the equipment chassis to the busbars.,,我們把設備機殼搭接到銅排。,,,,,句子 · P2,3,0,,sentence
+AIT-S014,The chassis then share a common ground reference.,,機殼因此共用接地參考。,,,,,句子 · P2,3,0,,sentence
+AIT-S015,"The mains protective earth, the antistatic floor lead, and the ERP trunk meet at the main earthing terminal (MET).",,市電保護接地、防靜電地板引線與 ERP 主幹線都匯入主接地端子排（MET）。,,,,,句子 · P2,3,0,,sentence
+AIT-S016,A and B mark the measurement points.,,圖中的 A 和 B 標示量測點。,,,,,句子 · P2,3,0,,sentence
+AIT-S017,"As shown in the table on the left, we'll check the copper-foil seam and the chassis-to-busbar bonds.",,如左表所示，我們會檢查銅箔接縫，以及機殼與銅排的搭接。,,,,,句子 · P2,3,0,,sentence
+AIT-S018,We'll also check the three leads to the MET and the insulation under the bench feet.,,我們也會檢查匯入 MET 的三條引線及桌腳下方的絕緣。,,,,,句子 · P2,3,0,,sentence
+AIT-S019,Are these measurement points and limits suitable?,,這些量測點與門檻合適嗎？,,,,,句子 · P2,3,0,,sentence
+AIT-S020,We classify the equipment into two types based on whether the PCB ground is directly bonded to the chassis.,,我們依據印刷電路板地（PCB 地）是否直接搭接到機殼，將設備分為兩類。,,,,,句子 · P3,3,0,,sentence
 AIT-S021,"On the left, chassis ground and PCB ground have no direct connection.",,左圖的機殼地與 PCB 地沒有直接導通。,,,,,句子 · P3,3,0,,sentence
 AIT-S022,A gap in the copper separates the two ground areas.,,銅箔上的間隙將兩個接地區隔開。,,,,,句子 · P3,3,0,,sentence
 AIT-S023,"In this example, a resistor, a capacitor, and a TVS are connected in parallel across the gap.",,這個例子用電阻、電容和 TVS 並聯跨接在間隙兩側。,,,,,句子 · P3,3,0,,sentence

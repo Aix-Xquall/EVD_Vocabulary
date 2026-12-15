@@ -96,6 +96,10 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
             next(row["category"] for row in rows if row["word"] == "navigation"),
             "單字 · 延伸",
         )
+        self.assertEqual(rows[58]["word"], "The figure on the right shows the testbed's common grounding reference.")
+        self.assertTrue(rows[64]["word"].startswith("As shown in the table on the left, we'll check"))
+        self.assertEqual(rows[67]["word"], "We classify the equipment into two types based on whether the PCB ground is directly bonded to the chassis.")
+        self.assertTrue(rows[68]["word"].startswith("On the left, chassis ground"))
         self.assertTrue(rows[77]["word"].startswith("Each row has its own power supply unit"))
         self.assertEqual(rows[78]["word"], "The EPS output is isolated.")
         self.assertFalse(any("no other DC return path" in row["word"] for row in rows))
