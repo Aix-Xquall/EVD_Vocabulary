@@ -67,8 +67,23 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
     def test_chapter_contains_words_then_all_meeting_sections(self):
         with (ROOT / "vocabulary" / CHAPTER_NAME).open(encoding="utf-8", newline="") as stream:
             rows = list(csv.DictReader(stream))
-        self.assertEqual(len(rows), 94)
-        self.assertEqual([row["learning_stage"] for row in rows], ["word"] * 48 + ["sentence"] * 46)
+        self.assertEqual(len(rows), 92)
+        self.assertEqual([row["learning_stage"] for row in rows], ["word"] * 48 + ["sentence"] * 44)
+        self.assertEqual(
+            [row["category"] for row in rows[48:58]],
+            ["句子 · Opening"] * 2 + ["句子 · P1"] * 8,
+        )
+        self.assertEqual(
+            [row["word"] for row in rows[56:58]],
+            [
+                "Is this setup suitable for both subsystem tests and integration tests?",
+                "What should we check or measure before we power up?",
+            ],
+        )
+        self.assertFalse(any(row["word"] in {
+            "We have two questions.",
+            "Can we use this setup for both subsystem tests and integration tests?",
+        } for row in rows))
         sentence_sections = [row["category"].split(" · ")[1] for row in rows[48:]]
         self.assertEqual(list(dict.fromkeys(sentence_sections)), [
             "Opening", "P1", "P2", "P3", "P4", "P5", "Closing",
@@ -81,10 +96,10 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
             next(row["category"] for row in rows if row["word"] == "navigation"),
             "單字 · 延伸",
         )
-        self.assertTrue(rows[79]["word"].startswith("Each row has its own power supply unit"))
-        self.assertEqual(rows[80]["word"], "The EPS output is isolated.")
+        self.assertTrue(rows[77]["word"].startswith("Each row has its own power supply unit"))
+        self.assertEqual(rows[78]["word"], "The EPS output is isolated.")
         self.assertFalse(any("no other DC return path" in row["word"] for row in rows))
-        self.assertEqual(rows[85]["word"], "This helps avoid an extra connection between the PSU chassis and the ERP that could create an unintended return path.")
+        self.assertEqual(rows[83]["word"], "This helps avoid an extra connection between the PSU chassis and the ERP that could create an unintended return path.")
         self.assertTrue(all(row["chinese_meaning"] for row in rows))
         self.assertTrue(all(row["pronunciation"] for row in rows[:48]))
         self.assertTrue(all(not row["pronunciation"] for row in rows[48:]))
@@ -93,13 +108,13 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
         self.assertEqual(rows[36]["chinese_meaning"], "機殼搭接型負載")
         self.assertEqual(rows[37]["chinese_meaning"], "線束走線")
         self.assertTrue(any("Ethernet" in row["word"] for row in rows))
-        power_domains = rows[88]
+        power_domains = rows[86]
         self.assertTrue(power_domains["word"].startswith("The figure shows three power domains:"))
         self.assertIn("below 75 watts", power_domains["word"])
         self.assertIn("above 100 watts", power_domains["word"])
         self.assertIn("低於 75 瓦", power_domains["chinese_meaning"])
         self.assertIn("高於 100 瓦", power_domains["chinese_meaning"])
-        self.assertTrue(rows[89]["word"].startswith("The PSUs are on the left bench"))
+        self.assertTrue(rows[87]["word"].startswith("The PSUs are on the left bench"))
         self.assertFalse(any("Is there enough space?" in row["word"] or "We need room to connect" in row["word"] for row in rows))
 
         self.assertEqual(rows[-2]["word"], "Should we change any equipment positions, cable routes, or measurement points?")
@@ -110,7 +125,7 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
             entry for entry in load_vocabulary(ROOT / "vocabulary")
             if Path(entry["_source_file"]).name == CHAPTER_NAME
         ]
-        self.assertEqual(len(entries), 94)
+        self.assertEqual(len(entries), 92)
         self.assertEqual(entries[0]["learning_stage"], "word")
         self.assertEqual(entries[-1]["learning_stage"], "sentence")
 
