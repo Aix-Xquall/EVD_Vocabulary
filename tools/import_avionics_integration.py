@@ -106,11 +106,17 @@ def build_chapter(source_html: Path, terms_csv: Path, output_csv: Path, override
         raise ValueError("Duplicate avionics sentence override")
     source_counts = {section: 0 for section in SECTIONS}
     sentence_rows = []
+    seen_numbered_pairs = set()
     for section, english, chinese in parser.rows:
         source_counts[section] += 1
         if parser.numbered:
             if not chinese:
                 raise ValueError(f"Missing Chinese in {section} row {source_counts[section]}")
+            # A repeated cue can stay in the meeting script without becoming a duplicate exercise.
+            pair = (english, chinese)
+            if pair in seen_numbered_pairs:
+                continue
+            seen_numbered_pairs.add(pair)
             sentence_rows.append((section, english, chinese))
             continue
         override = overrides.get((section, source_counts[section]))
