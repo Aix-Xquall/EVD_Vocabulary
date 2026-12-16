@@ -7,8 +7,8 @@ Put vocabulary CSV files in `vocabulary/`. GitHub Actions watches this folder, s
 ### Avionics integration test lesson
 
 `vocabulary/航電整合測試.csv` contains the complete bilingual meeting practice,
-from Opening through P1-P5 to Closing. Its 51 words and phrases come first; the
-52 distinct bilingual passages follow in source order. Repeated rows appear
+from Opening through P1-P5 to Closing. Its 52 words and phrases come first; the
+53 distinct bilingual passages follow in source order. Repeated rows appear
 once in the practice chapter. The web page offers Chinese-hint recall
 for both stages. This chapter is published in full rather than released daily.
 The older `flight control` and `navigation` terms remain as extension vocabulary

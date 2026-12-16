@@ -26,7 +26,7 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
             html.write_text(source, encoding="utf-8")
             self.assertEqual(
                 build_chapter(html, ROOT / "annotations" / "avionics_integration_terms.csv", folder / "out.csv"),
-                (51, 7),
+                (52, 7),
             )
 
     def test_source_parser_only_reads_selected_bilingual_body_rows(self):
@@ -68,15 +68,18 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
     def test_chapter_contains_words_then_all_meeting_sections(self):
         with (ROOT / "vocabulary" / CHAPTER_NAME).open(encoding="utf-8", newline="") as stream:
             rows = list(csv.DictReader(stream))
-        self.assertEqual(len(rows), 103)
-        self.assertEqual([row["learning_stage"] for row in rows], ["word"] * 51 + ["sentence"] * 52)
+        self.assertEqual(len(rows), 105)
+        self.assertEqual([row["learning_stage"] for row in rows], ["word"] * 52 + ["sentence"] * 53)
         self.assertEqual(
-            [row["category"] for row in rows[51:61]],
-            ["句子 · Opening"] * 2 + ["句子 · P1"] * 8,
+            [row["category"] for row in rows[52:63]],
+            ["句子 · Opening"] * 2 + ["句子 · P1"] * 9,
         )
         self.assertEqual(
-            [row["word"] for row in rows[59:61]],
+            [row["word"] for row in rows[58:63]],
             [
+                "In our proposed setup, the equipment chassis will share a common ground reference.",
+                "Each power domain will have its own power supply.",
+                "I'll move on to the next slide, and we can discuss the questions at the end.",
                 "Is this setup suitable for both subsystem tests and integration tests?",
                 "What should we check or measure before we power up?",
             ],
@@ -85,7 +88,7 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
             "We have two questions.",
             "Can we use this setup for both subsystem tests and integration tests?",
         } for row in rows))
-        sentence_sections = [row["category"].split(" · ")[1] for row in rows[51:]]
+        sentence_sections = [row["category"].split(" · ")[1] for row in rows[52:]]
         self.assertEqual(list(dict.fromkeys(sentence_sections)), [
             "Opening", "P1", "P2", "P3", "P4", "P5", "Closing",
         ])
@@ -100,18 +103,19 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
         words = [row["word"] for row in rows]
         self.assertEqual(words.count("What should we check or measure before we power up?"), 1)
         self.assertEqual(words[48:51], ["wear antistatic clothing", "antistatic shoes", "grounding wrist strap"])
-        self.assertEqual(words[61], "The figure on the right shows the testbed's common grounding reference.")
-        self.assertTrue(words[67].startswith("As shown in the table on the left, we'll check"))
-        self.assertTrue(words[70].startswith("Before we set up the equipment on the testbed"))
-        self.assertEqual(words[71], "We check whether the PCB ground is directly bonded to the chassis.")
-        self.assertTrue(words[72].startswith("On the left is Type 1"))
+        self.assertEqual((words[51], rows[51]["chinese_meaning"]), ("figure", "圖；圖示"))
+        self.assertEqual(words[63], "The figure on the right shows the testbed's common grounding reference.")
+        self.assertTrue(words[69].startswith("As shown in the table on the left, we'll check"))
+        self.assertTrue(words[72].startswith("Before we set up the equipment on the testbed"))
+        self.assertEqual(words[73], "We check whether the PCB ground is directly bonded to the chassis.")
+        self.assertTrue(words[74].startswith("On the left is Type 1"))
         eps = words.index("The EPS output is isolated.")
         self.assertTrue(words[eps - 1].startswith("Each row has its own power supply unit"))
         self.assertFalse(any("no other DC return path" in row["word"] for row in rows))
         self.assertIn("This helps avoid an extra connection between the PSU chassis and the ERP that could create an unintended return path.", words)
         self.assertTrue(all(row["chinese_meaning"] for row in rows))
-        self.assertTrue(all(row["pronunciation"] for row in rows[:51]))
-        self.assertTrue(all(not row["pronunciation"] for row in rows[51:]))
+        self.assertTrue(all(row["pronunciation"] for row in rows[:52]))
+        self.assertTrue(all(not row["pronunciation"] for row in rows[52:]))
         self.assertFalse(any("Hi [Name]" in row["word"] for row in rows))
         self.assertEqual(rows[28]["word"], "Transient Voltage Suppressor (TVS)")
         self.assertEqual(rows[36]["chinese_meaning"], "機殼搭接型負載")
@@ -136,7 +140,7 @@ class AvionicsIntegrationLessonTests(unittest.TestCase):
             entry for entry in load_vocabulary(ROOT / "vocabulary")
             if Path(entry["_source_file"]).name == CHAPTER_NAME
         ]
-        self.assertEqual(len(entries), 103)
+        self.assertEqual(len(entries), 105)
         self.assertEqual(entries[0]["learning_stage"], "word")
         self.assertEqual(entries[-1]["learning_stage"], "sentence")
 
