@@ -468,18 +468,20 @@ h2 {
 .word-item {
   position: relative;
   width: 100%;
-  padding: 10px 10px 10px 27px;
+  padding: 10px 10px 10px 35px;
   text-align: left;
 }
 
 .word-item.active::before {
-  content: "➜";
+  content: "";
   position: absolute;
-  left: 8px;
-  top: 10px;
-  color: var(--green);
-  font-size: 0.8rem;
-  line-height: 1.5;
+  left: 7px;
+  top: 11px;
+  width: 22px;
+  height: 16px;
+  background-color: var(--green);
+  clip-path: polygon(0 25%, 55% 25%, 55% 0, 100% 50%, 55% 100%, 55% 75%, 0 75%);
+  pointer-events: none;
 }
 
 .word-item small {
