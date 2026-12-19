@@ -26842,7 +26842,397 @@ Where can we get medical help nearby?
 
 **Difficulty:** 3
 
-## 1102. design scope
+## 1102. sneak path
+
+**Pronunciation:** /sniːk pæθ/
+
+**Chinese meaning:** 非預期導通路徑
+
+**Category:** Grounding & Isolation
+
+**Difficulty:** 4
+
+**Example 1**
+
+A sneak path may exist between the checkout equipment and the system under test.
+
+檢測設備與受測系統之間可能存在非預期導通路徑。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–23:47
+
+**Example 2**
+
+We need to check for sneak paths before the integration test.
+
+整合測試前需要檢查是否存在非預期導通路徑。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–23:47
+
+## 1103. tarnishing
+
+**Pronunciation:** /ˈtɑːrnɪʃɪŋ/
+
+**Chinese meaning:** 金屬表面氧化變色
+
+**Category:** Grounding & Isolation
+
+**Difficulty:** 3
+
+**Example 1**
+
+Tarnishing or oxidation may occur on the aluminum or copper surface over time.
+
+鋁或銅的表面可能隨時間發生變色或氧化。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，13:56–14:18
+
+**Example 2**
+
+Tarnishing can affect contact between the equipment chassis and the copper foil.
+
+表面氧化變色可能影響設備機殼與銅箔之間的接觸。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，12:29–15:15
+
+## 1104. provision
+
+**Pronunciation:** /prəˈvɪʒən/
+
+**Chinese meaning:** 預留設計；所提供的配置
+
+**Category:** Grounding & Isolation
+
+**Difficulty:** 3
+
+**Example 1**
+
+I just wanted to check whether that provision has been given.
+
+我只是想確認是否已提供那項預留設計。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，14:45–15:00
+
+**Example 2**
+
+Does the connector have a provision for a dedicated chassis pin?
+
+連接器是否有預留專用的機殼接地接腳？
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，13:05–15:15
+
+## 1105. twisted pair
+
+**Pronunciation:** /ˈtwɪstɪd per/
+
+**Chinese meaning:** 雙絞線
+
+**Category:** Flight Configuration
+
+**Difficulty:** 3
+
+**Example 1**
+
+You may be using twisted pairs on both the power input and output sides.
+
+電源輸入端與輸出端可能都使用雙絞線。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:16
+
+**Example 2**
+
+The consultant asked about the use of twisted pairs in the power cables.
+
+顧問詢問電源線採用雙絞線的情況。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:16
+
+## 1106. flight configuration
+
+**Pronunciation:** /flaɪt kənˌfɪɡjəˈreɪʃən/
+
+**Chinese meaning:** 飛行配置
+
+**Category:** Flight Configuration
+
+**Difficulty:** 3
+
+**Example 1**
+
+The test harness should match the flight configuration as closely as possible.
+
+測試線束應盡可能與飛行配置一致。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:25
+
+**Example 2**
+
+The consultant emphasized the importance of the flight configuration during testing.
+
+顧問強調測試時飛行配置的重要性。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:37
+
+## 1107. precaution
+
+**Pronunciation:** /prɪˈkɔːʃən/
+
+**Chinese meaning:** 預防措施；注意事項
+
+**Category:** Test Procedure
+
+**Difficulty:** 3
+
+**Example 1**
+
+We should take some precautions before starting the test.
+
+開始測試前應採取一些預防措施。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，18:00–18:26
+
+**Example 2**
+
+That is an additional precaution that you can take.
+
+那是你們可以採取的額外預防措施。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–22:54
+
+## 1108. identical
+
+**Pronunciation:** /aɪˈdentɪkəl/
+
+**Chinese meaning:** 完全相同的
+
+**Category:** Flight Configuration
+
+**Difficulty:** 3
+
+**Example 1**
+
+The test cables should be identical to the flight cables whenever possible.
+
+測試線纜應盡可能與飛行線纜完全相同。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:25
+
+**Example 2**
+
+We aim to make the wire types and gauges as identical as possible.
+
+我們力求讓線材種類與線徑盡可能一致。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，33:18–33:25
+
+## 1109. system under test
+
+**Pronunciation:** /ˈsɪstəm ˈʌndər test/
+
+**Chinese meaning:** 受測系統
+
+**Category:** Grounding & Isolation
+
+**Difficulty:** 3
+
+**Example 1**
+
+We should check for unknown paths between the checkout equipment and the system under test.
+
+我們應確認檢測設備與受測系統之間是否有未知路徑。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–22:54
+
+**Example 2**
+
+The checkout equipment and the system under test should not share unintended ground paths.
+
+檢測設備與受測系統之間不應存在非預期的接地路徑。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–23:47
+
+## 1110. otherwise
+
+**Pronunciation:** /ˈʌðərwaɪz/
+
+**Chinese meaning:** 否則；不然
+
+**Category:** Meeting Expressions
+
+**Difficulty:** 3
+
+**Example 1**
+
+We need a clean contact surface; otherwise, the chassis may not make proper contact.
+
+我們需要乾淨的接觸面，否則機殼可能無法良好接觸。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，14:18–14:45
+
+**Example 2**
+
+The contact surface must be free of insulating coatings; otherwise we need to check the contact again.
+
+接觸面必須沒有絕緣塗層，否則需要再次確認接觸狀況。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，12:29–14:45
+
+## 1111. compile
+
+**Pronunciation:** /kəmˈpaɪl/
+
+**Chinese meaning:** 彙整；編製
+
+**Category:** Meeting Expressions
+
+**Difficulty:** 3
+
+**Example 1**
+
+We will compile the key test steps after the meeting.
+
+我們會在會後彙整關鍵測試步驟。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，30:44–31:01
+
+**Example 2**
+
+Our team will compile a checklist for the consultant to review.
+
+我們的團隊會編製一份檢核表供顧問審閱。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，34:00–34:13
+
+## 1112. brief notes
+
+**Pronunciation:** /briːf noʊts/
+
+**Chinese meaning:** 簡要筆記；簡要紀錄
+
+**Category:** Meeting Expressions
+
+**Difficulty:** 2
+
+**Example 1**
+
+We will prepare brief notes on the critical test steps.
+
+我們會整理關鍵測試步驟的簡要紀錄。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，30:44–31:01
+
+**Example 2**
+
+The brief notes will help the team confirm the test procedure.
+
+簡要紀錄將有助於團隊確認測試程序。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，30:44–31:01
+
+## 1113. supposed to be
+
+**Pronunciation:** /səˈpoʊzd tə biː/
+
+**Chinese meaning:** 理應是；預期為
+
+**Category:** Meeting Expressions
+
+**Difficulty:** 3
+
+**Example 1**
+
+The launch vehicle systems are supposed to be floating with respect to earth.
+
+運載火箭系統理應相對大地處於浮接狀態。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，24:24–24:58
+
+**Example 2**
+
+The data acquisition card is supposed to be isolated from the chassis.
+
+資料擷取卡理應與機殼隔離。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，09:39–12:00
+
+## 1114. not determined yet
+
+**Pronunciation:** /nɑːt dɪˈtɜːrmɪnd jet/
+
+**Chinese meaning:** 尚未確定
+
+**Category:** Meeting Expressions
+
+**Difficulty:** 3
+
+**Example 1**
+
+The copper-foil arrangement for the flight vehicle is not determined yet.
+
+飛行載具的銅箔配置尚未確定。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:23–32:38
+
+**Example 2**
+
+The exact copper foil to be used on the rocket is not determined yet.
+
+火箭將使用的確切銅箔尚未確定。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:23–32:38
+
+## 1115. get any surprises
+
+**Pronunciation:** /ɡet ˈeni sərˈpraɪzɪz/
+
+**Chinese meaning:** 遇到意料之外的狀況
+
+**Category:** Meeting Expressions
+
+**Difficulty:** 3
+
+**Example 1**
+
+Use similar cables during the tests so that you don't get any surprises during flight testing.
+
+測試時使用相似的線纜，以免飛行測試時遇到意料之外的狀況。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:16
+
+**Example 2**
+
+We want to keep the test harness close to the flight configuration so that we don't get any surprises.
+
+我們希望測試線束接近飛行配置，以免遇到意料之外的狀況。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:16
+
+## 1116. as I just mentioned
+
+**Pronunciation:** /æz aɪ dʒʌst ˈmenʃənd/
+
+**Chinese meaning:** 如同我剛才提到的
+
+**Category:** Meeting Expressions
+
+**Difficulty:** 3
+
+**Example 1**
+
+As I just mentioned, we will discuss this internally after the meeting.
+
+如同我剛才提到的，我們會在會後進行內部討論。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，34:00–34:13
+
+**Example 2**
+
+As I just mentioned, we will send you a short checklist for review.
+
+如同我剛才提到的，我們會寄給您一份簡短的檢核表供審閱。
+
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，34:00–34:13
+
+## 1117. design scope
 
 **Pronunciation:** /dɪˈzaɪn skoʊp/ | https://youglish.com/pronounce/design%20scope/english
 
@@ -26868,7 +27258,7 @@ Adhesive and protective film are outside the current design scope.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1103. baseline
+## 1118. baseline
 
 **Pronunciation:** /ˈbeɪslaɪn/ | https://youglish.com/pronounce/baseline/english
 
@@ -26894,7 +27284,7 @@ A clear baseline helps compare weight changes between options.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 1104. trade-off
+## 1119. trade-off
 
 **Pronunciation:** /ˈtreɪd ɔːf/ | https://youglish.com/pronounce/trade-off/english
 
@@ -26920,7 +27310,7 @@ Every trade-off should be reviewed with the consultant before design freeze.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 53
 
-## 1105. flight article
+## 1120. flight article
 
 **Pronunciation:** /flaɪt ˈɑːrtɪkəl/ | https://youglish.com/pronounce/flight%20article/english
 
@@ -26946,7 +27336,7 @@ Prototype weights may differ from the flight article weight.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 1106. inner wall
+## 1121. inner wall
 
 **Pronunciation:** /ˈɪnər wɔːl/ | https://youglish.com/pronounce/inner%20wall/english
 
@@ -26972,7 +27362,7 @@ A4 內壁的銅箔面積比 A1 內壁大。
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1107. geometry
+## 1122. geometry
 
 **Pronunciation:** /dʒiˈɑːmətri/ | https://youglish.com/pronounce/geometry/english
 
@@ -26998,7 +27388,7 @@ Incorrect geometry will lead to an incorrect weight estimate.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
 
-## 1108. circumference
+## 1123. circumference
 
 **Pronunciation:** /sərˈkʌmfərəns/ | https://youglish.com/pronounce/circumference/english
 
@@ -27024,7 +27414,7 @@ The circumference is calculated from the ring diameter.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1109. coverage ratio
+## 1124. coverage ratio
 
 **Pronunciation:** /ˈkʌvərɪdʒ ˈreɪʃioʊ/ | https://youglish.com/pronounce/coverage%20ratio/english
 
@@ -27050,7 +27440,7 @@ Changing the coverage ratio directly changes the copper foil weight.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1110. busbar
+## 1125. busbar
 
 **Pronunciation:** /ˈbʌsbɑːr/ | https://youglish.com/pronounce/busbar/english
 
@@ -27076,7 +27466,7 @@ A thicker busbar increases weight but can reduce resistance.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1111. braided strap
+## 1126. braided strap
 
 **Pronunciation:** /ˈbreɪdɪd stræp/ | https://youglish.com/pronounce/braided%20strap/english
 
@@ -27102,7 +27492,7 @@ A shorter braided strap usually gives lower inductance and better RF performance
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1112. tinned copper
+## 1127. tinned copper
 
 **Pronunciation:** /tɪnd ˈkɑːpər/ | https://youglish.com/pronounce/tinned%20copper/english
 
@@ -27128,7 +27518,7 @@ Tinned copper can improve corrosion resistance compared with bare copper.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1113. solid copper equivalent
+## 1128. solid copper equivalent
 
 **Pronunciation:** /ˈsɑːlɪd ˈkɑːpər ɪˈkwɪvələnt/ | https://youglish.com/pronounce/solid%20copper%20equivalent/english
 
@@ -27154,7 +27544,7 @@ The actual braided strap may be lighter because of gaps in the weave.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1114. density
+## 1129. density
 
 **Pronunciation:** /ˈdensəti/ | https://youglish.com/pronounce/density/english
 
@@ -27180,7 +27570,7 @@ The report uses stainless-steel density for the screw and washer calculation.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 126
 
-## 1115. thickness
+## 1130. thickness
 
 **Pronunciation:** /ˈθɪknəs/ | https://youglish.com/pronounce/thickness/english
 
@@ -27206,7 +27596,7 @@ The busbar thickness options are 1 millimeter and 2 millimeters.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion，p. 36
 
-## 1116. material consumption
+## 1131. material consumption
 
 **Pronunciation:** /məˈtɪriəl kənˈsʌmpʃən/ | https://youglish.com/pronounce/material%20consumption/english
 
@@ -27232,7 +27622,7 @@ The report summarizes material consumption for copper foil and busbars.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1117. weight estimate
+## 1132. weight estimate
 
 **Pronunciation:** /weɪt ˈestɪmət/ | https://youglish.com/pronounce/weight%20estimate/english
 
@@ -27258,7 +27648,7 @@ This weight estimate does not include adhesive or installation loss.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 1118. installation configuration
+## 1133. installation configuration
 
 **Pronunciation:** /ˌɪnstəˈleɪʃən kənˌfɪɡjəˈreɪʃən/ | https://youglish.com/pronounce/installation%20configuration/english
 
@@ -27284,7 +27674,7 @@ We compared two installation configurations for the A2 section.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
 
-## 1119. clearance hole
+## 1134. clearance hole
 
 **Pronunciation:** /ˈklɪrəns hoʊl/ | https://youglish.com/pronounce/clearance%20hole/english
 
@@ -27310,7 +27700,7 @@ The copper area removed by each clearance hole is subtracted from the weight cal
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1120. washer
+## 1135. washer
 
 **Pronunciation:** /ˈwɑːʃər/ | https://youglish.com/pronounce/washer/english
 
@@ -27336,7 +27726,7 @@ The washer prevents local damage and helps distribute the clamping force.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 Washers，p. 17
 
-## 1121. hex-head screw
+## 1136. hex-head screw
 
 **Pronunciation:** /ˈheks hed skruː/ | https://youglish.com/pronounce/hex-head%20screw/english
 
@@ -27362,7 +27752,7 @@ The mass of each hex-head screw is approximated from its shaft and head geometry
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1122. hole spacing
+## 1137. hole spacing
 
 **Pronunciation:** /hoʊl ˈspeɪsɪŋ/ | https://youglish.com/pronounce/hole%20spacing/english
 
@@ -27388,7 +27778,7 @@ Smaller hole spacing increases the number of fasteners.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1123. support bracket
+## 1138. support bracket
 
 **Pronunciation:** /səˈpɔːrt ˈbrækɪt/ | https://youglish.com/pronounce/support%20bracket/english
 
@@ -27414,7 +27804,7 @@ Additional support brackets may be needed for vibration robustness.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic，p. 34
 
-## 1124. threaded insert
+## 1139. threaded insert
 
 **Pronunciation:** /ˈθredɪd ˈɪnsɜːrt/ | https://youglish.com/pronounce/threaded%20insert/english
 
@@ -27440,7 +27830,7 @@ A weak threaded insert may reduce allowable clamp load.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，8 THE RESISTANCE BETWEEN FIND NO 5 AND FIND NO 6，p. 54
 
-## 1125. torque
+## 1140. torque
 
 **Pronunciation:** /tɔːrk/ | https://youglish.com/pronounce/torque/english
 
@@ -27466,7 +27856,7 @@ Final torque should be confirmed based on the insert and locking method.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.3 Contact Pressure，p. 22
 
-## 1126. anti-loosening method
+## 1141. anti-loosening method
 
 **Pronunciation:** /ˌænti ˈluːsənɪŋ ˈmeθəd/ | https://youglish.com/pronounce/anti-loosening%20method/english
 
@@ -27492,7 +27882,7 @@ Thread locker, lock wire, or lock washers are possible anti-loosening methods.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1127. protective film
+## 1142. protective film
 
 **Pronunciation:** /prəˈtektɪv fɪlm/ | https://youglish.com/pronounce/protective%20film/english
 
@@ -27518,7 +27908,7 @@ The protective film must not cover the required contact surfaces.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1128. adhesive
+## 1143. adhesive
 
 **Pronunciation:** /ədˈhiːsɪv/ | https://youglish.com/pronounce/adhesive/english
 
@@ -27544,7 +27934,7 @@ The adhesive process must prevent copper foil edges from lifting.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
 
-## 1129. cutting allowance
+## 1144. cutting allowance
 
 **Pronunciation:** /ˈkʌtɪŋ əˈlaʊəns/ | https://youglish.com/pronounce/cutting%20allowance/english
 
@@ -27570,7 +27960,7 @@ The final flight weight should not include unused cutting allowance.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1130. procurement
+## 1145. procurement
 
 **Pronunciation:** /prəˈkjʊrmənt/ | https://youglish.com/pronounce/procurement/english
 
@@ -27596,7 +27986,7 @@ The procurement quantity should include expected cutting loss.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1131. overlap
+## 1146. overlap
 
 **Pronunciation:** /ˈoʊvərlæp/ | https://youglish.com/pronounce/overlap/english
 
@@ -27622,7 +28012,7 @@ Poor overlap can increase contact resistance.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 103
 
-## 1132. tolerance
+## 1147. tolerance
 
 **Pronunciation:** /ˈtɑːlərəns/ | https://youglish.com/pronounce/tolerance/english
 
@@ -27648,7 +28038,7 @@ Large tolerance can affect hole alignment and assembly quality.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.3 Cleaning and Surface Preparation，p. 16
 
-## 1133. surface treatment
+## 1148. surface treatment
 
 **Pronunciation:** /ˈsɜːrfɪs ˈtriːtmənt/ | https://youglish.com/pronounce/surface%20treatment/english
 
@@ -27674,7 +28064,7 @@ Copper, aluminum, and stainless steel may require different surface treatments.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 27
 
-## 1134. rework
+## 1149. rework
 
 **Pronunciation:** /ˌriːˈwɜːrk/ | https://youglish.com/pronounce/rework/english
 
@@ -27700,7 +28090,7 @@ Rework may be required if the copper foil edge is damaged.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1135. edge lifting
+## 1150. edge lifting
 
 **Pronunciation:** /edʒ ˈlɪftɪŋ/ | https://youglish.com/pronounce/edge%20lifting/english
 
@@ -27726,7 +28116,7 @@ Edge lifting can create unreliable electrical contact.
 
 **Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
 
-## 1136. galvanic corrosion
+## 1151. galvanic corrosion
 
 **Pronunciation:** /ɡælˈvænɪk kəˈroʊʒən/ | https://youglish.com/pronounce/galvanic%20corrosion/english
 
