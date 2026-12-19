@@ -26854,11 +26854,11 @@ Where can we get medical help nearby?
 
 **Example 1**
 
-A sneak path may exist between the checkout equipment and the system under test.
+There should not be any sneak path or anything between any grounding.
 
-檢測設備與受測系統之間可能存在非預期導通路徑。
+任何接地之間都不應有非預期導通路徑或其他連接。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–23:47
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 23:08–23:47
 
 **Example 2**
 
@@ -26866,7 +26866,7 @@ We need to check for sneak paths before the integration test.
 
 整合測試前需要檢查是否存在非預期導通路徑。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–23:47
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 23:08–23:47
 
 ## 1103. tarnishing
 
@@ -26880,11 +26880,11 @@ We need to check for sneak paths before the integration test.
 
 **Example 1**
 
-Tarnishing or oxidation may occur on the aluminum or copper surface over time.
+If it's aluminum or copper or something, some tarnishing or oxidation may happen.
 
-鋁或銅的表面可能隨時間發生變色或氧化。
+如果是鋁或銅之類的金屬，表面可能會發生變色或氧化。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，13:56–14:18
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 13:55–14:17
 
 **Example 2**
 
@@ -26892,7 +26892,7 @@ Tarnishing can affect contact between the equipment chassis and the copper foil.
 
 表面氧化變色可能影響設備機殼與銅箔之間的接觸。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，12:29–15:15
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 14:18–14:44
 
 ## 1104. provision
 
@@ -26906,11 +26906,11 @@ Tarnishing can affect contact between the equipment chassis and the copper foil.
 
 **Example 1**
 
-I just wanted to check whether that provision has been given.
+So I just wanted to check whether that provision has been given.
 
-我只是想確認是否已提供那項預留設計。
+因此，我只是想確認是否已提供那項預留設計。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，14:45–15:00
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 14:45–15:00
 
 **Example 2**
 
@@ -26918,7 +26918,7 @@ Does the connector have a provision for a dedicated chassis pin?
 
 連接器是否有預留專用的機殼接地接腳？
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，13:05–15:15
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 13:05–13:37
 
 ## 1105. twisted pair
 
@@ -26932,19 +26932,19 @@ Does the connector have a provision for a dedicated chassis pin?
 
 **Example 1**
 
-You may be using twisted pairs on both the power input and output sides.
+For the input side you may be using twisted pair.
 
-電源輸入端與輸出端可能都使用雙絞線。
+輸入端可能會使用雙絞線。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:16
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 32:39–33:15
 
 **Example 2**
 
-The consultant asked about the use of twisted pairs in the power cables.
+You may also use twisted pair for the power output.
 
-顧問詢問電源線採用雙絞線的情況。
+電源輸出端也可能使用雙絞線。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:16
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 32:39–33:15
 
 ## 1106. flight configuration
 
@@ -26958,19 +26958,19 @@ The consultant asked about the use of twisted pairs in the power cables.
 
 **Example 1**
 
+The type of cables, harness, everything should be as identical as possible to the flight configuration.
+
+線纜種類、線束及各項配置都應盡可能與飛行配置一致。
+
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 32:39–33:15
+
+**Example 2**
+
 The test harness should match the flight configuration as closely as possible.
 
 測試線束應盡可能與飛行配置一致。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:25
-
-**Example 2**
-
-The consultant emphasized the importance of the flight configuration during testing.
-
-顧問強調測試時飛行配置的重要性。
-
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:37
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 32:39–33:15
 
 ## 1107. precaution
 
@@ -26984,11 +26984,11 @@ The consultant emphasized the importance of the flight configuration during test
 
 **Example 1**
 
-We should take some precautions before starting the test.
+These are some precautions that you have to take.
 
-開始測試前應採取一些預防措施。
+這些是你們必須採取的一些預防措施。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，18:00–18:26
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 20:35–21:04
 
 **Example 2**
 
@@ -26996,7 +26996,7 @@ That is an additional precaution that you can take.
 
 那是你們可以採取的額外預防措施。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–22:54
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 22:20–22:53
 
 ## 1108. identical
 
@@ -27010,19 +27010,19 @@ That is an additional precaution that you can take.
 
 **Example 1**
 
-The test cables should be identical to the flight cables whenever possible.
+Make it as identical as possible.
 
-測試線纜應盡可能與飛行線纜完全相同。
+讓它盡可能保持完全一致。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:25
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 33:17–33:25
 
 **Example 2**
 
-We aim to make the wire types and gauges as identical as possible.
+Make the wire types, gauges and twisting as identical as possible.
 
-我們力求讓線材種類與線徑盡可能一致。
+讓線材種類、線徑及絞合方式盡可能一致。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，33:18–33:25
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 33:17–33:25
 
 ## 1109. system under test
 
@@ -27036,11 +27036,11 @@ We aim to make the wire types and gauges as identical as possible.
 
 **Example 1**
 
-We should check for unknown paths between the checkout equipment and the system under test.
+You can just ensure that there is no sort of any unknown paths existing between your checkout and the system under test.
 
-我們應確認檢測設備與受測系統之間是否有未知路徑。
+你們就可以確認檢測設備區與受測系統之間沒有任何未知路徑。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–22:54
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 22:20–22:53
 
 **Example 2**
 
@@ -27048,7 +27048,7 @@ The checkout equipment and the system under test should not share unintended gro
 
 檢測設備與受測系統之間不應存在非預期的接地路徑。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，22:21–23:47
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 22:20–22:53
 
 ## 1110. otherwise
 
@@ -27062,19 +27062,19 @@ The checkout equipment and the system under test should not share unintended gro
 
 **Example 1**
 
-We need a clean contact surface; otherwise, the chassis may not make proper contact.
+There should not be a higher voltage; otherwise, it can damage your equipments.
 
-我們需要乾淨的接觸面，否則機殼可能無法良好接觸。
+不應有更高的電壓，否則可能損壞設備。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，14:18–14:45
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 18:27–18:54（會議發言，非核准測試條件）
 
 **Example 2**
 
-The contact surface must be free of insulating coatings; otherwise we need to check the contact again.
+If that particular setting is available, you keep it at 56 volts. Otherwise, you can test at 50 volt test voltage.
 
-接觸面必須沒有絕緣塗層，否則需要再次確認接觸狀況。
+如果儀器有該設定，就設在56 V；否則可採50 V的測試電壓。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，12:29–14:45
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 28:08–28:42（會議發言，非核准測試條件）
 
 ## 1111. compile
 
@@ -27088,11 +27088,11 @@ The contact surface must be free of insulating coatings; otherwise we need to ch
 
 **Example 1**
 
-We will compile the key test steps after the meeting.
+We will compile the brief notes after the meeting.
 
-我們會在會後彙整關鍵測試步驟。
+我們會在會後彙整簡要紀錄。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，30:44–31:01
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，團隊發言 30:44–31:01
 
 **Example 2**
 
@@ -27100,7 +27100,7 @@ Our team will compile a checklist for the consultant to review.
 
 我們的團隊會編製一份檢核表供顧問審閱。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，34:00–34:13
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，團隊發言 34:00–34:13
 
 ## 1112. brief notes
 
@@ -27114,11 +27114,11 @@ Our team will compile a checklist for the consultant to review.
 
 **Example 1**
 
-We will prepare brief notes on the critical test steps.
+I think these critical steps, we will compile the brief notes after the meeting and send to you with the test.
 
-我們會整理關鍵測試步驟的簡要紀錄。
+我想我們會在會後彙整這些關鍵步驟的簡要紀錄，並連同測試相關資訊寄給您。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，30:44–31:01
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，團隊發言 30:44–31:01
 
 **Example 2**
 
@@ -27126,7 +27126,7 @@ The brief notes will help the team confirm the test procedure.
 
 簡要紀錄將有助於團隊確認測試程序。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，30:44–31:01
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，團隊發言 30:44–31:01
 
 ## 1113. supposed to be
 
@@ -27140,11 +27140,11 @@ The brief notes will help the team confirm the test procedure.
 
 **Example 1**
 
-The launch vehicle systems are supposed to be floating with respect to earth.
+Our launch vehicle systems are all floating with respect to the earth. I mean, they're supposed to be floating.
 
-運載火箭系統理應相對大地處於浮接狀態。
+我們的運載火箭系統相對大地都是浮接的，我的意思是它們理應是浮接的。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，24:24–24:58
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 24:24–24:57
 
 **Example 2**
 
@@ -27152,7 +27152,7 @@ The data acquisition card is supposed to be isolated from the chassis.
 
 資料擷取卡理應與機殼隔離。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，09:39–12:00
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 06:40–07:15
 
 ## 1114. not determined yet
 
@@ -27166,11 +27166,11 @@ The data acquisition card is supposed to be isolated from the chassis.
 
 **Example 1**
 
-The copper-foil arrangement for the flight vehicle is not determined yet.
+It's not determined yet, but we will try to make it as identical as possible.
 
-飛行載具的銅箔配置尚未確定。
+目前尚未確定（飛行載具的銅箔），但我們會盡量保持一致。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:23–32:38
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，團隊發言 32:23–32:38
 
 **Example 2**
 
@@ -27178,7 +27178,7 @@ The exact copper foil to be used on the rocket is not determined yet.
 
 火箭將使用的確切銅箔尚未確定。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:23–32:38
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，團隊發言 32:23–32:38
 
 ## 1115. get any surprises
 
@@ -27192,11 +27192,11 @@ The exact copper foil to be used on the rocket is not determined yet.
 
 **Example 1**
 
-Use similar cables during the tests so that you don't get any surprises during flight testing.
+Try to use similar cables or almost same cables during all the tests also so that you don't get any surprises when you actually go to the flight testing.
 
-測試時使用相似的線纜，以免飛行測試時遇到意料之外的狀況。
+在所有測試中都盡量使用類似或幾乎相同的線纜，以免真正進行飛行測試時遇到意料之外的狀況。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:16
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，顧問發言 32:39–33:15
 
 **Example 2**
 
@@ -27204,7 +27204,7 @@ We want to keep the test harness close to the flight configuration so that we do
 
 我們希望測試線束接近飛行配置，以免遇到意料之外的狀況。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，32:39–33:16
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，顧問發言 32:39–33:15
 
 ## 1116. as I just mentioned
 
@@ -27218,11 +27218,11 @@ We want to keep the test harness close to the flight configuration so that we do
 
 **Example 1**
 
-As I just mentioned, we will discuss this internally after the meeting.
+As I just mentioned, we will discuss internally after the meeting and give you some quick list from our side for you to make sure.
 
-如同我剛才提到的，我們會在會後進行內部討論。
+如同我剛才提到的，我們會在會後進行內部討論，並提供一份簡要清單給您確認。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，34:00–34:13
+**Source:** 原文摘錄｜2026-12-17 航電整合測試平台顧問會議，團隊發言 34:00–34:13
 
 **Example 2**
 
@@ -27230,7 +27230,7 @@ As I just mentioned, we will send you a short checklist for review.
 
 如同我剛才提到的，我們會寄給您一份簡短的檢核表供審閱。
 
-**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，34:00–34:13
+**Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，團隊發言 34:00–34:13
 
 ## 1117. design scope
 
