@@ -90,8 +90,13 @@ class WebAssetsTests(unittest.TestCase):
         self.assertIn('event.key === "ArrowLeft" || event.key === "ArrowRight"', app_js)
         self.assertIn('elements.previousButton : elements.nextButton).click()', app_js)
         self.assertIn('button.setAttribute("aria-current", "true")', app_js)
-        self.assertIn('.word-item.active::before', styles_css)
-        self.assertIn('color: var(--green)', styles_css)
+        self.assertIn('.word-item.active strong::before', styles_css)
+        marker_css = styles_css.split('.word-item.active strong::before {', 1)[1].split('}', 1)[0]
+        self.assertIn('background-color: var(--green)', marker_css)
+        self.assertIn('top: 50%', marker_css)
+        self.assertIn('transform: translateY(-50%)', marker_css)
+        self.assertIn('width: 13.2px', marker_css)
+        self.assertIn('height: 9.6px', marker_css)
 
     def test_word_details_use_compact_labels_and_readable_spacing(self):
         index_html = (PROJECT_DIR / "web" / "index.html").read_text(encoding="utf-8")
