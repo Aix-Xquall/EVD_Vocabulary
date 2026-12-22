@@ -27232,7 +27232,761 @@ As I just mentioned, we will send you a short checklist for review.
 
 **Source:** 改寫自｜2026-12-17 航電整合測試平台顧問會議，團隊發言 34:00–34:13
 
-## 1117. design scope
+## 1117. feasible
+
+**Pronunciation:** /ˈfiːzəbəl/
+
+**Chinese meaning:** 可行的
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+The current testbed configuration appears generally feasible, subject to pre-test checks.
+
+目前測試平台配置看起來基本可行，但仍須完成測試前檢核。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+We need to determine whether this approach is feasible.
+
+我們需要判斷此方法是否可行。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1118. application scenario
+
+**Pronunciation:** /ˌæplɪˈkeɪʃən səˈnerioʊ/
+
+**Chinese meaning:** 應用情境
+
+**Category:** Data Acquisition (DAQ)
+
+**Difficulty:** 3
+
+**Example 1**
+
+In our application scenario, the Data Acquisition (DAQ) acquires sensor data and sends it to the S-band Tx module via an Ethernet switch.
+
+在我們的應用情境中，DAQ 擷取感測器數據後，透過 Ethernet Switch 將數據傳送至 S-band Tx 模組。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+The test procedure should reflect the intended application scenario.
+
+測試程序應反映預定的應用情境。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1119. discoloration
+
+**Pronunciation:** /dɪsˌkʌləˈreɪʃən/
+
+**Chinese meaning:** 變色
+
+**Category:** Mechanical
+
+**Difficulty:** 4
+
+**Example 1**
+
+Surface coatings, discoloration or oxidation of metals such as aluminum and copper may affect contact between the chassis and the copper foil.
+
+表面塗層以及鋁、銅等金屬的變色或氧化，可能影響機殼與銅箔之間的接觸。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Inspect metal surfaces for discoloration or oxidation before subsystem installation, and verify bonding quality using a micro-ohmmeter after installation.
+
+子系統安裝前檢查金屬表面是否有變色或氧化，安裝後以微歐姆計驗證搭接品質。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1120. oxidation
+
+**Pronunciation:** /ˌɑːksɪˈdeɪʃən/
+
+**Chinese meaning:** 氧化
+
+**Category:** Grounding
+
+**Difficulty:** 3
+
+**Example 1**
+
+Surface coatings, discoloration or oxidation of metals such as aluminum and copper may affect contact between the chassis and the copper foil.
+
+表面塗層以及鋁、銅等金屬的變色或氧化，可能影響機殼與銅箔之間的接觸。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Inspect metal surfaces for discoloration or oxidation before subsystem installation, and verify bonding quality using a micro-ohmmeter after installation.
+
+子系統安裝前檢查金屬表面是否有變色或氧化，安裝後以微歐姆計驗證搭接品質。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1121. respective
+
+**Pronunciation:** /rɪˈspektɪv/
+
+**Chinese meaning:** 各自的、相對應的
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+Before using the insulation tester, check the respective points with a DMM or ohmmeter to confirm an open circuit.
+
+使用絕緣電阻計前，先以 DMM 或歐姆計檢查各對應量測點，確認呈現開路。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Each test has its respective acceptance criteria.
+
+每項測試都有其相對應的驗收標準。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1122. open circuit
+
+**Pronunciation:** /ˈoʊpən ˈsɜːrkɪt/
+
+**Chinese meaning:** 開路
+
+**Category:** Power
+
+**Difficulty:** 3
+
+**Example 1**
+
+Before using the insulation tester, check the respective points with a DMM or ohmmeter to confirm an open circuit.
+
+使用絕緣電阻計前，先以 DMM 或歐姆計檢查各對應量測點，確認呈現開路。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+The DMM indication suggests an open circuit within its measurement range.
+
+DMM 的顯示結果表示在其量測範圍內呈現開路。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1123. be rated for
+
+**Pronunciation:** /bi reɪtɪd fɔːr/
+
+**Chinese meaning:** 額定可承受、符合指定額定值
+
+**Category:** Power
+
+**Difficulty:** 3
+
+**Example 1**
+
+If capacitors are connected between return and chassis, confirm that they are rated for these voltages.
+
+若回流端與機殼之間連接有電容，請確認其額定耐壓符合這些電壓。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Verify that the connector is rated for the intended operating current.
+
+確認接頭的額定電流符合預定工作電流。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1124. wire gauge
+
+**Pronunciation:** /waɪr ɡeɪdʒ/
+
+**Chinese meaning:** 線徑、線規
+
+**Category:** Harness
+
+**Difficulty:** 3
+
+**Example 1**
+
+Review the similarity between the testbed and the flight configuration, including copper foil, equipment mounting surfaces, and harness wire types, wire gauges and twisting methods, with particular attention to twisted pairs on the power input and output sides.
+
+檢視測試平台與飛行配置的一致性，包括銅箔、設備安裝基底、線束線材種類、線徑及絞合方式，特別注意電源輸入與輸出端的雙絞線。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Once the flight structure has been finalized, we will make the testbed as close to the flight configuration as possible, including copper foil, copper busbars, wire types, wire gauges and twisting methods.
+
+飛行結構定案後，我們會使測試平台盡可能與飛行配置一致，包括銅箔、銅排、線材種類、線徑與絞合方式。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1125. harness integrity
+
+**Pronunciation:** /ˈhɑːrnəs ɪnˈteɡrəti/
+
+**Chinese meaning:** 線束完整性
+
+**Category:** Harness
+
+**Difficulty:** 4
+
+**Example 1**
+
+Wiring correctness and harness integrity must be carefully checked with a DMM before powering up the systems.
+
+所有線束的接線正確性與完整性，均須於系統上電前使用 DMM 仔細檢查。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+The inspection report should include harness integrity checks.
+
+檢查報告應包含線束完整性檢核。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1126. bring out issues
+
+**Pronunciation:** /brɪŋ aʊt ˈɪʃuːz/
+
+**Chinese meaning:** 揭露、發現潛在問題
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+The test bed configuration shall be as close to the flight configuration as possible to bring out issues, if any, at the earliest phase.
+
+測試平台配置應盡可能與飛行配置一致，以便在最早階段發現可能存在的問題。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+A representative testbed can help bring out integration issues.
+
+具代表性的測試平台有助於發現整合問題。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1127. get back to
+
+**Pronunciation:** /ɡet bæk tuː/
+
+**Chinese meaning:** 再回覆、回頭聯繫
+
+**Category:** General Engineering
+
+**Difficulty:** 2
+
+**Example 1**
+
+Thank you for your recommendations. I'll go through them and get back to you later.
+
+感謝您的建議，我會仔細閱讀，稍後再回覆您。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+We will get back to you once the review is complete.
+
+審查完成後，我們會再回覆您。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1128. provide feedback
+
+**Pronunciation:** /prəˈvaɪd ˈfiːdbæk/
+
+**Chinese meaning:** 提供回饋、意見
+
+**Category:** General Engineering
+
+**Difficulty:** 2
+
+**Example 1**
+
+OK, I'll go through your recommendations and provide feedback later.
+
+好的，我會仔細閱讀您的建議，稍後提供回饋。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Could you provide feedback on our proposed test procedure?
+
+您能否對我們提出的測試程序提供意見？
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1129. document the results
+
+**Pronunciation:** /ˈdɑːkjəment ðə rɪˈzʌlts/
+
+**Chinese meaning:** 將結果整理成紀錄
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+We will perform the necessary checks and measurements, document the results, and share them with you for review.
+
+我們會執行必要的檢查與量測，將結果彙整成紀錄，並提供您審閱。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Please document the results together with the test conditions.
+
+請將測試結果連同測試條件一併記錄。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1130. interoperability
+
+**Pronunciation:** /ˌɪntərˌɑːpərəˈbɪləti/
+
+**Chinese meaning:** 互通性、互操作性
+
+**Category:** Data Acquisition (DAQ)
+
+**Difficulty:** 4
+
+**Example 1**
+
+First, we will test each avionics subsystem individually, followed by subsystem integration to verify data exchange and interoperability.
+
+首先，我們將獨立測試各個航電子系統，接著進行子系統整合，以驗證資料交換及互通性。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Interoperability requires compatible communication interfaces.
+
+互通性需要相容的通訊介面。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1131. meet at
+
+**Pronunciation:** /miːt æt/
+
+**Chinese meaning:** 匯接於、交會於
+
+**Category:** Grounding
+
+**Difficulty:** 2
+
+**Example 1**
+
+The mains protective earth, the antistatic floor lead, and the ERP trunk meet at the main earthing terminal (MET).
+
+市電保護接地線、防靜電地板接地線及 ERP 接地主幹線，皆匯接於主接地端子（MET）。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+The bonding leads meet at a common connection point.
+
+搭接線匯接於一個共用連接點。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1132. appropriate
+
+**Pronunciation:** /əˈproʊpriət/
+
+**Chinese meaning:** 適當的、合適的
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+Are these measurement points and acceptance criteria appropriate?
+
+這些量測點與驗收標準是否適當？
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+We need to select an appropriate measurement instrument.
+
+我們需要選擇適當的量測儀器。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1133. generally feasible
+
+**Pronunciation:** /ˈdʒenərəli ˈfiːzəbəl/
+
+**Chinese meaning:** 基本可行、大致可行
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+The current testbed configuration appears generally feasible, subject to pre-test checks.
+
+目前測試平台配置看起來基本可行，但仍須完成測試前檢核。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+The proposed approach is generally feasible, but further verification is needed.
+
+建議的方法基本可行，但仍需進一步驗證。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1134. subject to pre-test checks
+
+**Pronunciation:** /ˈsʌbdʒɪkt tə ˌpriːˈtest tʃeks/
+
+**Chinese meaning:** 有待測試前檢核
+
+**Category:** Qualification
+
+**Difficulty:** 3
+
+**Example 1**
+
+The current testbed configuration appears generally feasible, subject to pre-test checks.
+
+目前測試平台配置看起來基本可行，但仍須完成測試前檢核。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+The test can proceed subject to pre-test checks.
+
+完成測試前檢核後，即可進行測試。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1135. individually isolated
+
+**Pronunciation:** /ˌɪndɪˈvɪdʒuəli ˈaɪsəleɪtɪd/
+
+**Chinese meaning:** 個別隔離、各通道獨立隔離
+
+**Category:** Data Acquisition (DAQ)
+
+**Difficulty:** 3
+
+**Example 1**
+
+We have confirmed that the Data Acquisition (DAQ) subsystem is of the isolated type described in the presentation, with each channel individually isolated.
+
+我們已確認 DAQ 子系統為簡報所述的隔離型，各通道均為獨立隔離。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+We need to confirm whether the channels are individually isolated.
+
+我們需要確認各通道是否獨立隔離。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1136. test scenario
+
+**Pronunciation:** /test səˈnerioʊ/
+
+**Chinese meaning:** 測試情境
+
+**Category:** Qualification
+
+**Difficulty:** 3
+
+**Example 1**
+
+In our test scenario, the Data Acquisition (DAQ) acquires sensor data and sends it to the S-band Tx module via an Ethernet switch.
+
+在我們的測試情境中，DAQ 擷取感測器數據後，透過 Ethernet Switch 將數據傳送至 S-band Tx 模組。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Flight simulation is not part of this test scenario.
+
+飛行模擬不屬於此測試情境。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1137. acquire sensor data
+
+**Pronunciation:** /əˈkwaɪər ˈsensər ˈdeɪtə/
+
+**Chinese meaning:** 擷取感測器數據
+
+**Category:** Data Acquisition (DAQ)
+
+**Difficulty:** 3
+
+**Example 1**
+
+In our application scenario, the Data Acquisition (DAQ) acquires sensor data and sends it to the S-band Tx module via an Ethernet switch.
+
+在我們的應用情境中，DAQ 擷取感測器數據後，透過 Ethernet Switch 將數據傳送至 S-band Tx 模組。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Confirm whether the Data Acquisition (DAQ) includes an RF section or only acquires sensor data.
+
+確認 DAQ 是否包含 RF 部分，或僅擷取感測器資料。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1138. transmit data wirelessly
+
+**Pronunciation:** /trænzˈmɪt ˈdeɪtə ˈwaɪərləsli/
+
+**Chinese meaning:** 以無線方式傳輸數據
+
+**Category:** Data Acquisition (DAQ)
+
+**Difficulty:** 3
+
+**Example 1**
+
+The S-band Tx module then transmits the data wirelessly to the S-band Rx module.
+
+接著，S-band Tx 模組以無線方式將數據傳送至 S-band Rx 模組。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+The test will check whether the module can transmit data wirelessly.
+
+測試將確認模組是否能以無線方式傳輸數據。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1139. preliminary testing
+
+**Pronunciation:** /prɪˈlɪməˌneri ˈtestɪŋ/
+
+**Chinese meaning:** 前期測試、初步測試
+
+**Category:** Qualification
+
+**Difficulty:** 3
+
+**Example 1**
+
+The current testbed was established for preliminary testing of subsystem engineering models.
+
+目前的測試平台是為子系統工程體的前期測試而建立。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Preliminary testing can help identify integration issues.
+
+前期測試有助於辨識整合問題。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1140. engineering model (EM)
+
+**Pronunciation:** /ˌendʒɪˈnɪrɪŋ ˈmɑːdəl/
+
+**Chinese meaning:** 工程體、工程模型
+
+**Category:** Qualification
+
+**Difficulty:** 3
+
+**Example 1**
+
+The current testbed was established for preliminary testing of subsystem engineering models.
+
+目前的測試平台是為子系統工程體的前期測試而建立。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+The engineering model is intended for functional verification.
+
+工程體用於功能驗證。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1141. flight structure
+
+**Pronunciation:** /flaɪt ˈstrʌktʃər/
+
+**Chinese meaning:** 飛行結構
+
+**Category:** Mechanical
+
+**Difficulty:** 3
+
+**Example 1**
+
+Once the flight structure has been finalized, we will make the testbed as close to the flight configuration as possible, including copper foil, copper busbars, wire types, wire gauges and twisting methods.
+
+飛行結構定案後，我們會使測試平台盡可能與飛行配置一致，包括銅箔、銅排、線材種類、線徑與絞合方式。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Once the flight structure is finalized, compare the testbed with the flight configuration and update it as practicable.
+
+飛行結構定案後，比對測試平台與飛行配置，並在可行範圍內更新平台。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1142. finalized
+
+**Pronunciation:** /ˈfaɪnəlaɪzd/
+
+**Chinese meaning:** 最終確認的、已定案的
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+Once the flight structure has been finalized, we will make the testbed as close to the flight configuration as possible, including copper foil, copper busbars, wire types, wire gauges and twisting methods.
+
+飛行結構定案後，我們會使測試平台盡可能與飛行配置一致，包括銅箔、銅排、線材種類、線徑與絞合方式。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Once the flight structure is finalized, compare the testbed with the flight configuration and update it as practicable.
+
+飛行結構定案後，比對測試平台與飛行配置，並在可行範圍內更新平台。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1143. as close to ... as possible
+
+**Pronunciation:** /æz kloʊs tuː … æz ˈpɑːsəbəl/
+
+**Chinese meaning:** 盡可能與……接近
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+The test bed configuration shall be as close to the flight configuration as possible to bring out issues, if any, at the earliest phase.
+
+測試平台配置應盡可能與飛行配置一致，以便在最早階段發現可能存在的問題。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Once the flight structure has been finalized, we will make the testbed as close to the flight configuration as possible, including copper foil, copper busbars, wire types, wire gauges and twisting methods.
+
+飛行結構定案後，我們會使測試平台盡可能與飛行配置一致，包括銅箔、銅排、線材種類、線徑與絞合方式。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1144. twisting method
+
+**Pronunciation:** /ˈtwɪstɪŋ ˈmeθəd/
+
+**Chinese meaning:** 絞合方式
+
+**Category:** Harness
+
+**Difficulty:** 3
+
+**Example 1**
+
+Review the similarity between the testbed and the flight configuration, including copper foil, equipment mounting surfaces, and harness wire types, wire gauges and twisting methods, with particular attention to twisted pairs on the power input and output sides.
+
+檢視測試平台與飛行配置的一致性，包括銅箔、設備安裝基底、線束線材種類、線徑及絞合方式，特別注意電源輸入與輸出端的雙絞線。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Once the flight structure has been finalized, we will make the testbed as close to the flight configuration as possible, including copper foil, copper busbars, wire types, wire gauges and twisting methods.
+
+飛行結構定案後，我們會使測試平台盡可能與飛行配置一致，包括銅箔、銅排、線材種類、線徑與絞合方式。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1145. with particular attention to
+
+**Pronunciation:** /wɪð pərˈtɪkjələr əˈtenʃən tuː/
+
+**Chinese meaning:** 特別注意、著重於
+
+**Category:** General Engineering
+
+**Difficulty:** 3
+
+**Example 1**
+
+Review the similarity between the testbed and the flight configuration, including copper foil, equipment mounting surfaces, and harness wire types, wire gauges and twisting methods, with particular attention to twisted pairs on the power input and output sides.
+
+檢視測試平台與飛行配置的一致性，包括銅箔、設備安裝基底、線束線材種類、線徑及絞合方式，特別注意電源輸入與輸出端的雙絞線。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+**Example 2**
+
+Inspect the mounting surfaces, with particular attention to oxidation.
+
+檢查安裝表面，特別注意氧化情形。
+
+**Source:** 自編例句｜使用者提供 vocabulary.csv，附件學習例句（非會議逐字稿）
+
+## 1146. design scope
 
 **Pronunciation:** /dɪˈzaɪn skoʊp/ | https://youglish.com/pronounce/design%20scope/english
 
@@ -27258,7 +28012,7 @@ Adhesive and protective film are outside the current design scope.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1118. baseline
+## 1147. baseline
 
 **Pronunciation:** /ˈbeɪslaɪn/ | https://youglish.com/pronounce/baseline/english
 
@@ -27284,7 +28038,7 @@ A clear baseline helps compare weight changes between options.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，4.4 LIGHTNING PROTECTION (CLASS L) BONDING，p. 14
 
-## 1119. trade-off
+## 1148. trade-off
 
 **Pronunciation:** /ˈtreɪd ɔːf/ | https://youglish.com/pronounce/trade-off/english
 
@@ -27310,7 +28064,7 @@ Every trade-off should be reviewed with the consultant before design freeze.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.4.1 General，p. 53
 
-## 1120. flight article
+## 1149. flight article
 
 **Pronunciation:** /flaɪt ˈɑːrtɪkəl/ | https://youglish.com/pronounce/flight%20article/english
 
@@ -27336,7 +28090,7 @@ Prototype weights may differ from the flight article weight.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 1121. inner wall
+## 1150. inner wall
 
 **Pronunciation:** /ˈɪnər wɔːl/ | https://youglish.com/pronounce/inner%20wall/english
 
@@ -27362,7 +28116,7 @@ A4 內壁的銅箔面積比 A1 內壁大。
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1122. geometry
+## 1151. geometry
 
 **Pronunciation:** /dʒiˈɑːmətri/ | https://youglish.com/pronounce/geometry/english
 
@@ -27388,7 +28142,7 @@ Incorrect geometry will lead to an incorrect weight estimate.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 106
 
-## 1123. circumference
+## 1152. circumference
 
 **Pronunciation:** /sərˈkʌmfərəns/ | https://youglish.com/pronounce/circumference/english
 
@@ -27414,7 +28168,7 @@ The circumference is calculated from the ring diameter.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1124. coverage ratio
+## 1153. coverage ratio
 
 **Pronunciation:** /ˈkʌvərɪdʒ ˈreɪʃioʊ/ | https://youglish.com/pronounce/coverage%20ratio/english
 
@@ -27440,7 +28194,7 @@ Changing the coverage ratio directly changes the copper foil weight.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1125. busbar
+## 1154. busbar
 
 **Pronunciation:** /ˈbʌsbɑːr/ | https://youglish.com/pronounce/busbar/english
 
@@ -27466,7 +28220,7 @@ A thicker busbar increases weight but can reduce resistance.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1126. braided strap
+## 1155. braided strap
 
 **Pronunciation:** /ˈbreɪdɪd stræp/ | https://youglish.com/pronounce/braided%20strap/english
 
@@ -27492,7 +28246,7 @@ A shorter braided strap usually gives lower inductance and better RF performance
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1127. tinned copper
+## 1156. tinned copper
 
 **Pronunciation:** /tɪnd ˈkɑːpər/ | https://youglish.com/pronounce/tinned%20copper/english
 
@@ -27518,7 +28272,7 @@ Tinned copper can improve corrosion resistance compared with bare copper.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1128. solid copper equivalent
+## 1157. solid copper equivalent
 
 **Pronunciation:** /ˈsɑːlɪd ˈkɑːpər ɪˈkwɪvələnt/ | https://youglish.com/pronounce/solid%20copper%20equivalent/english
 
@@ -27544,7 +28298,7 @@ The actual braided strap may be lighter because of gaps in the weave.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.4 Electromagnetic Interference or Radio Frequency (Class R)，p. 41
 
-## 1129. density
+## 1158. density
 
 **Pronunciation:** /ˈdensəti/ | https://youglish.com/pronounce/density/english
 
@@ -27570,7 +28324,7 @@ The report uses stainless-steel density for the screw and washer calculation.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.9.1 Hazards of electromagnetic radiation to personnel (HERP)，p. 126
 
-## 1130. thickness
+## 1159. thickness
 
 **Pronunciation:** /ˈθɪknəs/ | https://youglish.com/pronounce/thickness/english
 
@@ -27596,7 +28350,7 @@ The busbar thickness options are 1 millimeter and 2 millimeters.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion，p. 36
 
-## 1131. material consumption
+## 1160. material consumption
 
 **Pronunciation:** /məˈtɪriəl kənˈsʌmpʃən/ | https://youglish.com/pronounce/material%20consumption/english
 
@@ -27622,7 +28376,7 @@ The report summarizes material consumption for copper foil and busbars.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1132. weight estimate
+## 1161. weight estimate
 
 **Pronunciation:** /weɪt ˈestɪmət/ | https://youglish.com/pronounce/weight%20estimate/english
 
@@ -27648,7 +28402,7 @@ This weight estimate does not include adhesive or installation loss.
 
 **Source:** 主題參考｜MSFC-HDBK-3697.pdf，5.3.6 CORROSION CONTROL，p. 24
 
-## 1133. installation configuration
+## 1162. installation configuration
 
 **Pronunciation:** /ˌɪnstəˈleɪʃən kənˌfɪɡjəˈreɪʃən/ | https://youglish.com/pronounce/installation%20configuration/english
 
@@ -27674,7 +28428,7 @@ We compared two installation configurations for the A2 section.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.12 External grounds，p. 150
 
-## 1134. clearance hole
+## 1163. clearance hole
 
 **Pronunciation:** /ˈklɪrəns hoʊl/ | https://youglish.com/pronounce/clearance%20hole/english
 
@@ -27700,7 +28454,7 @@ The copper area removed by each clearance hole is subtracted from the weight cal
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1135. washer
+## 1164. washer
 
 **Pronunciation:** /ˈwɑːʃər/ | https://youglish.com/pronounce/washer/english
 
@@ -27726,7 +28480,7 @@ The washer prevents local damage and helps distribute the clamping force.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.1.1.1 Washers，p. 17
 
-## 1136. hex-head screw
+## 1165. hex-head screw
 
 **Pronunciation:** /ˈheks hed skruː/ | https://youglish.com/pronounce/hex-head%20screw/english
 
@@ -27752,7 +28506,7 @@ The mass of each hex-head screw is approximated from its shaft and head geometry
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1137. hole spacing
+## 1166. hole spacing
 
 **Pronunciation:** /hoʊl ˈspeɪsɪŋ/ | https://youglish.com/pronounce/hole%20spacing/english
 
@@ -27778,7 +28532,7 @@ Smaller hole spacing increases the number of fasteners.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1138. support bracket
+## 1167. support bracket
 
 **Pronunciation:** /səˈpɔːrt ˈbrækɪt/ | https://youglish.com/pronounce/support%20bracket/english
 
@@ -27804,7 +28558,7 @@ Additional support brackets may be needed for vibration robustness.
 
 **Source:** 主題參考｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，4.1.6 Electrostatic，p. 34
 
-## 1139. threaded insert
+## 1168. threaded insert
 
 **Pronunciation:** /ˈθredɪd ˈɪnsɜːrt/ | https://youglish.com/pronounce/threaded%20insert/english
 
@@ -27830,7 +28584,7 @@ A weak threaded insert may reduce allowable clamp load.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，8 THE RESISTANCE BETWEEN FIND NO 5 AND FIND NO 6，p. 54
 
-## 1140. torque
+## 1169. torque
 
 **Pronunciation:** /tɔːrk/ | https://youglish.com/pronounce/torque/english
 
@@ -27856,7 +28610,7 @@ Final torque should be confirmed based on the insert and locking method.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.4.3 Contact Pressure，p. 22
 
-## 1141. anti-loosening method
+## 1170. anti-loosening method
 
 **Pronunciation:** /ˌænti ˈluːsənɪŋ ˈmeθəd/ | https://youglish.com/pronounce/anti-loosening%20method/english
 
@@ -27882,7 +28636,7 @@ Thread locker, lock wire, or lock washers are possible anti-loosening methods.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1142. protective film
+## 1171. protective film
 
 **Pronunciation:** /prəˈtektɪv fɪlm/ | https://youglish.com/pronounce/protective%20film/english
 
@@ -27908,7 +28662,7 @@ The protective film must not cover the required contact surfaces.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1143. adhesive
+## 1172. adhesive
 
 **Pronunciation:** /ədˈhiːsɪv/ | https://youglish.com/pronounce/adhesive/english
 
@@ -27934,7 +28688,7 @@ The adhesive process must prevent copper foil edges from lifting.
 
 **Source:** 改寫自｜NASA-STD-4003A_w-Change 1 - Revalidated 03-13-2026.pdf，B.3.9 Composite Materials，p. 45
 
-## 1144. cutting allowance
+## 1173. cutting allowance
 
 **Pronunciation:** /ˈkʌtɪŋ əˈlaʊəns/ | https://youglish.com/pronounce/cutting%20allowance/english
 
@@ -27960,7 +28714,7 @@ The final flight weight should not include unused cutting allowance.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1145. procurement
+## 1174. procurement
 
 **Pronunciation:** /prəˈkjʊrmənt/ | https://youglish.com/pronounce/procurement/english
 
@@ -27986,7 +28740,7 @@ The procurement quantity should include expected cutting loss.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.1 Corrosion Prevention and Control Plan (CPCP)，p. 15
 
-## 1146. overlap
+## 1175. overlap
 
 **Pronunciation:** /ˈoʊvərlæp/ | https://youglish.com/pronounce/overlap/english
 
@@ -28012,7 +28766,7 @@ Poor overlap can increase contact resistance.
 
 **Source:** 改寫自｜MIL-STD-464C.pdf，A.5.6 Electromagnetic pulse (EMP)，p. 103
 
-## 1147. tolerance
+## 1176. tolerance
 
 **Pronunciation:** /ˈtɑːlərəns/ | https://youglish.com/pronounce/tolerance/english
 
@@ -28038,7 +28792,7 @@ Large tolerance can affect hole alignment and assembly quality.
 
 **Source:** 改寫自｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.3 Cleaning and Surface Preparation，p. 16
 
-## 1148. surface treatment
+## 1177. surface treatment
 
 **Pronunciation:** /ˈsɜːrfɪs ˈtriːtmənt/ | https://youglish.com/pronounce/surface%20treatment/english
 
@@ -28064,7 +28818,7 @@ Copper, aluminum, and stainless steel may require different surface treatments.
 
 **Source:** 改寫自｜MSFC-HDBK-3697.pdf，5.3.6.2 Surface Treatment，p. 27
 
-## 1149. rework
+## 1178. rework
 
 **Pronunciation:** /ˌriːˈwɜːrk/ | https://youglish.com/pronounce/rework/english
 
@@ -28090,7 +28844,7 @@ Rework may be required if the copper foil edge is damaged.
 
 **Source:** 自編例句｜自編例句，無對應工程參考文件章節
 
-## 1150. edge lifting
+## 1179. edge lifting
 
 **Pronunciation:** /edʒ ˈlɪftɪŋ/ | https://youglish.com/pronounce/edge%20lifting/english
 
@@ -28116,7 +28870,7 @@ Edge lifting can create unreliable electrical contact.
 
 **Source:** 主題參考｜2022-01-11-NASA-STD-6012A-Approved.pdf，4.9.3 Electrical Bonding and Grounding，p. 31
 
-## 1151. galvanic corrosion
+## 1180. galvanic corrosion
 
 **Pronunciation:** /ɡælˈvænɪk kəˈroʊʒən/ | https://youglish.com/pronounce/galvanic%20corrosion/english
 
